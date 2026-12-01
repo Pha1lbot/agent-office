@@ -1717,128 +1717,400 @@
         "reason": "Hal: pay £27-31k, based near Leeds",
         "at": "2026-11-28T09:05"
       }
+    },
+    {
+      "id": "f77",
+      "title": "Venue Operations Team Lead",
+      "company": "Genius Sports",
+      "location": "London Area (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494373389/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Live sport venue operations at a sports data company, close to your live event and crew-running work.",
+      "concern": "Team Lead title may be below your level",
+      "track": "Sports and venues operations",
+      "summary": "Leads the team running Genius Sports' in-venue operations.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-01-genius-sports-venue-operations-team-lead",
+        "reason": "",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f78",
+      "title": "Operations Lead, eShop Content Services",
+      "company": "Amazon",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495890809/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Digital content operations; only loosely linked to gaming.",
+      "concern": "Content services, not live operations; office-based likely",
+      "track": "Esports and gaming operations",
+      "summary": "Operations lead for an Amazon content services team.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-amazon-operations-lead-eshop-content-services",
+        "reason": "Hal: content services, not live ops; weak fit",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f79",
+      "title": "Operations Manager",
+      "company": "M Group",
+      "location": "Greater London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4492089977/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Operations management, but in infrastructure engineering services.",
+      "concern": "Wrong sector; Manager level",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations manager at an infrastructure services group.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-m-group-operations-manager",
+        "reason": "Hal: infrastructure sector, Manager level",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f80",
+      "title": "Capacity Planning Manager, MMN Capacity Planning",
+      "company": "Amazon",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4463676033/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Resource planning, but for logistics network capacity.",
+      "concern": "Logistics analytics, not your sectors",
+      "track": "Freelancer and workforce operations",
+      "summary": "Capacity planning for Amazon's logistics network.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-amazon-capacity-planning-manager-mmn-capacity-p",
+        "reason": "Hal: logistics capacity planning, wrong discipline",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f81",
+      "title": "Operations Manager, Cash Equities",
+      "company": "Equiti Group",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495398895/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Trading operations.",
+      "concern": "Trading: on your not-wanted list",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Trade operations at a brokerage.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-equiti-group-operations-manager-cash-equities",
+        "reason": "Hal: trading operations (not wanted)",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f82",
+      "title": "Senior Logistics Manager",
+      "company": "Reckitt",
+      "location": "Slough (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4425977144/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Consumer goods supply-chain logistics.",
+      "concern": "On-site; wrong discipline",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Supply-chain logistics manager.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-reckitt-senior-logistics-manager",
+        "reason": "Hal: on-site supply-chain logistics",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f83",
+      "title": "Regional Operations Manager",
+      "company": "Johnson Controls",
+      "location": "Reading (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494232028/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Building services field operations.",
+      "concern": "On-site in Reading; wrong sector",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Regional field service operations for building systems.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-johnson-controls-regional-operations-manager",
+        "reason": "Hal: on-site in Reading, building services",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f84",
+      "title": "Lead Planning Manager",
+      "company": "Arcadis",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4486627947/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Construction project planning.",
+      "concern": "Construction scheduling, not your sectors",
+      "track": "Project and programme management",
+      "summary": "Project planning lead at an engineering consultancy.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-arcadis-lead-planning-manager",
+        "reason": "Hal: construction planning",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f85",
+      "title": "Senior Manager, Account Operations",
+      "company": "ICP",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495345904/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Client account operations at an agency.",
+      "concern": "Account management, not operations leadership",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Account operations at a marketing/production agency.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-icp-senior-manager-account-operations",
+        "reason": "Hal: account management, not ops leadership",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f86",
+      "title": "Delivery Manager",
+      "company": "Artis",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495347321/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Delivery management with no sign of your sectors.",
+      "concern": "Sector not named; delivery roles must be in your sectors",
+      "track": "Project and programme management",
+      "summary": "Delivery manager role, sector unclear.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-artis-delivery-manager",
+        "reason": "Hal: delivery role with no sector named",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f87",
+      "title": "Operations Manager",
+      "company": "Sedgwick",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4490479099/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Insurance claims operations.",
+      "concern": "Wrong sector; Manager level",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Claims operations manager.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-sedgwick-operations-manager",
+        "reason": "Hal: insurance claims ops, Manager level",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f88",
+      "title": "Operations Manager - Financial Planning",
+      "company": "Recruitment Rebellion",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4486890648/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Operations at a financial planning firm.",
+      "concern": "Financial planning sector",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations manager for a financial planning business (via recruiter).",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-recruitment-rebellion-operations-manager-financial-planning",
+        "reason": "Hal: financial planning sector",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f89",
+      "title": "Operations & Data Manager",
+      "company": "Augmentum Media",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4490005025/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Data-heavy operations at a media firm.",
+      "concern": "Data role; Manager level",
+      "track": "Business systems, automation and internal tools",
+      "summary": "Operations and data management.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-augmentum-media-operations-data-manager",
+        "reason": "Hal: data role, Manager level",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f90",
+      "title": "Operations Manager (Product)",
+      "company": "Revolut",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4435481280/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Fintech product operations.",
+      "concern": "Fintech, not your sectors",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product operations at a fintech bank.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-revolut-operations-manager-product",
+        "reason": "Hal: fintech product ops",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f91",
+      "title": "Product Operations Manager",
+      "company": "Jobgether",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495084582/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Product ops via a job aggregator; employer and sector not named.",
+      "concern": "Employer unknown",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product operations role posted by an aggregator.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-jobgether-product-operations-manager",
+        "reason": "Hal: aggregator, employer unknown",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f92",
+      "title": "Manager, Account Management",
+      "company": "Samsara",
+      "location": "Salford / Bolton (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494605759/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Sales account management.",
+      "concern": "Sales, not operations",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Account management team lead at an IoT company.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-samsara-manager-account-management",
+        "reason": "Hal: sales account management",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f93",
+      "title": "Installation Manager",
+      "company": "Samsara",
+      "location": "Bolton / Manchester (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4493282700/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Field hardware installation management.",
+      "concern": "Field installs; wrong discipline",
+      "track": "Project and programme management",
+      "summary": "Manages vehicle telematics installations.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-samsara-installation-manager",
+        "reason": "Hal: field installations, wrong discipline",
+        "at": "2026-12-01T07:38"
+      }
     }
   ],
   "runs": [
-    {
-      "at": "2026-11-23T11:04",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-11-23T11:04",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-11-23T11:04",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-11-23T11:05",
-      "via": "feed",
-      "found": 0,
-      "note": "812 results read",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 11 looked possible from their titles, 11 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "816 results read",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 71 looked possible from their titles, 71 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-11-26T09:12",
-      "via": "feed",
-      "found": 2,
-      "note": "805 results read",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-11-28T09:04",
-      "via": "feed",
-      "found": 1,
-      "note": "5000 jobs listed, 19 looked possible from their titles, 19 read",
-      "source": "Hitmarker"
-    },
     {
       "at": "2026-11-28T09:04",
       "via": "feed",
@@ -1929,98 +2201,217 @@
       "found": 0,
       "note": "No Indeed alert emails since 21 Nov",
       "source": "Indeed UK"
+    },
+    {
+      "at": "2026-12-01T07:35",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 23 looked possible from their titles, 23 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "add REED_API_KEY to shared/job-search/.env",
+      "source": "Reed"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 0 looked possible from their titles, 0 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "HTTP 401",
+      "source": "Reed"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "web",
+      "found": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "source": "Event Industry Jobs"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "web",
+      "found": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "source": "Work in Sports"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "email",
+      "found": 1,
+      "note": "4 alert emails read, 24 roles seen, 17 queued, 1 kept",
+      "source": "LinkedIn Jobs"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "email",
+      "found": 0,
+      "note": "No Indeed alert emails since 28 Nov",
+      "source": "Indeed UK"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "email",
+      "found": 0,
+      "note": "2 recommended contract roles; links are click-trackers blocked in the cloud, not queued",
+      "source": "Reed alerts"
     }
   ],
-  "last_email_scan": "2026-11-28T09:10:00Z",
+  "last_email_scan": "2026-12-01T07:36:00Z",
   "sources": {
     "Hitmarker": {
       "total": 4,
-      "last_checked": "2026-11-28T09:04",
+      "last_checked": "2026-12-01T07:36",
       "result": "empty",
       "found": 0,
       "note": "5000 jobs listed, 0 looked possible from their titles, 0 read",
-      "last_ok": "2026-11-28T09:04",
+      "last_ok": "2026-12-01T07:36",
       "failures": 0
     },
     "Company hiring pages: Greenhouse": {
       "total": 0,
-      "last_checked": "2026-11-28T09:04",
+      "last_checked": "2026-12-01T07:36",
       "result": "ok",
       "found": 0,
       "note": "7 of 7 boards read",
-      "last_ok": "2026-11-28T09:04",
+      "last_ok": "2026-12-01T07:36",
       "failures": 0
     },
     "Company hiring pages: Lever": {
       "total": 0,
-      "last_checked": "2026-11-28T09:04",
+      "last_checked": "2026-12-01T07:36",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-11-28T09:04",
+      "last_ok": "2026-12-01T07:36",
       "failures": 0
     },
     "Company hiring pages: Ashby": {
       "total": 0,
-      "last_checked": "2026-11-28T09:04",
+      "last_checked": "2026-12-01T07:36",
       "result": "ok",
       "found": 0,
       "note": "3 of 3 boards read",
-      "last_ok": "2026-11-28T09:04",
+      "last_ok": "2026-12-01T07:36",
       "failures": 0
     },
     "Company hiring pages: SmartRecruiters": {
       "total": 0,
-      "last_checked": "2026-11-28T09:04",
+      "last_checked": "2026-12-01T07:36",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-11-28T09:04",
+      "last_ok": "2026-12-01T07:36",
       "failures": 0
     },
     "Reed": {
       "total": 16,
-      "last_checked": "2026-11-28T09:04",
+      "last_checked": "2026-12-01T07:36",
       "result": "error",
       "found": 0,
       "note": "HTTP 401",
-      "failures": 2,
+      "failures": 4,
       "last_ok": "2026-11-26T09:12"
     },
     "Event Industry Jobs": {
       "total": 0,
-      "last_checked": "2026-11-19T07:34",
-      "result": "empty",
+      "last_checked": "2026-12-01T07:38",
+      "result": "blocked",
       "found": 0,
-      "note": "Old URL now redirects to eventjobsite.com; only catering/box-office roles near Newcastle shown",
-      "failures": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "failures": 1,
       "last_ok": "2026-11-19T07:34"
     },
     "Work in Sports": {
       "total": 0,
-      "last_checked": "2026-11-19T07:34",
+      "last_checked": "2026-12-01T07:38",
       "result": "blocked",
       "found": 0,
-      "note": "403 to automated readers on this PC too",
-      "failures": 3
+      "note": "Host not reachable from the cloud session's network",
+      "failures": 4
     },
     "LinkedIn Jobs": {
-      "total": 28,
-      "last_checked": "2026-11-28T09:05",
+      "total": 29,
+      "last_checked": "2026-12-01T07:38",
       "result": "ok",
-      "found": 6,
-      "note": "5 alert emails read, 38 roles seen, 6 queued",
+      "found": 1,
+      "note": "4 alert emails read, 24 roles seen, 17 queued, 1 kept",
       "failures": 0,
-      "last_ok": "2026-11-28T09:05"
+      "last_ok": "2026-12-01T07:38"
     },
     "Indeed UK": {
       "total": 0,
-      "last_checked": "2026-11-28T09:05",
+      "last_checked": "2026-12-01T07:38",
       "result": "empty",
       "found": 0,
-      "note": "No Indeed alert emails since 21 Nov",
+      "note": "No Indeed alert emails since 28 Nov",
       "failures": 0,
-      "last_ok": "2026-11-28T09:05"
+      "last_ok": "2026-12-01T07:38"
     },
     "Esports Insider jobs": {
       "total": 0,
@@ -2056,11 +2447,11 @@
     },
     "Reed alerts": {
       "total": 0,
-      "last_checked": "2026-11-21T14:38",
+      "last_checked": "2026-12-01T07:38",
       "result": "empty",
       "found": 0,
-      "note": "Only the temporary-jobs digest; not read",
-      "last_ok": "2026-11-21T14:38",
+      "note": "2 recommended contract roles; links are click-trackers blocked in the cloud, not queued",
+      "last_ok": "2026-12-01T07:38",
       "failures": 0
     }
   }

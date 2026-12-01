@@ -4456,6 +4456,510 @@
       "verdict": "skip",
       "verdict_why": "Events role, but a regional fundraising post.",
       "reason": "Hal: pay £27-31k, based near Leeds"
+    },
+    {
+      "id": "2026-12-01-genius-sports-venue-operations-team-lead",
+      "title": "Venue Operations Team Lead",
+      "company": "Genius Sports",
+      "location": "London Area (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4494373389/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 9,
+      "status": "found",
+      "notes": "Track: Sports and venues operations; Concern: Team Lead title may be below your level",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Live sport venue operations at a sports data company, close to your live event and crew-running work."
+    },
+    {
+      "id": "2026-12-01-amazon-operations-lead-eshop-content-services",
+      "title": "Operations Lead, eShop Content Services",
+      "company": "Amazon",
+      "location": "London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495890809/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Esports and gaming operations; Concern: Content services, not live operations; office-based likely",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Digital content operations; only loosely linked to gaming.",
+      "reason": "Hal: content services, not live ops; weak fit"
+    },
+    {
+      "id": "2026-12-01-m-group-operations-manager",
+      "title": "Operations Manager",
+      "company": "M Group",
+      "location": "Greater London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4492089977/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Wrong sector; Manager level",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Operations management, but in infrastructure engineering services.",
+      "reason": "Hal: infrastructure sector, Manager level"
+    },
+    {
+      "id": "2026-12-01-amazon-capacity-planning-manager-mmn-capacity-p",
+      "title": "Capacity Planning Manager, MMN Capacity Planning",
+      "company": "Amazon",
+      "location": "London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4463676033/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Freelancer and workforce operations; Concern: Logistics analytics, not your sectors",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Resource planning, but for logistics network capacity.",
+      "reason": "Hal: logistics capacity planning, wrong discipline"
+    },
+    {
+      "id": "2026-12-01-equiti-group-operations-manager-cash-equities",
+      "title": "Operations Manager, Cash Equities",
+      "company": "Equiti Group",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495398895/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Trading: on your not-wanted list",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Trading operations.",
+      "reason": "Hal: trading operations (not wanted)"
+    },
+    {
+      "id": "2026-12-01-reckitt-senior-logistics-manager",
+      "title": "Senior Logistics Manager",
+      "company": "Reckitt",
+      "location": "Slough (On-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4425977144/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: On-site; wrong discipline",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Consumer goods supply-chain logistics.",
+      "reason": "Hal: on-site supply-chain logistics"
+    },
+    {
+      "id": "2026-12-01-johnson-controls-regional-operations-manager",
+      "title": "Regional Operations Manager",
+      "company": "Johnson Controls",
+      "location": "Reading (On-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4494232028/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: On-site in Reading; wrong sector",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Building services field operations.",
+      "reason": "Hal: on-site in Reading, building services"
+    },
+    {
+      "id": "2026-12-01-arcadis-lead-planning-manager",
+      "title": "Lead Planning Manager",
+      "company": "Arcadis",
+      "location": "London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4486627947/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Project and programme management; Concern: Construction scheduling, not your sectors",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Construction project planning.",
+      "reason": "Hal: construction planning"
+    },
+    {
+      "id": "2026-12-01-icp-senior-manager-account-operations",
+      "title": "Senior Manager, Account Operations",
+      "company": "ICP",
+      "location": "London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495345904/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Account management, not operations leadership",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Client account operations at an agency.",
+      "reason": "Hal: account management, not ops leadership"
+    },
+    {
+      "id": "2026-12-01-artis-delivery-manager",
+      "title": "Delivery Manager",
+      "company": "Artis",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495347321/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Project and programme management; Concern: Sector not named; delivery roles must be in your sectors",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Delivery management with no sign of your sectors.",
+      "reason": "Hal: delivery role with no sector named"
+    },
+    {
+      "id": "2026-12-01-sedgwick-operations-manager",
+      "title": "Operations Manager",
+      "company": "Sedgwick",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4490479099/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Wrong sector; Manager level",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Insurance claims operations.",
+      "reason": "Hal: insurance claims ops, Manager level"
+    },
+    {
+      "id": "2026-12-01-recruitment-rebellion-operations-manager-financial-planning",
+      "title": "Operations Manager - Financial Planning",
+      "company": "Recruitment Rebellion",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4486890648/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Financial planning sector",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Operations at a financial planning firm.",
+      "reason": "Hal: financial planning sector"
+    },
+    {
+      "id": "2026-12-01-augmentum-media-operations-data-manager",
+      "title": "Operations & Data Manager",
+      "company": "Augmentum Media",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4490005025/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Business systems, automation and internal tools; Concern: Data role; Manager level",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Data-heavy operations at a media firm.",
+      "reason": "Hal: data role, Manager level"
+    },
+    {
+      "id": "2026-12-01-revolut-operations-manager-product",
+      "title": "Operations Manager (Product)",
+      "company": "Revolut",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4435481280/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Product and implementation in event, sport, gaming and workf; Concern: Fintech, not your sectors",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Fintech product operations.",
+      "reason": "Hal: fintech product ops"
+    },
+    {
+      "id": "2026-12-01-jobgether-product-operations-manager",
+      "title": "Product Operations Manager",
+      "company": "Jobgether",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495084582/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Product and implementation in event, sport, gaming and workf; Concern: Employer unknown",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Product ops via a job aggregator; employer and sector not named.",
+      "reason": "Hal: aggregator, employer unknown"
+    },
+    {
+      "id": "2026-12-01-samsara-manager-account-management",
+      "title": "Manager, Account Management",
+      "company": "Samsara",
+      "location": "Salford / Bolton (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4494605759/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Sales, not operations",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Sales account management.",
+      "reason": "Hal: sales account management"
+    },
+    {
+      "id": "2026-12-01-samsara-installation-manager",
+      "title": "Installation Manager",
+      "company": "Samsara",
+      "location": "Bolton / Manchester (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4493282700/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Project and programme management; Concern: Field installs; wrong discipline",
+      "found": "2026-12-01",
+      "updated": "2026-12-01",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Field hardware installation management.",
+      "reason": "Hal: field installations, wrong discipline"
     }
   ],
   "actions": [
@@ -4625,6 +5129,24 @@
         "Leave it"
       ],
       "completed": "2026-11-28"
+    },
+    {
+      "id": "a21",
+      "text": "Posting looks closed: Senior Project Manager (AI Adoption) @ Pontoon: the advert page is gone (HTTP 404). Check the advert, and skip the role if it's gone.",
+      "role": "2026-11-16-pontoon-senior-project-manager-ai-adoption",
+      "done": false,
+      "created": "2026-12-01"
+    },
+    {
+      "id": "a22",
+      "text": "Reed's Head of Events role (ref 57519147, applied 20 Nov) sent a rejection email this morning (1 Dec). Mark it rejected?",
+      "role": "2026-11-12-reed-head-of-events",
+      "done": false,
+      "created": "2026-12-01",
+      "options": [
+        "Mark rejected",
+        "Leave it"
+      ]
     }
   ],
   "inbox": [

@@ -1,23 +1,20 @@
-# Today: Saturday 28 November 2026
+# Today: Tuesday 1 December 2026
 
-## New leads (5), best first
-1. **Operations Lead, VC-backed sport and fitness start-ups (Jumpstart)**: London, hybrid, £70–100k. Head of Operations at a scale-up in sport; a recruiter listing, so the employer isn't named yet.
-2. **Technology Operations Manager, Formula E**: London. Event technology operations for the race series; pay not shown, likely lots of travel.
-3. **Operations Manager, Invictus Group**: South Croydon, £70–90k. Right pay and within reach of Epsom; sector not stated.
-4. **Manager, Bookings & Scheduling (Content Operations), Disney**: London. Bookings and scheduling in media; may be below your level.
-5. **Senior Manager, Enterprise Operations, LEGO Digital Play**: London, on-site. Gaming-adjacent; "enterprise operations" may mean IT.
+## New leads (1)
+1. **Venue Operations Team Lead, Genius Sports**: London area, remote. Pay not stated. Sports and venues operations: runs the in-venue operations team at the sports data company. "Team Lead" may be below your level.
 
-## Dismissed (2)
-- NaturalMotion, Senior UA Manager: user acquisition is marketing, not operations.
-- Cancer Research UK, Area Events Manager: £27–31k and based near Leeds.
-Restore either from Leads → Dismissed.
+## Dismissed (16)
+All from LinkedIn alerts, all weak fits or not-wanted sectors:
+- Wrong sector or discipline: M Group (infrastructure), Amazon Capacity Planning (logistics), Amazon eShop Content Services, Reckitt Senior Logistics (on-site), Johnson Controls (on-site, Reading), Arcadis (construction planning), ICP (account management), Sedgwick (insurance claims), Augmentum Media (data), Samsara x2 (sales and field installs)
+- Not-wanted sectors: Equiti Group (trading), Recruitment Rebellion (financial planning), Revolut (fintech)
+- Other: Artis Delivery Manager (no sector named), Jobgether Product Ops (aggregator, employer unknown)
+Restore any from Leads → Dismissed.
 
 ## How the search went
-Reached 5 of 6 Scout sources (Hitmarker, Greenhouse and Ashby boards); Reed didn't work from the cloud session (its key isn't being passed through; your office on your PC reaches it). LinkedIn alerts read (5 emails, 38 roles seen, 6 queued); no Indeed alert emails. Not reached: Event Industry Jobs, Work in Sports, Guardian Jobs, The Unit List and Access Jobs (blocked in the cloud), and Esports Insider (blocks automated readers).
-Closed-postings check: nothing newly closed; 11 LinkedIn adverts can't be checked automatically.
+Reached 5 of 11 sources: Scout read Hitmarker plus the Greenhouse and Ashby boards (no new matches), and 4 LinkedIn alert emails (24 roles seen, 17 new). Reed's search still fails from the cloud session (HTTP 401; your office on your PC reaches it). Event Industry Jobs and Work in Sports were blocked by the cloud session's network. Reed's alert emails held two London contract roles (Senior Conference, Event and Partnerships Manager, Gordon Yates; Senior Conference and Events Manager, Hire Ground), but their links go through a click-tracker the cloud can't open, so they weren't queued. Search reed.co.uk for them if they appeal. Not reached: Esports Insider, Guardian Jobs, Access Jobs and The Unit List. No Indeed alert emails arrived.
+Closed-postings check: Pontoon's Senior Project Manager (AI Adoption) advert has gone (404), flagged in Next actions; 12 LinkedIn adverts can't be checked automatically.
 
 ## Waiting on you
-- The Reed Head of Operations role (applied 13 Nov) sent a rejection on 24 Nov: a one-tap question in Next actions asks whether to mark it rejected.
-- 7 drafted CVs to check, and 8 leads to look at.
-- Follow-ups due: Reed Head of Events (28 Nov), PGA National Tournaments Manager (26 Nov), and older ones (Hexagon, Razer, BA, NetEase).
-- The preference review question is still waiting for your answer.
+- **Reed Head of Events** (applied 20 Nov): a rejection email arrived this morning. A one-tap question in Next actions asks whether to mark it rejected.
+- 7 drafted roles to check, 1 shortlisted (The Esports Radar: agree a day rate), and 8 leads in To review.
+- Open questions in Next actions: the preference review (41 decisions since 11 Nov), removing Access Jobs and The Unit List, and Fever Regional Manager.

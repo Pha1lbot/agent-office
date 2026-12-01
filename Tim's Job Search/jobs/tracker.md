@@ -2,7 +2,7 @@
 
 Built from `tracker.json` by `shared/tools/tracker.py`. Do not edit by hand.
 
-found: 8 · shortlisted: 1 · drafted: 7 · applied: 8 · rejected: 2 · skipped: 108
+found: 9 · shortlisted: 1 · drafted: 7 · applied: 8 · rejected: 2 · skipped: 124
 
 ## Next actions
 
@@ -14,6 +14,8 @@ found: 8 · shortlisted: 1 · drafted: 7 · applied: 8 · rejected: 2 · skipped
 - Access Jobs and The Unit List have gone (one is a domain for sale, the other has no job adverts any more). Take them out of the search?
 - Rita scored Fever Regional Manager fit 2, verdict skip (advert wants MBA/consulting/P&L experience, excludes event-production backgrounds) - but you'd already shortlisted it. Still draft a CV, or drop it?
 - Formula E Senior Paddock and Logistics Manager: closing date (13 Nov) has passed and it needs sustained international touring, a deal-breaker on your preferences. Drafting anyway per your request, but worth checking before you spend more time on it.
+- Posting looks closed: Senior Project Manager (AI Adoption) @ Pontoon: the advert page is gone (HTTP 404). Check the advert, and skip the role if it's gone.
+- Reed's Head of Events role (ref 57519147, applied 20 Nov) sent a rejection email this morning (1 Dec). Mark it rejected?
 
 ## Roles
 
@@ -27,6 +29,7 @@ found: 8 · shortlisted: 1 · drafted: 7 · applied: 8 · rejected: 2 · skipped
 | found | 6 | [Technology Operations Manager](https://www.linkedin.com/jobs/view/4495816641/) | Formula E |  | London | 3 |  | 2026-11-28 |
 | found | 7 | [Manager, Bookings & Scheduling - Content Operations](https://www.linkedin.com/jobs/view/4495528710/) | The Walt Disney Company |  | London | 3 |  | 2026-11-28 |
 | found | 8 | [Senior Manager, Enterprise Operations](https://www.linkedin.com/jobs/view/4495212269/) | LEGO Digital Play |  | London (On-site) | 3 |  | 2026-11-28 |
+| found | 9 | [Venue Operations Team Lead](https://www.linkedin.com/jobs/view/4494373389/) | Genius Sports |  | London Area (Remote) | 3 |  | 2026-12-01 |
 | shortlisted |  | Events Executive (freelance) | The Insights Group · The Esports Radar | Day rate to agree | Remote, UK + international travel |  | Agree day rate and days per month | 2026-11-02 |
 | drafted | 1 | [Event Production Manager](https://www.linkedin.com/jobs/view/4485388728/) | Formula 1 | Not listed | London | 3 |  | 2026-11-20 |
 | drafted | 1 | [Regional Manager](https://www.linkedin.com/jobs/view/4463091092/) | Fever |  | London | 2 |  | 2026-11-24 |
@@ -153,3 +156,19 @@ found: 8 · shortlisted: 1 · drafted: 7 · applied: 8 · rejected: 2 · skipped
 | skipped |  | [Product Operations Manager](https://www.linkedin.com/jobs/view/4492814467/) | Sibylline |  | London (Hybrid) | 2 |  | 2026-11-21 |
 | skipped |  | [Senior UA Manager - Unannounced Project](https://hitmarker.net/jobs/naturalmotion-senior-ua-manager-unannounced-project-5722552) | NaturalMotion |  | London | 4 |  | 2026-11-28 |
 | skipped |  | [Area Events Manager](https://www.linkedin.com/jobs/view/4494169830/) | Cancer Research UK (CRUK) | £27,000-£31,000 | Gildersome | 2 |  | 2026-11-28 |
+| skipped |  | [Operations Lead, eShop Content Services](https://www.linkedin.com/jobs/view/4495890809/) | Amazon |  | London | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager](https://www.linkedin.com/jobs/view/4492089977/) | M Group |  | Greater London | 2 |  | 2026-12-01 |
+| skipped |  | [Capacity Planning Manager, MMN Capacity Planning](https://www.linkedin.com/jobs/view/4463676033/) | Amazon |  | London | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager, Cash Equities](https://www.linkedin.com/jobs/view/4495398895/) | Equiti Group |  | London (Hybrid) | 2 |  | 2026-12-01 |
+| skipped |  | [Senior Logistics Manager](https://www.linkedin.com/jobs/view/4425977144/) | Reckitt |  | Slough (On-site) | 2 |  | 2026-12-01 |
+| skipped |  | [Regional Operations Manager](https://www.linkedin.com/jobs/view/4494232028/) | Johnson Controls |  | Reading (On-site) | 2 |  | 2026-12-01 |
+| skipped |  | [Lead Planning Manager](https://www.linkedin.com/jobs/view/4486627947/) | Arcadis |  | London | 2 |  | 2026-12-01 |
+| skipped |  | [Senior Manager, Account Operations](https://www.linkedin.com/jobs/view/4495345904/) | ICP |  | London | 2 |  | 2026-12-01 |
+| skipped |  | [Delivery Manager](https://www.linkedin.com/jobs/view/4495347321/) | Artis |  | London (Hybrid) | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager](https://www.linkedin.com/jobs/view/4490479099/) | Sedgwick |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager - Financial Planning](https://www.linkedin.com/jobs/view/4486890648/) | Recruitment Rebellion |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Operations & Data Manager](https://www.linkedin.com/jobs/view/4490005025/) | Augmentum Media |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager (Product)](https://www.linkedin.com/jobs/view/4435481280/) | Revolut |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Product Operations Manager](https://www.linkedin.com/jobs/view/4495084582/) | Jobgether |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Manager, Account Management](https://www.linkedin.com/jobs/view/4494605759/) | Samsara |  | Salford / Bolton (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Installation Manager](https://www.linkedin.com/jobs/view/4493282700/) | Samsara |  | Bolton / Manchester (Remote) | 2 |  | 2026-12-01 |
