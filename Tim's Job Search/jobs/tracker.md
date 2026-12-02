@@ -2,7 +2,7 @@
 
 Built from `tracker.json` by `shared/tools/tracker.py`. Do not edit by hand.
 
-found: 3 · shortlisted: 1 · drafted: 7 · applied: 9 · rejected: 1 · skipped: 106
+found: 15 · shortlisted: 1 · drafted: 7 · applied: 8 · rejected: 2 · skipped: 147
 
 ## Next actions
 
@@ -15,14 +15,29 @@ found: 3 · shortlisted: 1 · drafted: 7 · applied: 9 · rejected: 1 · skipped
 - Rita scored Fever Regional Manager fit 2, verdict skip (advert wants MBA/consulting/P&L experience, excludes event-production backgrounds) - but you'd already shortlisted it. Still draft a CV, or drop it?
 - Formula E Senior Paddock and Logistics Manager: closing date (13 Nov) has passed and it needs sustained international touring, a deal-breaker on your preferences. Drafting anyway per your request, but worth checking before you spend more time on it.
 - Posting looks closed: Senior Project Manager (AI Adoption) @ Pontoon: the advert page is gone (HTTP 404). Check the advert, and skip the role if it's gone.
+- Reed's Head of Events role (ref 57519147, applied 20 Nov) sent a rejection email this morning (1 Dec). Mark it rejected?
+- Esports Insider jobs and Guardian Jobs block automated reading every run (403 / refused), so they're never checked for you. Worth a quick look by hand now and then: esportsinsider.com/jobs and jobs.theguardian.com.
+- Posting looks closed: Senior Project Manager (AI Adoption) @ Pontoon: the advert page is gone (HTTP 404). Check the advert, and skip the role if it's gone.
 
 ## Roles
 
 | Status | Priority | Role | Company | Pay | Location | Fit | Next step | Updated |
 |---|---|---|---|---|---|---|---|---|
 | found | 1 | [AI Product Manager – Agentic Systems (LLM)](https://www.reed.co.uk/jobs/ai-product-manager--agentic-systems-llm/57613344) | INTEC SELECT LIMITED | £550 - £565 | SW100AB | 4 |  | 2026-11-26 |
-| found | 2 | [Production Operations Manager](https://www.linkedin.com/jobs/view/4486847589/) | Royal Albert Hall |  | London (on-site) | 3 |  | 2026-11-19 |
-| found | 3 | [Technical Program Manager - AI & Product Operations](https://www.reed.co.uk/jobs/technical-program-manager-ai-product-operations/57613379) | Harvey Nash |  | London | 3 |  | 2026-11-26 |
+| found | 2 | [Operations Lead at VC backed Sport & Fitness startups (£70-100k)](https://www.linkedin.com/jobs/view/4495269696/) | Jumpstart | £70K-£100K | London Area (Hybrid) | 3 |  | 2026-11-28 |
+| found | 3 | [Operations Manager](https://www.linkedin.com/jobs/view/4492661757/) | Invictus Group | £70K-£90K | South Croydon | 3 |  | 2026-11-28 |
+| found | 4 | [Operations Lead at EdTech startups](https://www.linkedin.com/jobs/view/4496314993/) | Jumpstart | £70K-£100K / year | London Area (Hybrid) | 3 |  | 2026-12-02 |
+| found | 5 | [Senior Accreditation Manager](https://www.linkedin.com/jobs/view/4492102134/) | Formula E | £50K-£55K / year | London (Hybrid) | 3 |  | 2026-12-02 |
+| found | 6 | [Production Operations Manager](https://www.linkedin.com/jobs/view/4486847589/) | Royal Albert Hall |  | London (on-site) | 3 |  | 2026-11-19 |
+| found | 7 | [Technical Program Manager - AI & Product Operations](https://www.reed.co.uk/jobs/technical-program-manager-ai-product-operations/57613379) | Harvey Nash |  | London | 3 |  | 2026-11-26 |
+| found | 8 | [Technology Operations Manager](https://www.linkedin.com/jobs/view/4495816641/) | Formula E |  | London | 3 |  | 2026-11-28 |
+| found | 9 | [Manager, Bookings & Scheduling - Content Operations](https://www.linkedin.com/jobs/view/4495528710/) | The Walt Disney Company |  | London | 3 |  | 2026-11-28 |
+| found | 10 | [Senior Manager, Enterprise Operations](https://www.linkedin.com/jobs/view/4495212269/) | LEGO Digital Play |  | London (On-site) | 3 |  | 2026-11-28 |
+| found | 11 | [Venue Operations Team Lead](https://www.linkedin.com/jobs/view/4494373389/) | Genius Sports |  | London Area (Remote) | 3 |  | 2026-12-01 |
+| found | 12 | [Championship Manager](https://www.linkedin.com/jobs/view/4496633181/) | DP World Tour |  | Wentworth, Surrey | 3 |  | 2026-12-02 |
+| found | 13 | [Senior Travel & Event Operations Specialist](https://www.linkedin.com/jobs/view/4488315225/) | ESL FACEIT Group |  | London (Remote) | 3 |  | 2026-12-02 |
+| found | 14 | [Head of Operations, Stylist Studios](https://www.linkedin.com/jobs/view/4496720245/) | DC Thomson |  | London (Hybrid) | 3 |  | 2026-12-02 |
+| found | 15 | [Senior Paddock Operations Manager](https://www.linkedin.com/jobs/view/4487737989/) | Formula 1 |  | London Area | 3 |  | 2026-12-02 |
 | shortlisted |  | Events Executive (freelance) | The Insights Group · The Esports Radar | Day rate to agree | Remote, UK + international travel |  | Agree day rate and days per month | 2026-11-02 |
 | drafted | 1 | [Event Production Manager](https://www.linkedin.com/jobs/view/4485388728/) | Formula 1 | Not listed | London | 3 |  | 2026-11-20 |
 | drafted | 1 | [Regional Manager](https://www.linkedin.com/jobs/view/4463091092/) | Fever |  | London | 2 |  | 2026-11-24 |
@@ -34,12 +49,12 @@ found: 3 · shortlisted: 1 · drafted: 7 · applied: 9 · rejected: 1 · skipped
 | applied | 1 | [Head of Events](https://www.reed.co.uk/jobs/head-of-events/57519147) | Reed | £550 - £650 | EC2V7HH | 4 | Follow up if no reply by 28 Nov | 2026-11-21 |
 | applied | 2 | [Product Operations Manager](https://hitmarker.net/jobs/electronic-arts-product-operations-manager-12-month-contract-5645960) | Electronic Arts |  | London | 5 | Follow up if no reply by 26 Nov | 2026-11-19 |
 | applied | 2 | [Event Project Director](https://www.reed.co.uk/jobs/event-project-director/57586682) | Live Recruitment | £55,000 - £60,000 | GU227LA | 3 | Follow up if no reply by 1 Dec | 2026-11-24 |
-| applied | 16 | [Head of Operations](https://www.reed.co.uk/jobs/head-of-operations/57494106) | Reed | £35 - £45 | SM12DE | 3 | Follow up if no reply by 20 Nov | 2026-11-13 |
 | applied | 23 | [National Tournaments Manager](https://www.linkedin.com/jobs/view/4488144154/) | The Professional Golfers' Association (The PGA) |  | Hybrid | 2 | Follow up if no reply by 26 Nov | 2026-11-19 |
 | applied |  | Associate Manager, Marketing Operations (EMEA) | Razer | €65k–€92k | Amsterdam or Hamburg |  | Follow up if no reply by 12 Nov | 2026-11-11 |
 | applied |  | [Senior Operations Resource Planning Manager](https://careers.ba.com/job/heathrow/senior-operations-resource-planning-manager/22348/100605084528) | British Airways | Similar BA planning role listed at £50k–£70k, unconfirmed | Waterside (BA Head Office), Heathrow | 2 | Follow up if no reply by 18 Nov | 2026-11-11 |
 | applied |  | [Esport Specialist](https://www.linkedin.com/jobs/view/4308233024/) | NetEase Games |  | UK remote | 2 | Follow up if no reply by 15 Nov | 2026-11-08 |
 | applied |  | [Director of Team Operations](https://uk.linkedin.com/jobs/view/director-of-team-operations-at-hexagon-world-series-4476411854) | Hexagon World Series | not stated | London, UK or Madrid, Spain | 3 | Follow up if no reply by 13 Nov | 2026-11-11 |
+| rejected | 16 | [Head of Operations](https://www.reed.co.uk/jobs/head-of-operations/57494106) | Reed | £35 - £45 | SM12DE | 3 |  | 2026-11-28 |
 | rejected |  | [Senior Manager, Admin & Operations (Football Schools)](https://www.linkedin.com/jobs/view/4475254089/) | Chelsea FC | Not shown | Cobham and Stamford Bridge, on-site |  | Follow up if no reply by 13 Nov | 2026-11-17 |
 | skipped | 1 | [Global Hub Operations Director](https://www.linkedin.com/jobs/view/4477453462/) | WPP Production | Not listed | London, hybrid | 3 |  | 2026-11-20 |
 | skipped | 1 | [Senior Production Manager](https://www.linkedin.com/jobs/view/4482124492/) | The Crowd | £60k–£70k | London area, hybrid | 4 |  | 2026-11-08 |
@@ -147,3 +162,44 @@ found: 3 · shortlisted: 1 · drafted: 7 · applied: 9 · rejected: 1 · skipped
 | skipped |  | [Senior Production and Operations Manager](https://www.linkedin.com/jobs/view/4492977110/) | NBCUniversal |  | London (Hybrid) | 2 |  | 2026-11-21 |
 | skipped |  | [Events Operations Manager](https://www.linkedin.com/jobs/view/4491922534/) | The Royal College of Radiologists |  | London Area (Hybrid) | 2 |  | 2026-11-21 |
 | skipped |  | [Product Operations Manager](https://www.linkedin.com/jobs/view/4492814467/) | Sibylline |  | London (Hybrid) | 2 |  | 2026-11-21 |
+| skipped |  | [Senior UA Manager - Unannounced Project](https://hitmarker.net/jobs/naturalmotion-senior-ua-manager-unannounced-project-5722552) | NaturalMotion |  | London | 4 |  | 2026-11-28 |
+| skipped |  | [Area Events Manager](https://www.linkedin.com/jobs/view/4494169830/) | Cancer Research UK (CRUK) | £27,000-£31,000 | Gildersome | 2 |  | 2026-11-28 |
+| skipped |  | [Operations Lead, eShop Content Services](https://www.linkedin.com/jobs/view/4495890809/) | Amazon |  | London | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager](https://www.linkedin.com/jobs/view/4492089977/) | M Group |  | Greater London | 2 |  | 2026-12-01 |
+| skipped |  | [Capacity Planning Manager, MMN Capacity Planning](https://www.linkedin.com/jobs/view/4463676033/) | Amazon |  | London | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager, Cash Equities](https://www.linkedin.com/jobs/view/4495398895/) | Equiti Group |  | London (Hybrid) | 2 |  | 2026-12-01 |
+| skipped |  | [Senior Logistics Manager](https://www.linkedin.com/jobs/view/4425977144/) | Reckitt |  | Slough (On-site) | 2 |  | 2026-12-01 |
+| skipped |  | [Regional Operations Manager](https://www.linkedin.com/jobs/view/4494232028/) | Johnson Controls |  | Reading (On-site) | 2 |  | 2026-12-01 |
+| skipped |  | [Lead Planning Manager](https://www.linkedin.com/jobs/view/4486627947/) | Arcadis |  | London | 2 |  | 2026-12-01 |
+| skipped |  | [Senior Manager, Account Operations](https://www.linkedin.com/jobs/view/4495345904/) | ICP |  | London | 2 |  | 2026-12-01 |
+| skipped |  | [Delivery Manager](https://www.linkedin.com/jobs/view/4495347321/) | Artis |  | London (Hybrid) | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager](https://www.linkedin.com/jobs/view/4490479099/) | Sedgwick |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager - Financial Planning](https://www.linkedin.com/jobs/view/4486890648/) | Recruitment Rebellion |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Operations & Data Manager](https://www.linkedin.com/jobs/view/4490005025/) | Augmentum Media |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Operations Manager (Product)](https://www.linkedin.com/jobs/view/4435481280/) | Revolut |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Product Operations Manager](https://www.linkedin.com/jobs/view/4495084582/) | Jobgether |  | United Kingdom (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Manager, Account Management](https://www.linkedin.com/jobs/view/4494605759/) | Samsara |  | Salford / Bolton (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Installation Manager](https://www.linkedin.com/jobs/view/4493282700/) | Samsara |  | Bolton / Manchester (Remote) | 2 |  | 2026-12-01 |
+| skipped |  | [Game Operations Manager - IWG](https://www.linkedin.com/jobs/view/4492140457/) | Allwyn UK |  | Watford (Hybrid) | 2 |  | 2026-12-02 |
+| skipped |  | [Ops Change Programme Manager](https://www.linkedin.com/jobs/view/4491746400/) | Sky |  | London Area | 2 |  | 2026-12-02 |
+| skipped |  | [Commercial Producer](https://www.linkedin.com/jobs/view/4487525191/) | Formula 1 |  | Biggin Hill | 2 |  | 2026-12-02 |
+| skipped |  | [Senior Creative Producer](https://www.linkedin.com/jobs/view/4495834841/) | The Football Association |  | London | 2 |  | 2026-12-02 |
+| skipped |  | [Senior Marketing Manager](https://www.linkedin.com/jobs/view/4496751869/) | ARK Recruitment | £50K-£60K / year | London Area (Hybrid) | 2 |  | 2026-12-02 |
+| skipped |  | [Operations Manager (Product)](https://www.linkedin.com/jobs/view/4494886177/) | Nevis |  | London (On-site) | 2 |  | 2026-12-02 |
+| skipped |  | [Production Operations Team Leader (Tooling)](https://www.linkedin.com/jobs/view/4496744733/) | AWE |  | Reading | 2 |  | 2026-12-02 |
+| skipped |  | [Operations Manager](https://www.linkedin.com/jobs/view/4494832885/) | Elior |  | Surrey (On-site) | 2 |  | 2026-12-02 |
+| skipped |  | [Senior Operations Manager](https://www.linkedin.com/jobs/view/4480260031/) | Freenow |  | London (Hybrid) | 2 |  | 2026-12-02 |
+| skipped |  | [Operations Manager](https://www.linkedin.com/jobs/view/4494865124/) | Luca Faloni |  | Greater London (On-site) | 2 |  | 2026-12-02 |
+| skipped |  | [Product Strategy and Operations Manager, Scaled Growth, EMEA](https://www.linkedin.com/jobs/view/4486902014/) | TikTok |  | London (On-site) | 2 |  | 2026-12-02 |
+| skipped |  | [Strategy & Operations Manager](https://www.linkedin.com/jobs/view/4492717962/) | Cleo |  | London (Hybrid) | 2 |  | 2026-12-02 |
+| skipped |  | [Product Operations Manager](https://www.linkedin.com/jobs/view/4490925456/) | Capital on Tap |  | London (Hybrid) | 2 |  | 2026-12-02 |
+| skipped |  | [Senior Product Operations Manager](https://www.linkedin.com/jobs/view/4470081969/) | Wise |  | London Area | 2 |  | 2026-12-02 |
+| skipped |  | [Product Marketing Operations Manager](https://www.linkedin.com/jobs/view/4487847138/) | Grafana Labs |  | London Area (Remote) | 2 |  | 2026-12-02 |
+| skipped |  | [Solution Operations Manager, Value & Ops Excellence](https://www.linkedin.com/jobs/view/4464379906/) | Mistral |  | London (On-site) | 2 |  | 2026-12-02 |
+| skipped |  | [Strategy & Operations Manager, Citymapper](https://www.linkedin.com/jobs/view/4466570886/) | Via |  | London Area (Hybrid) | 2 |  | 2026-12-02 |
+| skipped |  | [Product Operations Manager](https://www.linkedin.com/jobs/view/4495832184/) | Medius Benelux |  | Greater London (Hybrid) | 2 |  | 2026-12-02 |
+| skipped |  | [Global Studio Operations Manager](https://www.linkedin.com/jobs/view/4487901605/) | MiQ |  | London Area (Hybrid) | 2 |  | 2026-12-02 |
+| skipped |  | [Operations Manager](https://www.linkedin.com/jobs/view/4495995760/) | SGN |  | Horley | 2 |  | 2026-12-02 |
+| skipped |  | [Supply Chain Program Manager](https://www.linkedin.com/jobs/view/4488836265/) | Wayve |  | London (Hybrid) | 2 |  | 2026-12-02 |
+| skipped |  | [UK Logistics Manager](https://www.linkedin.com/jobs/view/4470164958/) | Vanderlande |  | London | 2 |  | 2026-12-02 |
+| skipped |  | [Product Operations Manager - 12 month contract](https://www.linkedin.com/jobs/view/4490467422/) | Electronic Arts (EA) |  | Stratford (Hybrid) | 4 |  | 2026-12-02 |

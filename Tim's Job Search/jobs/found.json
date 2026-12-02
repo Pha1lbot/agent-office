@@ -1572,10 +1572,1271 @@
       "concern": "",
       "track": "Project and programme management",
       "summary": "Who We Are: NaturalMotion is an award-winning UK game studio dedicated to crafting world-class mobile experiences. Alongside our continued live-service development on CSR Racing 2 (#1 drag racing series of all time), our team is stepping into its next chapter with an ambitious, u",
+      "found_at": "2026-11-28T09:04",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-11-28-naturalmotion-senior-ua-manager-unannounced-project",
+        "reason": "Hal: user acquisition (marketing), wrong discipline",
+        "at": "2026-11-28T09:05"
+      }
+    },
+    {
+      "id": "f71",
+      "title": "Operations Lead at VC backed Sport & Fitness startups (£70-100k)",
+      "company": "Jumpstart",
+      "location": "London Area (Hybrid)",
+      "pay": "£70K-£100K",
+      "link": "https://www.linkedin.com/jobs/view/4495269696/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Heads operations for a growing sport and fitness start-up, close to your sport and live-ops leadership.",
+      "concern": "Recruiter listing; the actual employer isn't named",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations lead placed into a VC-backed sport and fitness start-up.",
+      "found_at": "2026-11-28T09:05",
+      "triage": {
+        "action": "added",
+        "role": "2026-11-28-jumpstart-operations-lead-at-vc-backed-sport-fitne",
+        "reason": "",
+        "at": "2026-11-28T09:05"
+      }
+    },
+    {
+      "id": "f72",
+      "title": "Technology Operations Manager",
+      "company": "Formula E",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495816641/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Event technology operations for a global race series, close to your live-event tech and studio builds.",
+      "concern": "Likely heavy travel; pay not shown",
+      "track": "Sports and venues operations",
+      "summary": "Runs technology operations at Formula E events under the event lead.",
+      "found_at": "2026-11-28T09:05",
+      "triage": {
+        "action": "added",
+        "role": "2026-11-28-formula-e-technology-operations-manager",
+        "reason": "",
+        "at": "2026-11-28T09:05"
+      }
+    },
+    {
+      "id": "f73",
+      "title": "Manager, Bookings & Scheduling - Content Operations",
+      "company": "The Walt Disney Company",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495528710/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Scheduling and booking operations in media, like your crew rotas, bookings and studio scheduling.",
+      "concern": "May be junior to your level; pay not shown",
+      "track": "Live events and event production",
+      "summary": "Manages bookings and scheduling in Disney's content operations team.",
+      "found_at": "2026-11-28T09:05",
+      "triage": {
+        "action": "added",
+        "role": "2026-11-28-the-walt-disney-company-manager-bookings-scheduling-content-oper",
+        "reason": "",
+        "at": "2026-11-28T09:05"
+      }
+    },
+    {
+      "id": "f74",
+      "title": "Senior Manager, Enterprise Operations",
+      "company": "LEGO Digital Play",
+      "location": "London (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495212269/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Senior operations role in LEGO's games and digital play arm, near your gaming operations background.",
+      "concern": "On-site; 'enterprise operations' may mean IT",
+      "track": "Esports and gaming operations",
+      "summary": "Senior manager running enterprise operations for LEGO Digital Play.",
+      "found_at": "2026-11-28T09:05",
+      "triage": {
+        "action": "added",
+        "role": "2026-11-28-lego-digital-play-senior-manager-enterprise-operations",
+        "reason": "",
+        "at": "2026-11-28T09:05"
+      }
+    },
+    {
+      "id": "f75",
+      "title": "Operations Manager",
+      "company": "Invictus Group",
+      "location": "South Croydon",
+      "pay": "£70K-£90K",
+      "link": "https://www.linkedin.com/jobs/view/4492661757/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Operations manager at a pay level that fits, within commuting distance of Epsom.",
+      "concern": "Sector not stated (likely security or facilities)",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations manager role in South Croydon.",
+      "found_at": "2026-11-28T09:05",
+      "triage": {
+        "action": "added",
+        "role": "2026-11-28-invictus-group-operations-manager",
+        "reason": "",
+        "at": "2026-11-28T09:05"
+      }
+    },
+    {
+      "id": "f76",
+      "title": "Area Events Manager",
+      "company": "Cancer Research UK (CRUK)",
+      "location": "Gildersome",
+      "pay": "£27,000-£31,000",
+      "link": "https://www.linkedin.com/jobs/view/4494169830/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Events role, but a regional fundraising post.",
+      "concern": "Pay £27-31k and based near Leeds",
+      "track": "Live events and event production",
+      "summary": "Regional fundraising events manager for CRUK.",
+      "found_at": "2026-11-28T09:05",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-11-28-cancer-research-uk-cruk-area-events-manager",
+        "reason": "Hal: pay £27-31k, based near Leeds",
+        "at": "2026-11-28T09:05"
+      }
+    },
+    {
+      "id": "f77",
+      "title": "Venue Operations Team Lead",
+      "company": "Genius Sports",
+      "location": "London Area (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494373389/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Live sport venue operations at a sports data company, close to your live event and crew-running work.",
+      "concern": "Team Lead title may be below your level",
+      "track": "Sports and venues operations",
+      "summary": "Leads the team running Genius Sports' in-venue operations.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-01-genius-sports-venue-operations-team-lead",
+        "reason": "",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f78",
+      "title": "Operations Lead, eShop Content Services",
+      "company": "Amazon",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495890809/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Digital content operations; only loosely linked to gaming.",
+      "concern": "Content services, not live operations; office-based likely",
+      "track": "Esports and gaming operations",
+      "summary": "Operations lead for an Amazon content services team.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-amazon-operations-lead-eshop-content-services",
+        "reason": "Hal: content services, not live ops; weak fit",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f79",
+      "title": "Operations Manager",
+      "company": "M Group",
+      "location": "Greater London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4492089977/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Operations management, but in infrastructure engineering services.",
+      "concern": "Wrong sector; Manager level",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations manager at an infrastructure services group.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-m-group-operations-manager",
+        "reason": "Hal: infrastructure sector, Manager level",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f80",
+      "title": "Capacity Planning Manager, MMN Capacity Planning",
+      "company": "Amazon",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4463676033/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Resource planning, but for logistics network capacity.",
+      "concern": "Logistics analytics, not your sectors",
+      "track": "Freelancer and workforce operations",
+      "summary": "Capacity planning for Amazon's logistics network.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-amazon-capacity-planning-manager-mmn-capacity-p",
+        "reason": "Hal: logistics capacity planning, wrong discipline",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f81",
+      "title": "Operations Manager, Cash Equities",
+      "company": "Equiti Group",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495398895/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Trading operations.",
+      "concern": "Trading: on your not-wanted list",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Trade operations at a brokerage.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-equiti-group-operations-manager-cash-equities",
+        "reason": "Hal: trading operations (not wanted)",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f82",
+      "title": "Senior Logistics Manager",
+      "company": "Reckitt",
+      "location": "Slough (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4425977144/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Consumer goods supply-chain logistics.",
+      "concern": "On-site; wrong discipline",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Supply-chain logistics manager.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-reckitt-senior-logistics-manager",
+        "reason": "Hal: on-site supply-chain logistics",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f83",
+      "title": "Regional Operations Manager",
+      "company": "Johnson Controls",
+      "location": "Reading (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494232028/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Building services field operations.",
+      "concern": "On-site in Reading; wrong sector",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Regional field service operations for building systems.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-johnson-controls-regional-operations-manager",
+        "reason": "Hal: on-site in Reading, building services",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f84",
+      "title": "Lead Planning Manager",
+      "company": "Arcadis",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4486627947/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Construction project planning.",
+      "concern": "Construction scheduling, not your sectors",
+      "track": "Project and programme management",
+      "summary": "Project planning lead at an engineering consultancy.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-arcadis-lead-planning-manager",
+        "reason": "Hal: construction planning",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f85",
+      "title": "Senior Manager, Account Operations",
+      "company": "ICP",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495345904/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Client account operations at an agency.",
+      "concern": "Account management, not operations leadership",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Account operations at a marketing/production agency.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-icp-senior-manager-account-operations",
+        "reason": "Hal: account management, not ops leadership",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f86",
+      "title": "Delivery Manager",
+      "company": "Artis",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495347321/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Delivery management with no sign of your sectors.",
+      "concern": "Sector not named; delivery roles must be in your sectors",
+      "track": "Project and programme management",
+      "summary": "Delivery manager role, sector unclear.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-artis-delivery-manager",
+        "reason": "Hal: delivery role with no sector named",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f87",
+      "title": "Operations Manager",
+      "company": "Sedgwick",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4490479099/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Insurance claims operations.",
+      "concern": "Wrong sector; Manager level",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Claims operations manager.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-sedgwick-operations-manager",
+        "reason": "Hal: insurance claims ops, Manager level",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f88",
+      "title": "Operations Manager - Financial Planning",
+      "company": "Recruitment Rebellion",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4486890648/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Operations at a financial planning firm.",
+      "concern": "Financial planning sector",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations manager for a financial planning business (via recruiter).",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-recruitment-rebellion-operations-manager-financial-planning",
+        "reason": "Hal: financial planning sector",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f89",
+      "title": "Operations & Data Manager",
+      "company": "Augmentum Media",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4490005025/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Data-heavy operations at a media firm.",
+      "concern": "Data role; Manager level",
+      "track": "Business systems, automation and internal tools",
+      "summary": "Operations and data management.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-augmentum-media-operations-data-manager",
+        "reason": "Hal: data role, Manager level",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f90",
+      "title": "Operations Manager (Product)",
+      "company": "Revolut",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4435481280/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Fintech product operations.",
+      "concern": "Fintech, not your sectors",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product operations at a fintech bank.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-revolut-operations-manager-product",
+        "reason": "Hal: fintech product ops",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f91",
+      "title": "Product Operations Manager",
+      "company": "Jobgether",
+      "location": "United Kingdom (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495084582/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Product ops via a job aggregator; employer and sector not named.",
+      "concern": "Employer unknown",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product operations role posted by an aggregator.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-jobgether-product-operations-manager",
+        "reason": "Hal: aggregator, employer unknown",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f92",
+      "title": "Manager, Account Management",
+      "company": "Samsara",
+      "location": "Salford / Bolton (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494605759/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Sales account management.",
+      "concern": "Sales, not operations",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Account management team lead at an IoT company.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-samsara-manager-account-management",
+        "reason": "Hal: sales account management",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f93",
+      "title": "Installation Manager",
+      "company": "Samsara",
+      "location": "Bolton / Manchester (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4493282700/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Field hardware installation management.",
+      "concern": "Field installs; wrong discipline",
+      "track": "Project and programme management",
+      "summary": "Manages vehicle telematics installations.",
+      "found_at": "2026-12-01T07:38",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-01-samsara-installation-manager",
+        "reason": "Hal: field installations, wrong discipline",
+        "at": "2026-12-01T07:38"
+      }
+    },
+    {
+      "id": "f94",
+      "title": "Championship Manager",
+      "company": "DP World Tour",
+      "location": "Wentworth, Surrey",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4496633181/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Runs a tour championship event close to Epsom, matching your tournament and live-event operations.",
+      "concern": "Manager title; level to check",
+      "track": "Sports and venues operations",
+      "summary": "Event management of a DP World Tour championship.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-02-dp-world-tour-championship-manager",
+        "reason": "",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f95",
+      "title": "Senior Travel & Event Operations Specialist",
+      "company": "ESL FACEIT Group",
+      "location": "London (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4488315225/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Esports event and travel operations, exactly your BLAST background.",
+      "concern": "Specialist title, likely below your level",
+      "track": "Esports and gaming operations",
+      "summary": "Travel and event operations for EFG esports events.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-02-esl-faceit-group-senior-travel-event-operations-specialis",
+        "reason": "",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f96",
+      "title": "Head of Operations, Stylist Studios",
+      "company": "DC Thomson",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4496720245/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Head of Operations for a content studio, using your studio builds and team leadership.",
+      "concern": "Media/publishing studio, not live events",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Leads operations for DC Thomson's Stylist Studios.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-02-dc-thomson-head-of-operations-stylist-studios",
+        "reason": "",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f97",
+      "title": "Operations Lead at EdTech startups",
+      "company": "Jumpstart",
+      "location": "London Area (Hybrid)",
+      "pay": "£70K-£100K / year",
+      "link": "https://www.linkedin.com/jobs/view/4496314993/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Operations leadership at a funded start-up, at pay well above your ideal.",
+      "concern": "EdTech sector; recruiter listing, employer not named",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations lead for VC-backed EdTech start-ups via Jumpstart.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-02-jumpstart-operations-lead-at-edtech-startups",
+        "reason": "",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f98",
+      "title": "Senior Accreditation Manager",
+      "company": "Formula E",
+      "location": "London (Hybrid)",
+      "pay": "£50K-£55K / year",
+      "link": "https://www.linkedin.com/jobs/view/4492102134/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Accreditation for a race series fits your event logistics and credentialing work.",
+      "concern": "Pay at your minimum; race travel",
+      "track": "Sports and venues operations",
+      "summary": "Runs accreditation for Formula E events.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-02-formula-e-senior-accreditation-manager",
+        "reason": "",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f99",
+      "title": "Senior Paddock Operations Manager",
+      "company": "Formula 1",
+      "location": "London Area",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4487737989/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Paddock operations at F1 races match your event build and crew management.",
+      "concern": "Likely heavy race travel (deal-breaker if constant)",
+      "track": "Sports and venues operations",
+      "summary": "Paddock operations at F1 race weekends.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-02-formula-1-senior-paddock-operations-manager",
+        "reason": "",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f100",
+      "title": "Game Operations Manager - IWG",
+      "company": "Allwyn UK",
+      "location": "Watford (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4492140457/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Runs lottery instant-win games, not live or esports games.",
+      "concern": "Lottery/gambling; Watford commute",
+      "track": "Esports and gaming operations",
+      "summary": "Operations for National Lottery instant-win games.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-allwyn-uk-game-operations-manager-iwg",
+        "reason": "Hal: lottery games, Watford commute",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f101",
+      "title": "Ops Change Programme Manager",
+      "company": "Sky",
+      "location": "London Area",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4491746400/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Change programme in broadcast operations.",
+      "concern": "Broadcast is off your list",
+      "track": "Project and programme management",
+      "summary": "Operations change programme at Sky.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-sky-ops-change-programme-manager",
+        "reason": "Hal: broadcast change programme (dropped)",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f102",
+      "title": "Commercial Producer",
+      "company": "Formula 1",
+      "location": "Biggin Hill",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4487525191/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Commercial content production.",
+      "concern": "Production/creative, not operations",
+      "track": "Live events and event production",
+      "summary": "Produces commercial content for F1.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-formula-1-commercial-producer",
+        "reason": "Hal: content production, not ops",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f103",
+      "title": "Senior Creative Producer",
+      "company": "The Football Association",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495834841/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Creative content production.",
+      "concern": "Creative, not operations",
+      "track": "Live events and event production",
+      "summary": "Creative producer at the FA.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-the-football-association-senior-creative-producer",
+        "reason": "Hal: creative producer, not ops",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f104",
+      "title": "Senior Marketing Manager",
+      "company": "ARK Recruitment",
+      "location": "London Area (Hybrid)",
+      "pay": "£50K-£60K / year",
+      "link": "https://www.linkedin.com/jobs/view/4496751869/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Marketing role.",
+      "concern": "Marketing, not operations",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Senior marketing manager via recruiter.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-ark-recruitment-senior-marketing-manager",
+        "reason": "Hal: marketing role",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f105",
+      "title": "Operations Manager (Product)",
+      "company": "Nevis",
+      "location": "London (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494886177/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Product ops, sector unclear.",
+      "concern": "On-site; Manager level",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product operations.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-nevis-operations-manager-product",
+        "reason": "Hal: on-site product ops, Manager level",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f106",
+      "title": "Production Operations Team Leader (Tooling)",
+      "company": "AWE",
+      "location": "Reading",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4496744733/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Manufacturing tooling.",
+      "concern": "Wrong discipline",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Production tooling team lead.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-awe-production-operations-team-leader-toolin",
+        "reason": "Hal: manufacturing tooling",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f107",
+      "title": "Operations Manager",
+      "company": "Elior",
+      "location": "Surrey (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494832885/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Contract catering site operations.",
+      "concern": "On-site catering",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Catering operations manager.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-elior-operations-manager",
+        "reason": "Hal: on-site catering ops",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f108",
+      "title": "Senior Operations Manager",
+      "company": "Freenow",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4480260031/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Ride-hailing operations.",
+      "concern": "Not your sectors",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Mobility app operations.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-freenow-senior-operations-manager",
+        "reason": "Hal: ride-hailing, not your sectors",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f109",
+      "title": "Operations Manager",
+      "company": "Luca Faloni",
+      "location": "Greater London (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494865124/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Fashion retail operations.",
+      "concern": "On-site retail",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Retail operations manager.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-luca-faloni-operations-manager",
+        "reason": "Hal: on-site retail ops",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f110",
+      "title": "Product Strategy and Operations Manager, Scaled Growth, EMEA",
+      "company": "TikTok",
+      "location": "London (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4486902014/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Social media product strategy.",
+      "concern": "On-site; not your sectors",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product strategy and ops at TikTok.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-tiktok-product-strategy-and-operations-manager",
+        "reason": "Hal: on-site, social media product",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f111",
+      "title": "Strategy & Operations Manager",
+      "company": "Cleo",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4492717962/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Fintech strategy and ops.",
+      "concern": "Fintech",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Strategy and operations at a fintech app.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-cleo-strategy-operations-manager",
+        "reason": "Hal: fintech",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f112",
+      "title": "Product Operations Manager",
+      "company": "Capital on Tap",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4490925456/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Fintech product ops.",
+      "concern": "Fintech",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product ops at a business credit card firm.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-capital-on-tap-product-operations-manager",
+        "reason": "Hal: fintech",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f113",
+      "title": "Senior Product Operations Manager",
+      "company": "Wise",
+      "location": "London Area",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4470081969/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Fintech product ops.",
+      "concern": "Fintech",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product ops at a payments company.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-wise-senior-product-operations-manager",
+        "reason": "Hal: fintech",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f114",
+      "title": "Product Marketing Operations Manager",
+      "company": "Grafana Labs",
+      "location": "London Area (Remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4487847138/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Marketing operations for software.",
+      "concern": "Marketing ops (dropped)",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product marketing ops.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-grafana-labs-product-marketing-operations-manager",
+        "reason": "Hal: marketing ops (dropped)",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f115",
+      "title": "Solution Operations Manager, Value & Ops Excellence",
+      "company": "Mistral",
+      "location": "London (On-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4464379906/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Ops excellence at an AI lab.",
+      "concern": "On-site; technical AI company",
+      "track": "AI operations, enablement and transformation",
+      "summary": "Solutions operations at Mistral AI.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-mistral-solution-operations-manager-value-ops-ex",
+        "reason": "Hal: on-site, technical AI lab",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f116",
+      "title": "Strategy & Operations Manager, Citymapper",
+      "company": "Via",
+      "location": "London Area (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4466570886/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Transport app strategy and ops.",
+      "concern": "Not your sectors",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Strategy and ops for Citymapper.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-via-strategy-operations-manager-citymapper",
+        "reason": "Hal: transport app, not your sectors",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f117",
+      "title": "Product Operations Manager",
+      "company": "Medius Benelux",
+      "location": "Greater London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495832184/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Finance software product ops.",
+      "concern": "Not your sectors",
+      "track": "Product and implementation in event, sport, gaming and workf",
+      "summary": "Product ops at an accounts-payable software firm.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-medius-benelux-product-operations-manager",
+        "reason": "Hal: finance software",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f118",
+      "title": "Global Studio Operations Manager",
+      "company": "MiQ",
+      "location": "London Area (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4487901605/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Ad-tech studio operations.",
+      "concern": "Ad-tech, not your sectors",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Studio operations at an ad-tech firm.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-miq-global-studio-operations-manager",
+        "reason": "Hal: ad-tech",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f119",
+      "title": "Operations Manager",
+      "company": "SGN",
+      "location": "Horley",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495995760/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Gas network field operations.",
+      "concern": "Utility field ops",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Gas network operations.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-sgn-operations-manager",
+        "reason": "Hal: gas utility field ops",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f120",
+      "title": "Supply Chain Program Manager",
+      "company": "Wayve",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4488836265/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Hardware supply chain.",
+      "concern": "Wrong discipline",
+      "track": "Project and programme management",
+      "summary": "Supply chain programme for self-driving cars.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-wayve-supply-chain-program-manager",
+        "reason": "Hal: hardware supply chain",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f121",
+      "title": "UK Logistics Manager",
+      "company": "Vanderlande",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4470164958/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Warehouse logistics.",
+      "concern": "Wrong discipline",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Logistics for a materials-handling company.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-vanderlande-uk-logistics-manager",
+        "reason": "Hal: warehouse logistics",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f122",
+      "title": "Product Operations Manager - 12 month contract",
+      "company": "Electronic Arts (EA)",
+      "location": "Stratford (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4490467422/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "strong",
+      "why": "Already applied.",
+      "concern": "",
+      "track": "Esports and gaming operations",
+      "summary": "EA product operations contract.",
+      "found_at": "2026-12-02T13:33",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-02-electronic-arts-ea-product-operations-manager-12-month-cont",
+        "reason": "Hal: already applied 18 Nov (duplicate listing)",
+        "at": "2026-12-02T13:33"
+      }
+    },
+    {
+      "id": "f123",
+      "title": "Senior UA Manager - Unannounced Project",
+      "company": "NaturalMotion",
+      "location": "London",
+      "pay": "",
+      "link": "https://hitmarker.net/jobs/naturalmotion-senior-ua-manager-unannounced-project-5722552",
+      "posted": "2026-11-27",
+      "source": "Hitmarker",
+      "via": "feed",
+      "fit": "strong",
+      "why": "Project and programme management: the title matches 'Senior Project Manager' and the advert uses the track's words",
+      "concern": "",
+      "track": "Project and programme management",
+      "summary": "Who We Are: NaturalMotion is an award-winning UK game studio dedicated to crafting world-class mobile experiences. Alongside our continued live-service development on CSR Racing 2 (#1 drag racing series of all time), our team is stepping into its next chapter with an ambitious, u",
       "found_at": "2026-12-02T13:45"
     }
   ],
   "runs": [
+    {
+      "at": "2026-11-20T10:53",
+      "via": "web",
+      "found": 0,
+      "note": "Fetch tool refuses the domain; read it by hand",
+      "source": "Guardian Jobs"
+    },
+    {
+      "at": "2026-11-21T14:37",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 16 looked possible from their titles, 16 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-11-21T14:37",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-11-21T14:37",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-11-21T14:37",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-11-21T14:37",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
     {
       "at": "2026-11-21T14:37",
       "via": "feed",
@@ -1745,6 +3006,188 @@
       "source": "Reed"
     },
     {
+      "at": "2026-11-28T09:05",
+      "via": "email",
+      "found": 6,
+      "note": "5 alert emails read, 38 roles seen, 6 queued",
+      "source": "LinkedIn Jobs"
+    },
+    {
+      "at": "2026-11-28T09:05",
+      "via": "email",
+      "found": 0,
+      "note": "No Indeed alert emails since 21 Nov",
+      "source": "Indeed UK"
+    },
+    {
+      "at": "2026-12-01T07:35",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 23 looked possible from their titles, 23 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "add REED_API_KEY to shared/job-search/.env",
+      "source": "Reed"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 0 looked possible from their titles, 0 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-01T07:36",
+      "via": "feed",
+      "found": 0,
+      "note": "HTTP 401",
+      "source": "Reed"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "web",
+      "found": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "source": "Event Industry Jobs"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "web",
+      "found": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "source": "Work in Sports"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "email",
+      "found": 1,
+      "note": "4 alert emails read, 24 roles seen, 17 queued, 1 kept",
+      "source": "LinkedIn Jobs"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "email",
+      "found": 0,
+      "note": "No Indeed alert emails since 28 Nov",
+      "source": "Indeed UK"
+    },
+    {
+      "at": "2026-12-01T07:38",
+      "via": "email",
+      "found": 0,
+      "note": "2 recommended contract roles; links are click-trackers blocked in the cloud, not queued",
+      "source": "Reed alerts"
+    },
+    {
+      "at": "2026-12-02T13:32",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 27 looked possible from their titles, 27 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-02T13:32",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-02T13:32",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-02T13:32",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-02T13:32",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-02T13:32",
+      "via": "feed",
+      "found": 0,
+      "note": "add REED_API_KEY to shared/job-search/.env",
+      "source": "Reed"
+    },
+    {
+      "at": "2026-12-02T13:33",
+      "via": "web",
+      "found": 0,
+      "note": "403 to automated readers",
+      "source": "Esports Insider jobs"
+    },
+    {
+      "at": "2026-12-02T13:33",
+      "via": "web",
+      "found": 0,
+      "note": "Fetch tool refuses the domain",
+      "source": "Guardian Jobs"
+    },
+    {
+      "at": "2026-12-02T13:33",
+      "via": "email",
+      "found": 6,
+      "note": "5 alert emails read, 29 roles seen and queued, 6 kept",
+      "source": "LinkedIn Jobs"
+    },
+    {
+      "at": "2026-12-02T13:33",
+      "via": "email",
+      "found": 0,
+      "note": "No Indeed alert emails since 1 Dec",
+      "source": "Indeed UK"
+    },
+    {
+      "at": "2026-12-02T13:33",
+      "via": "email",
+      "found": 0,
+      "note": "Recommended-jobs email not read; its links are click-trackers blocked in the cloud",
+      "source": "Reed alerts"
+    },
+    {
       "at": "2026-12-02T13:45",
       "via": "feed",
       "found": 1,
@@ -1787,7 +3230,7 @@
       "source": "Reed"
     }
   ],
-  "last_email_scan": "2026-11-21T13:05:00Z",
+  "last_email_scan": "2026-12-02T13:33:00Z",
   "sources": {
     "Hitmarker": {
       "total": 4,
@@ -1845,54 +3288,54 @@
     },
     "Event Industry Jobs": {
       "total": 0,
-      "last_checked": "2026-11-19T07:34",
-      "result": "empty",
+      "last_checked": "2026-12-01T07:38",
+      "result": "blocked",
       "found": 0,
-      "note": "Old URL now redirects to eventjobsite.com; only catering/box-office roles near Newcastle shown",
-      "failures": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "failures": 1,
       "last_ok": "2026-11-19T07:34"
     },
     "Work in Sports": {
       "total": 0,
-      "last_checked": "2026-11-19T07:34",
+      "last_checked": "2026-12-01T07:38",
       "result": "blocked",
       "found": 0,
-      "note": "403 to automated readers on this PC too",
-      "failures": 3
+      "note": "Host not reachable from the cloud session's network",
+      "failures": 4
     },
     "LinkedIn Jobs": {
-      "total": 22,
-      "last_checked": "2026-11-21T14:38",
+      "total": 35,
+      "last_checked": "2026-12-02T13:33",
       "result": "ok",
       "found": 6,
-      "note": "",
+      "note": "5 alert emails read, 29 roles seen and queued, 6 kept",
       "failures": 0,
-      "last_ok": "2026-11-21T14:38"
+      "last_ok": "2026-12-02T13:33"
     },
     "Indeed UK": {
       "total": 0,
-      "last_checked": "2026-11-21T14:38",
+      "last_checked": "2026-12-02T13:33",
       "result": "empty",
       "found": 0,
-      "note": "No Indeed alert emails",
+      "note": "No Indeed alert emails since 1 Dec",
       "failures": 0,
-      "last_ok": "2026-11-21T14:38"
+      "last_ok": "2026-12-02T13:33"
     },
     "Esports Insider jobs": {
       "total": 0,
-      "last_checked": "2026-11-20T10:53",
+      "last_checked": "2026-12-02T13:33",
       "result": "blocked",
       "found": 0,
-      "note": "403 to automated readers, from this PC too; read it by hand",
-      "failures": 2
+      "note": "403 to automated readers",
+      "failures": 3
     },
     "Guardian Jobs": {
       "total": 0,
-      "last_checked": "2026-11-20T10:53",
+      "last_checked": "2026-12-02T13:33",
       "result": "blocked",
       "found": 0,
-      "note": "Fetch tool refuses the domain; read it by hand",
-      "failures": 2
+      "note": "Fetch tool refuses the domain",
+      "failures": 3
     },
     "The Unit List": {
       "total": 0,
@@ -1912,11 +3355,11 @@
     },
     "Reed alerts": {
       "total": 0,
-      "last_checked": "2026-11-21T14:38",
+      "last_checked": "2026-12-02T13:33",
       "result": "empty",
       "found": 0,
-      "note": "Only the temporary-jobs digest; not read",
-      "last_ok": "2026-11-21T14:38",
+      "note": "Recommended-jobs email not read; its links are click-trackers blocked in the cloud",
+      "last_ok": "2026-12-02T13:33",
       "failures": 0
     }
   }
