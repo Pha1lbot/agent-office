@@ -17,7 +17,7 @@ Live events operations manager with 15 years' experience planning and delivering
 ### Head of Esports Operations, BLAST (Jun 2023 – Oct 2026)
 
 - Costed and pitched new tournament work with the product and commercial teams
-- Wrote the business case for a departmental OPEX budget covering equipment renewal, software and cross-event costs
+- Wrote business cases for departmental budgets and investment, setting out the need, the costs and the expected benefits
 - Managed third-party organisers delivering BLAST qualifiers, and was account manager for vendors including Challengermode
 - Set technical requirements for commercial partnerships
 - Led a six-person department running tournament operations across every BLAST ecosystem, including CS2, Dota 2, Brawl Stars, Fortnite, Rocket League and Rainbow Six

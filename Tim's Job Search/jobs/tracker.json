@@ -5096,7 +5096,7 @@
         }
       ],
       "verdict": "maybe",
-      "verdict_why": "Operations leadership at a funded start-up, at pay well above your ideal."
+      "verdict_why": "Pay and London-hybrid location fit well, but it's a recruitment platform matching into unnamed VC-backed EdTech startups rather than one defined role, with no EdTech or early-stage startup background on his CV."
     },
     {
       "id": "2026-12-02-formula-e-senior-accreditation-manager",
@@ -6525,7 +6525,8 @@
       "task": "Revise documents: Update cover letter.  - I was keen to apply for the chance to bring that experience to the Tier 2/3 golf events calendar.  Change to change so it's just gold instead of saying Tier 2/3. -  Wrote the business case for a departmental OPEX budget. Just leave as \"wrote business cases\"",
       "title": "Championship Manager @ DP World Tour",
       "at": "2026-12-02T16:14",
-      "done": false
+      "done": true,
+      "handled": "2026-12-02T20:10"
     },
     {
       "id": "i52",
@@ -6533,7 +6534,8 @@
       "task": "Revise documents: Update CV  - Wrote the business case for a departmental OPEX budget covering equipment renewal, software and cross-event costs Update to just writting business cases, doesn't matter that it was for my own OPEX budget",
       "title": "Championship Manager @ DP World Tour",
       "at": "2026-12-02T16:16",
-      "done": false
+      "done": true,
+      "handled": "2026-12-02T20:10"
     },
     {
       "id": "i53",
@@ -6549,7 +6551,8 @@
       "task": "Revise documents: Rewrite cover letter to just state wrote business cases (no need to go into details)  Also update so it doesn't say Tier 2/3 golf - Just label it as golf. In the final section insteaf of teir 2/3 of golf - Put something like to how my backgroudn could support a sport and passion i love",
       "title": "Championship Manager @ DP World Tour",
       "at": "2026-12-02T20:06",
-      "done": false
+      "done": true,
+      "handled": "2026-12-02T20:10"
     }
   ]
 }

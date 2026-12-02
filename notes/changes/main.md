@@ -11,6 +11,20 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-02: Job search: office changes — DP World Tour revised, Jumpstart EdTech scored
+
+Office changes run (`/cos office changes`), Tim not present — four inbox items (i51-i54).
+
+**DP World Tour Championship Manager revisions (i51, i52, i54):** three office requests, all about wording, consolidated into one Wren brief: drop "Tier 2/3" from the cover letter (now just "golf events calendar", and the closing line now says golf is a sport and passion of Tim's instead of referencing "the Tour's Tier 2/3 events"), and change the BLAST business-case bullet in both the cover letter and `cv.json` to the general cv-bank wording ("wrote business cases for departmental budgets...") instead of naming his own OPEX budget specifically. Rebuilt via `make_docs.py`; fact check now passes clean (the only previous flag was the advert's own "3", which is no longer in the letter). Role stays `drafted`.
+
+**Jumpstart Operations Lead at EdTech startups (i53):** Tim had set this straight to `drafted` from the office with no listing yet. Rita read the LinkedIn advert and wrote `listing.md`: fit 3, verdict maybe — pay (£70-100k) and London-hybrid location fit well, but it's a recruitment platform placing into unnamed VC-backed EdTech startups rather than one defined role, with no EdTech or early-stage-startup background on Tim's CV. Set fit/verdict in the tracker, then briefed Wren to draft the CV and cover letter from that listing.
+
+**Why:** Tim's own requests from the office dashboard, queued in the inbox for the next automated run.
+
+**How to check it:** Open the DP World Tour role's cover letter/CV in the office. For Jumpstart EdTech, check `listing.md` and the new draft once Wren finishes.
+
+**Open items:** Jumpstart EdTech's draft was still being written by Wren when this entry was logged — see the next entry if one follows, or check the role's `notes.md` for any gaps she flagged.
+
 ### 2026-12-02: CV bank: business-case line broadened
 
 **What changed:**
