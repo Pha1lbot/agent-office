@@ -4427,6 +4427,13 @@
       "role": "2026-11-16-formula-e-senior-paddock-and-logistics-manager",
       "done": false,
       "created": "2026-11-24"
+    },
+    {
+      "id": "a20",
+      "text": "Posting looks closed: Senior Project Manager (AI Adoption) @ Pontoon: the advert page is gone (HTTP 404). Check the advert, and skip the role if it's gone.",
+      "role": "2026-11-16-pontoon-senior-project-manager-ai-adoption",
+      "done": false,
+      "created": "2026-12-02"
     }
   ],
   "inbox": [

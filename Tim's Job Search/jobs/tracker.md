@@ -14,6 +14,7 @@ found: 3 · shortlisted: 1 · drafted: 7 · applied: 9 · rejected: 1 · skipped
 - Access Jobs and The Unit List have gone (one is a domain for sale, the other has no job adverts any more). Take them out of the search?
 - Rita scored Fever Regional Manager fit 2, verdict skip (advert wants MBA/consulting/P&L experience, excludes event-production backgrounds) - but you'd already shortlisted it. Still draft a CV, or drop it?
 - Formula E Senior Paddock and Logistics Manager: closing date (13 Nov) has passed and it needs sustained international touring, a deal-breaker on your preferences. Drafting anyway per your request, but worth checking before you spend more time on it.
+- Posting looks closed: Senior Project Manager (AI Adoption) @ Pontoon: the advert page is gone (HTTP 404). Check the advert, and skip the role if it's gone.
 
 ## Roles
 

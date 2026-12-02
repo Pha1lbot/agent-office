@@ -1556,51 +1556,26 @@
         "reason": "",
         "at": "2026-11-26T09:13"
       }
+    },
+    {
+      "id": "f70",
+      "title": "Senior UA Manager - Unannounced Project",
+      "company": "NaturalMotion",
+      "location": "London",
+      "pay": "",
+      "link": "https://hitmarker.net/jobs/naturalmotion-senior-ua-manager-unannounced-project-5722552",
+      "posted": "2026-11-27",
+      "source": "Hitmarker",
+      "via": "feed",
+      "fit": "strong",
+      "why": "Project and programme management: the title matches 'Senior Project Manager' and the advert uses the track's words",
+      "concern": "",
+      "track": "Project and programme management",
+      "summary": "Who We Are: NaturalMotion is an award-winning UK game studio dedicated to crafting world-class mobile experiences. Alongside our continued live-service development on CSR Racing 2 (#1 drag racing series of all time), our team is stepping into its next chapter with an ambitious, u",
+      "found_at": "2026-12-02T13:45"
     }
   ],
   "runs": [
-    {
-      "at": "2026-11-20T10:53",
-      "via": "web",
-      "found": 0,
-      "note": "Fetch tool refuses the domain; read it by hand",
-      "source": "Guardian Jobs"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 16 looked possible from their titles, 16 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
     {
       "at": "2026-11-21T14:37",
       "via": "feed",
@@ -1768,63 +1743,105 @@
       "found": 2,
       "note": "805 results read",
       "source": "Reed"
+    },
+    {
+      "at": "2026-12-02T13:45",
+      "via": "feed",
+      "found": 1,
+      "note": "5000 jobs listed, 68 looked possible from their titles, 68 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-02T13:45",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-02T13:45",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-02T13:45",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-02T13:45",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-02T13:46",
+      "via": "feed",
+      "found": 0,
+      "note": "814 results read",
+      "source": "Reed"
     }
   ],
   "last_email_scan": "2026-11-21T13:05:00Z",
   "sources": {
     "Hitmarker": {
-      "total": 3,
-      "last_checked": "2026-11-26T09:11",
+      "total": 4,
+      "last_checked": "2026-12-02T13:45",
       "result": "ok",
-      "found": 0,
-      "note": "5000 jobs listed, 71 looked possible from their titles, 71 read",
-      "last_ok": "2026-11-26T09:11",
+      "found": 1,
+      "note": "5000 jobs listed, 68 looked possible from their titles, 68 read",
+      "last_ok": "2026-12-02T13:45",
       "failures": 0
     },
     "Company hiring pages: Greenhouse": {
       "total": 0,
-      "last_checked": "2026-11-26T09:11",
+      "last_checked": "2026-12-02T13:45",
       "result": "ok",
       "found": 0,
       "note": "7 of 7 boards read",
-      "last_ok": "2026-11-26T09:11",
+      "last_ok": "2026-12-02T13:45",
       "failures": 0
     },
     "Company hiring pages: Lever": {
       "total": 0,
-      "last_checked": "2026-11-26T09:11",
+      "last_checked": "2026-12-02T13:45",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-11-26T09:11",
+      "last_ok": "2026-12-02T13:45",
       "failures": 0
     },
     "Company hiring pages: Ashby": {
       "total": 0,
-      "last_checked": "2026-11-26T09:11",
+      "last_checked": "2026-12-02T13:45",
       "result": "ok",
       "found": 0,
       "note": "3 of 3 boards read",
-      "last_ok": "2026-11-26T09:11",
+      "last_ok": "2026-12-02T13:45",
       "failures": 0
     },
     "Company hiring pages: SmartRecruiters": {
       "total": 0,
-      "last_checked": "2026-11-26T09:11",
+      "last_checked": "2026-12-02T13:45",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-11-26T09:11",
+      "last_ok": "2026-12-02T13:45",
       "failures": 0
     },
     "Reed": {
       "total": 16,
-      "last_checked": "2026-11-26T09:12",
+      "last_checked": "2026-12-02T13:46",
       "result": "ok",
-      "found": 2,
-      "note": "805 results read",
+      "found": 0,
+      "note": "814 results read",
       "failures": 0,
-      "last_ok": "2026-11-26T09:12"
+      "last_ok": "2026-12-02T13:46"
     },
     "Event Industry Jobs": {
       "total": 0,
