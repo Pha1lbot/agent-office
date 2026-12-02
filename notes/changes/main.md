@@ -11,6 +11,22 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-02: Job search: sorted Scout's finds, 0 new leads, 1 dismissed
+
+The office started Hal automatically ("sort Scout's finds") for 1 item Scout had queued locally (f123, NaturalMotion "Senior UA Manager - Unannounced Project", tagged strong fit / Project and programme management by Scout). The title is actually a User Acquisition (marketing) role, which Tim's preferences exclude, and the job was already tracked and skipped from a cloud session's 28 Nov daily search under a different found id — so it was dismissed as a duplicate rather than re-added, and `jobs/today.md`'s Dismissed count and list were updated by hand (23 → 24) rather than through `found take`, since that command refuses to re-add an already-tracked URL. No coverage line was needed: today's full daily search had already run (from a cloud session) and `jobs/today.md` was already today's.
+
+### 2026-12-02: Startup merge: resolved a diverged `main` after this PC's local commit and 5 cloud-session commits landed independently
+
+**What changed:** `jobs/tracker.json`, `jobs/found.json`, `jobs/scout-state.json` and `jobs/tracker.md` (merge commit b237ae1). Local `main` had one commit ("sorted Scout's finds") not yet on `origin/main`, and `origin/main` had five newer daily-search/office commits from cloud sessions; `git pull` reported a genuine content conflict in all four tracker data files.
+
+**Why:** The session's start-up `git pull` hook failed with "Not possible to fast-forward". These files are appended to independently by Scout runs on different machines/sessions, so a line-based conflict was expected; resolving it needed to preserve both sides' additions rather than pick one side wholesale.
+
+**Decisions:** Wrote a one-off Python 3-way structural merge (base = merge-base commit 58ad759) instead of hand-editing conflict markers in a 6,000+ line JSON file: merged `roles`/`actions`/`items` lists by `id` (union, keep whichever side added or changed an entry), picked the newer timestamp for `found.sources.*` status records and `scout-state.json`'s `seen`/`opened`/`queued`/`flagged` date maps, and unioned `found.json`'s `runs` log by content. Two id collisions surfaced where both sides had independently assigned the next sequential id to a *different* new entry (`tracker.json` action `a20`, `found.json` item `f123`-equivalent): kept the origin side under the original id and renumbered this PC's addition to a fresh free id rather than letting one side's new entry silently overwrite the other's. `tracker.md` was then rebuilt from the merged `tracker.json` with `tracker.py render` rather than merged as text. `jobs/today.md` and this notes file had no real conflict (this PC's local commit never touched them), so git merged those cleanly on its own.
+
+**How to check it:** `git log --oneline -3` shows merge commit b237ae1 with both parents; `python shared/tools/tracker.py list --summary` and `found sources` read back cleanly; no duplicate `id` values across `tracker.json`'s `roles`/`actions` or `found.json`'s `items` (checked with a short script during the merge, not kept in the repo).
+
+**Open items:** None — the merge is pushed and `main` is up to date with `origin/main`.
+
 - 2026-12-02: Job search: daily search, 6 new leads, 23 dismissed (run from a cloud session at Tim's request; Reed search not reached from the cloud; Esports Insider and Guardian Jobs blocked again, so an action was added suggesting Tim check them by hand; a repeat LinkedIn listing of the EA role Tim already applied for was dismissed).
 
 - 2026-12-01: Job search: daily search, 1 new lead, 16 dismissed (run from a cloud session at Tim's request; Reed search, Event Industry Jobs and Work in Sports not reached from the cloud; one-tap question added about the Reed Head of Events rejection email; Pontoon advert flagged as gone).

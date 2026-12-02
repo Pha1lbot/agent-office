@@ -8,11 +8,12 @@
 5. **Head of Operations, Stylist Studios (DC Thomson)**: London, hybrid. Pay not shown. Head of Operations for a media content studio; publishing rather than live events.
 6. **Operations Lead, EdTech start-ups (Jumpstart)**: London, hybrid, £70–100k. Operations lead at a funded start-up; a recruiter listing, so the employer isn't named.
 
-## Dismissed (23)
-All from LinkedIn alerts:
+## Dismissed (24)
+All from LinkedIn alerts unless noted:
 - Not your sectors or wrong kind of work: Allwyn (lottery games, Watford), Sky (broadcast change), F1 Commercial Producer, FA Senior Creative Producer, ARK (marketing), Nevis, AWE, Elior, Freenow, Luca Faloni, TikTok, Grafana (marketing ops), Mistral (on-site), Via/Citymapper, Medius, MiQ, SGN, Wayve, Vanderlande
 - Fintech: Cleo, Capital on Tap, Wise
 - EA Product Operations Manager: a repeat of the role you applied for on 18 Nov
+- NaturalMotion Senior UA Manager (Hitmarker): a repeat of the role already tracked and skipped from the 28 Nov run; it's User Acquisition/marketing, not project management
 Restore any from Leads → Dismissed.
 
 ## How the search went
