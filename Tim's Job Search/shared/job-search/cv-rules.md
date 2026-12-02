@@ -6,7 +6,7 @@ Wren (the Writer) follows these for every CV and cover letter. Tim wrote them in
 - Never invent numbers, achievements or experience.
 - No education section.
 - British English.
-- Keep the touring and comedy tour work and the departmental OPEX business case if they are in the base CV.
+- Keep the touring and comedy tour work and the line about writing business cases if they are in the base CV.
 
 ## Template and details (added 2026-11-08 from the handover)
 
