@@ -6561,7 +6561,8 @@
       "task": "Revise documents: update the section regarding about account manager for vendors. We don't need to name who that vendor is.  Also update CV regarding business cases. Dont need to go into details what they were about",
       "title": "Championship Manager @ DP World Tour",
       "at": "2026-12-02T20:42",
-      "done": false
+      "done": true,
+      "handled": "2026-12-02T20:45"
     }
   ]
 }

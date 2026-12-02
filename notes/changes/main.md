@@ -11,6 +11,18 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-02: Job search: office changes — DP World Tour revised again (i55)
+
+Office changes run (`/cos office changes`), Tim not present — one inbox item (i55).
+
+**DP World Tour Championship Manager revisions (i55):** Tim asked to remove the named vendor (Challengermode) from the account-manager-for-vendors section — now reads generically as "account manager for vendors" — and to trim the business-cases bullet down to "wrote business cases for departmental budgets and investment" without naming what they covered. Briefed Wren; she updated `cv.json` and `cover-letter.md` and rebuilt via `make_docs.py` (fact check passed clean, no page warnings). Role stays `drafted`.
+
+**Why:** Tim's own request from the role page's "Ask Wren for changes".
+
+**How to check it:** Open the DP World Tour role's CV and cover letter in the office.
+
+**Open items:** none; Tim to review the draft next time he's in the office.
+
 ### 2026-12-02: Job search: office changes — DP World Tour revised, Jumpstart EdTech scored
 
 Office changes run (`/cos office changes`), Tim not present — four inbox items (i51-i54).

@@ -8,7 +8,7 @@ Epsom, Surrey · 07872 571569 · tim.everard@hotmail.co.uk · linkedin.com/in/ti
 
 ## Profile
 
-Live events operations manager with 15 years' experience planning and delivering major sporting and entertainment events end to end, from theatre and TV studio builds to heading Esports Operations at BLAST. Experienced in costing and pitching new event work, writing budget business cases, and managing venues, equipment and supplier contracts for 60+ flagship events and 300+ qualifiers a year across 13 countries. Managed €12m+ in budgets, built and managed relationships with freelance and vendor suppliers including Challengermode, and acted as the main point of contact for external stakeholders such as FACEIT, ESIC and BLAST Premier teams. Comfortable troubleshooting on-site, from the production gallery to event day, with production experience at venues including Formula E, MCM and EGX. Holds the R&A Online Certificate (Level 1).
+Live events operations manager with 15 years' experience planning and delivering major sporting and entertainment events end to end, from theatre and TV studio builds to heading Esports Operations at BLAST. Experienced in costing and pitching new event work, writing budget business cases, and managing venues, equipment and supplier contracts for 60+ flagship events and 300+ qualifiers a year across 13 countries. Managed €12m+ in budgets, built and managed relationships with freelance and vendor suppliers, and acted as the main point of contact for external stakeholders such as FACEIT, ESIC and BLAST Premier teams. Comfortable troubleshooting on-site, from the production gallery to event day, with production experience at venues including Formula E, MCM and EGX. Holds the R&A Online Certificate (Level 1).
 
 **In numbers:** 60+ flagship esports events · 300+ qualifiers · 13 countries · 2,000+ freelancers · €12m+ in budgets
 
@@ -17,8 +17,8 @@ Live events operations manager with 15 years' experience planning and delivering
 ### Head of Esports Operations, BLAST (Jun 2023 – Oct 2026)
 
 - Costed and pitched new tournament work with the product and commercial teams
-- Wrote business cases for departmental budgets and investment, setting out the need, the costs and the expected benefits
-- Managed third-party organisers delivering BLAST qualifiers, and was account manager for vendors including Challengermode
+- Wrote business cases for departmental budgets and investment
+- Managed third-party organisers delivering BLAST qualifiers, and was account manager for vendors
 - Set technical requirements for commercial partnerships
 - Led a six-person department running tournament operations across every BLAST ecosystem, including CS2, Dota 2, Brawl Stars, Fortnite, Rocket League and Rainbow Six
 - Responsible for tournament prize money
