@@ -42,7 +42,7 @@ Esports and live events operations leader with 15 years' experience, from theatr
 - Responsible for tournament prize money
 - Wrote and enforced tournament rulebooks to uphold competitive integrity
 - Costed and pitched new tournament work with the product and commercial teams
-- Wrote the business case for a departmental OPEX budget covering equipment renewal, software and cross-event costs
+- Wrote business cases for departmental budgets and investment, setting out the need, the costs and the expected benefits
 - Set technical requirements for commercial partnerships
 
 ### Tournament Operations Manager, BLAST (Jan 2020 – Jun 2023)

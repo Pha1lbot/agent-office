@@ -11,6 +11,20 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-02: CV bank: business-case line broadened
+
+**What changed:**
+- `Tim's Job Search/shared/job-search/cv/cv-bank.md` and `cv/base-cv.json`: the BLAST line "Wrote the business case for a departmental OPEX budget covering equipment renewal, software and cross-event costs" now reads "Wrote business cases for departmental budgets and investment, setting out the need, the costs and the expected benefits".
+- `cv-rules.md`: the keep-this-line rule now names "the line about writing business cases" instead of the OPEX business case.
+
+**Why:** Tim asked for it to read as writing business cases in general, worded more strongly.
+
+**Decisions:** No new numbers, approvals or outcomes were added, because the CV rules forbid inventing them. It only describes what a business case covers.
+
+**How to check it:** Open CVs, then Read it, in the office. The BLAST section shows the new line.
+
+**Open items:** CVs already drafted keep the old wording until Wren redrafts them.
+
 ### 2026-12-02: Job search: correcting the entry below — a fabricated CV claim, and a subagent writing to the tracker directly
 
 Following up on the entry below: two things in it needed fixing, found while checking Wren's drafts before telling Tim they were ready.
