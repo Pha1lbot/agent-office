@@ -23,7 +23,9 @@ Office changes run (`/cos office changes`), Tim not present — four inbox items
 
 **How to check it:** Open the DP World Tour role's cover letter/CV in the office. For Jumpstart EdTech, check `listing.md` and the new draft once Wren finishes.
 
-**Open items:** Jumpstart EdTech's draft was still being written by Wren when this entry was logged — see the next entry if one follows, or check the role's `notes.md` for any gaps she flagged.
+Wren has since drafted the CV and cover letter from that listing; fact check passed clean. She flagged two things in the role's `notes.md` for Tim: no EdTech/VC-backed early-stage startup experience is in the CV bank, so none is claimed (he can add an `extra-*.md` if he has relevant exposure); and the CV headline uses "Scaling Operations Leader" rather than echoing the advert's "Operations Lead" title, per the CV rules on titles. Cover letter stays fairly generic since the platform matches into unnamed companies.
+
+**Open items:** none outstanding from this run; Tim to review both drafts (DP World Tour and Jumpstart EdTech) when he's next in the office.
 
 ### 2026-12-02: CV bank: business-case line broadened
 
