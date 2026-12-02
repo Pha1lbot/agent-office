@@ -4287,7 +4287,7 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 2,
-      "status": "shortlisted",
+      "status": "drafted",
       "notes": "Track: Head of Operations at scale-ups; Concern: Recruiter listing; the actual employer isn't named",
       "found": "2026-11-28",
       "updated": "2026-12-02",
@@ -4300,6 +4300,11 @@
         {
           "date": "2026-12-02",
           "status": "shortlisted",
+          "by": "tim"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "drafted",
           "by": "tim"
         }
       ],
@@ -4976,7 +4981,7 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 11,
-      "status": "shortlisted",
+      "status": "drafted",
       "notes": "Track: Sports and venues operations; Concern: Manager title; level to check",
       "found": "2026-12-02",
       "updated": "2026-12-02",
@@ -4989,6 +4994,11 @@
         {
           "date": "2026-12-02",
           "status": "shortlisted",
+          "by": "tim"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "drafted",
           "by": "tim"
         }
       ],
@@ -5077,7 +5087,7 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 5,
-      "status": "shortlisted",
+      "status": "drafted",
       "notes": "Track: Sports and venues operations; Concern: Pay at your minimum; race travel",
       "found": "2026-12-02",
       "updated": "2026-12-02",
@@ -5090,6 +5100,11 @@
         {
           "date": "2026-12-02",
           "status": "shortlisted",
+          "by": "tim"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "drafted",
           "by": "tim"
         }
       ],

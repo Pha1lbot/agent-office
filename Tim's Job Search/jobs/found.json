@@ -2791,7 +2791,13 @@
       "concern": "",
       "track": "Project and programme management",
       "summary": "Who We Are: NaturalMotion is an award-winning UK game studio dedicated to crafting world-class mobile experiences. Alongside our continued live-service development on CSR Racing 2 (#1 drag racing series of all time), our team is stepping into its next chapter with an ambitious, u",
-      "found_at": "2026-12-02T13:45"
+      "found_at": "2026-12-02T13:45",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-11-28-naturalmotion-senior-ua-manager-unannounced-project",
+        "reason": "Hal: already tracked and skipped from the 28 Nov run; it's a User Acquisition/marketing role, not project management, despite the track tag",
+        "at": "2026-12-02T14:00"
+      }
     }
   ],
   "runs": [
