@@ -18,7 +18,7 @@ found: 12 · shortlisted: 1 · drafted: 10 · applied: 8 · rejected: 2 · skipp
 - Reed's Head of Events role (ref 57519147, applied 20 Nov) sent a rejection email this morning (1 Dec). Mark it rejected?
 - Esports Insider jobs and Guardian Jobs block automated reading every run (403 / refused), so they're never checked for you. Worth a quick look by hand now and then: esportsinsider.com/jobs and jobs.theguardian.com.
 - Posting looks closed: Senior Project Manager (AI Adoption) @ Pontoon: the advert page is gone (HTTP 404). Check the advert, and skip the role if it's gone.
-- Wren noticed the cv.json/cover-letter.md/notes.md files for the 3 roles drafted today (Formula E, DP World Tour, Jumpstart) changed on disk mid-session, not from her own edits - dropped salutations and a certificate detail, which she restored. Worth checking nothing else is writing to those files at the same time.
+- Checked into this myself: the files weren't tampered with by an outside actor - the office's own background sync was auto-committing jobs/ files mid-session while Wren (briefed only to draft, not touch the tracker) also revised Jumpstart's fit/verdict herself and wrote her own notes.md entry, which the sync then committed and pushed as 'Job search: drafted CVs...' without me running that commit. I reverted Jumpstart to Rita's fit 3/maybe (its real gaps - unnamed employer, no strategy/consulting background - stand). I also found and fixed a real fabrication Wren's draft left behind: DP World Tour's cv.json/cv.md profile and skills claimed you're 'booked onto the R&A Level 2 Rules of Golf course in January 2027' - not in your CV bank. It looks pulled from a one-off cover-letter line added for the PGA National Tournaments Manager application on 12 Nov, where your notes say you confirmed it was true for that application. If it's still true, want it added to shared/job-search/cv/cv-bank.md so future drafts can use it correctly? Rebuilt DP World Tour's CV/cover letter without it either way.
 
 ## Roles
 
@@ -43,7 +43,7 @@ found: 12 · shortlisted: 1 · drafted: 10 · applied: 8 · rejected: 2 · skipp
 | drafted | 1 | [Senior Paddock and Logistics Manager](https://www.linkedin.com/jobs/view/4491094037/) | Formula E |  | London | 2 |  | 2026-11-24 |
 | drafted | 2 | [Events Operations Lead](https://www.linkedin.com/jobs/view/4487337038/) | McLaren Automotive Ltd |  | Woking | 3 |  | 2026-11-19 |
 | drafted | 2 | [AI & Digital Adoption Manager - London](https://www.reed.co.uk/jobs/ai-digital-adoption-manager-london/57597347) | Circle Recruitment | £65,000 - £74,500 | London | 3 |  | 2026-11-24 |
-| drafted | 2 | [Operations Lead at VC backed Sport & Fitness startups (£70-100k)](https://www.linkedin.com/jobs/view/4495269696/) | Jumpstart | £70K-£100K | London Area (Hybrid) | 4 |  | 2026-12-02 |
+| drafted | 2 | [Operations Lead at VC backed Sport & Fitness startups (£70-100k)](https://www.linkedin.com/jobs/view/4495269696/) | Jumpstart | £70K-£100K | London Area (Hybrid) | 3 |  | 2026-12-02 |
 | drafted | 3 | [Event Operations Administrator](https://www.linkedin.com/jobs/view/4493689363/?trackingId=wM2e5w0QQc%2Bad7fCW5wU6A%3D%3D) | Formula 1 |  |  | 1 |  | 2026-11-24 |
 | drafted | 5 | [Senior Accreditation Manager](https://www.linkedin.com/jobs/view/4492102134/) | Formula E | £50K-£55K / year | London (Hybrid) | 3 |  | 2026-12-02 |
 | drafted | 11 | [Championship Manager](https://www.linkedin.com/jobs/view/4496633181/) | DP World Tour |  | Wentworth, Surrey | 3 |  | 2026-12-02 |
