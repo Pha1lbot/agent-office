@@ -6026,6 +6026,13 @@
       "role": "2026-11-16-pontoon-senior-project-manager-ai-adoption",
       "done": false,
       "created": "2026-12-02"
+    },
+    {
+      "id": "a25",
+      "text": "Wren noticed the cv.json/cover-letter.md/notes.md files for the 3 roles drafted today (Formula E, DP World Tour, Jumpstart) changed on disk mid-session, not from her own edits - dropped salutations and a certificate detail, which she restored. Worth checking nothing else is writing to those files at the same time.",
+      "role": "",
+      "done": false,
+      "created": "2026-12-02"
     }
   ],
   "inbox": [
@@ -6458,7 +6465,8 @@
       "task": "Draft a tailored CV and cover letter",
       "title": "Senior Accreditation Manager @ Formula E",
       "at": "2026-12-02T13:54",
-      "done": false
+      "done": true,
+      "handled": "2026-12-02T14:07"
     },
     {
       "id": "i49",
@@ -6466,7 +6474,8 @@
       "task": "Draft a tailored CV and cover letter",
       "title": "Championship Manager @ DP World Tour",
       "at": "2026-12-02T13:54",
-      "done": false
+      "done": true,
+      "handled": "2026-12-02T14:07"
     },
     {
       "id": "i50",
@@ -6474,7 +6483,8 @@
       "task": "Draft a tailored CV and cover letter",
       "title": "Operations Lead at VC backed Sport & Fitness startups (£70-100k) @ Jumpstart",
       "at": "2026-12-02T13:54",
-      "done": false
+      "done": true,
+      "handled": "2026-12-02T14:07"
     }
   ]
 }

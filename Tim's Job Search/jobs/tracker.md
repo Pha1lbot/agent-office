@@ -18,6 +18,7 @@ found: 12 · shortlisted: 1 · drafted: 10 · applied: 8 · rejected: 2 · skipp
 - Reed's Head of Events role (ref 57519147, applied 20 Nov) sent a rejection email this morning (1 Dec). Mark it rejected?
 - Esports Insider jobs and Guardian Jobs block automated reading every run (403 / refused), so they're never checked for you. Worth a quick look by hand now and then: esportsinsider.com/jobs and jobs.theguardian.com.
 - Posting looks closed: Senior Project Manager (AI Adoption) @ Pontoon: the advert page is gone (HTTP 404). Check the advert, and skip the role if it's gone.
+- Wren noticed the cv.json/cover-letter.md/notes.md files for the 3 roles drafted today (Formula E, DP World Tour, Jumpstart) changed on disk mid-session, not from her own edits - dropped salutations and a certificate detail, which she restored. Worth checking nothing else is writing to those files at the same time.
 
 ## Roles
 
