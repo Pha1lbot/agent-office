@@ -3570,7 +3570,7 @@
       "url": "https://www.linkedin.com/jobs/view/4486847589/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 6,
+      "priority": 4,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: on-site; Manager level",
       "found": "2026-11-19",
@@ -4262,7 +4262,7 @@
       "url": "https://www.reed.co.uk/jobs/technical-program-manager-ai-product-operations/57613379",
       "source": "Reed",
       "fit": 3,
-      "priority": 7,
+      "priority": 5,
       "status": "found",
       "notes": "Track: AI operations, enablement and transformation; Concern: recruiter's advert (employer may not be named); Posted 2026-11-25",
       "found": "2026-11-26",
@@ -4287,15 +4287,20 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 2,
-      "status": "found",
+      "status": "shortlisted",
       "notes": "Track: Head of Operations at scale-ups; Concern: Recruiter listing; the actual employer isn't named",
       "found": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-12-02",
       "history": [
         {
           "date": "2026-11-28",
           "status": "found",
           "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "shortlisted",
+          "by": "tim"
         }
       ],
       "verdict": "maybe",
@@ -4310,7 +4315,7 @@
       "url": "https://www.linkedin.com/jobs/view/4495816641/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 8,
+      "priority": 6,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: Likely heavy travel; pay not shown",
       "found": "2026-11-28",
@@ -4334,7 +4339,7 @@
       "url": "https://www.linkedin.com/jobs/view/4495528710/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 9,
+      "priority": 7,
       "status": "found",
       "notes": "Track: Live events and event production; Concern: May be junior to your level; pay not shown",
       "found": "2026-11-28",
@@ -4358,7 +4363,7 @@
       "url": "https://www.linkedin.com/jobs/view/4495212269/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 10,
+      "priority": 8,
       "status": "found",
       "notes": "Track: Esports and gaming operations; Concern: On-site; 'enterprise operations' may mean IT",
       "found": "2026-11-28",
@@ -4382,7 +4387,7 @@
       "url": "https://www.linkedin.com/jobs/view/4492661757/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 3,
+      "priority": 2,
       "status": "found",
       "notes": "Track: Head of Operations at scale-ups; Concern: Sector not stated (likely security or facilities)",
       "found": "2026-11-28",
@@ -4466,7 +4471,7 @@
       "url": "https://www.linkedin.com/jobs/view/4494373389/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 11,
+      "priority": 9,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: Team Lead title may be below your level",
       "found": "2026-12-01",
@@ -4970,8 +4975,8 @@
       "url": "https://www.linkedin.com/jobs/view/4496633181/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 12,
-      "status": "found",
+      "priority": 11,
+      "status": "shortlisted",
       "notes": "Track: Sports and venues operations; Concern: Manager title; level to check",
       "found": "2026-12-02",
       "updated": "2026-12-02",
@@ -4980,6 +4985,11 @@
           "date": "2026-12-02",
           "status": "found",
           "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "shortlisted",
+          "by": "tim"
         }
       ],
       "verdict": "maybe",
@@ -4994,7 +5004,7 @@
       "url": "https://www.linkedin.com/jobs/view/4488315225/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 13,
+      "priority": 10,
       "status": "found",
       "notes": "Track: Esports and gaming operations; Concern: Specialist title, likely below your level",
       "found": "2026-12-02",
@@ -5018,7 +5028,7 @@
       "url": "https://www.linkedin.com/jobs/view/4496720245/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 14,
+      "priority": 11,
       "status": "found",
       "notes": "Track: Head of Operations at scale-ups; Concern: Media/publishing studio, not live events",
       "found": "2026-12-02",
@@ -5042,7 +5052,7 @@
       "url": "https://www.linkedin.com/jobs/view/4496314993/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 4,
+      "priority": 3,
       "status": "found",
       "notes": "Track: Head of Operations at scale-ups; Concern: EdTech sector; recruiter listing, employer not named",
       "found": "2026-12-02",
@@ -5067,7 +5077,7 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 5,
-      "status": "found",
+      "status": "shortlisted",
       "notes": "Track: Sports and venues operations; Concern: Pay at your minimum; race travel",
       "found": "2026-12-02",
       "updated": "2026-12-02",
@@ -5076,6 +5086,11 @@
           "date": "2026-12-02",
           "status": "found",
           "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "shortlisted",
+          "by": "tim"
         }
       ],
       "verdict": "maybe",
@@ -5090,7 +5105,7 @@
       "url": "https://www.linkedin.com/jobs/view/4487737989/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 15,
+      "priority": 12,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: Likely heavy race travel (deal-breaker if constant)",
       "found": "2026-12-02",
@@ -6420,6 +6435,30 @@
       "at": "2026-11-24T19:58",
       "done": true,
       "handled": "2026-11-24T20:00"
+    },
+    {
+      "id": "i48",
+      "role": "2026-12-02-formula-e-senior-accreditation-manager",
+      "task": "Draft a tailored CV and cover letter",
+      "title": "Senior Accreditation Manager @ Formula E",
+      "at": "2026-12-02T13:54",
+      "done": false
+    },
+    {
+      "id": "i49",
+      "role": "2026-12-02-dp-world-tour-championship-manager",
+      "task": "Draft a tailored CV and cover letter",
+      "title": "Championship Manager @ DP World Tour",
+      "at": "2026-12-02T13:54",
+      "done": false
+    },
+    {
+      "id": "i50",
+      "role": "2026-11-28-jumpstart-operations-lead-at-vc-backed-sport-fitne",
+      "task": "Draft a tailored CV and cover letter",
+      "title": "Operations Lead at VC backed Sport & Fitness startups (£70-100k) @ Jumpstart",
+      "at": "2026-12-02T13:54",
+      "done": false
     }
   ]
 }
