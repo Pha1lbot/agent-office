@@ -3570,7 +3570,7 @@
       "url": "https://www.linkedin.com/jobs/view/4486847589/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 4,
+      "priority": 6,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: on-site; Manager level",
       "found": "2026-11-19",
@@ -4262,7 +4262,7 @@
       "url": "https://www.reed.co.uk/jobs/technical-program-manager-ai-product-operations/57613379",
       "source": "Reed",
       "fit": 3,
-      "priority": 5,
+      "priority": 7,
       "status": "found",
       "notes": "Track: AI operations, enablement and transformation; Concern: recruiter's advert (employer may not be named); Posted 2026-11-25",
       "found": "2026-11-26",
@@ -4310,7 +4310,7 @@
       "url": "https://www.linkedin.com/jobs/view/4495816641/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 6,
+      "priority": 8,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: Likely heavy travel; pay not shown",
       "found": "2026-11-28",
@@ -4334,7 +4334,7 @@
       "url": "https://www.linkedin.com/jobs/view/4495528710/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 7,
+      "priority": 9,
       "status": "found",
       "notes": "Track: Live events and event production; Concern: May be junior to your level; pay not shown",
       "found": "2026-11-28",
@@ -4358,7 +4358,7 @@
       "url": "https://www.linkedin.com/jobs/view/4495212269/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 8,
+      "priority": 10,
       "status": "found",
       "notes": "Track: Esports and gaming operations; Concern: On-site; 'enterprise operations' may mean IT",
       "found": "2026-11-28",
@@ -4466,7 +4466,7 @@
       "url": "https://www.linkedin.com/jobs/view/4494373389/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 9,
+      "priority": 11,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: Team Lead title may be below your level",
       "found": "2026-12-01",
@@ -4960,6 +4960,840 @@
       "verdict": "skip",
       "verdict_why": "Field hardware installation management.",
       "reason": "Hal: field installations, wrong discipline"
+    },
+    {
+      "id": "2026-12-02-dp-world-tour-championship-manager",
+      "title": "Championship Manager",
+      "company": "DP World Tour",
+      "location": "Wentworth, Surrey",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4496633181/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 12,
+      "status": "found",
+      "notes": "Track: Sports and venues operations; Concern: Manager title; level to check",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Runs a tour championship event close to Epsom, matching your tournament and live-event operations."
+    },
+    {
+      "id": "2026-12-02-esl-faceit-group-senior-travel-event-operations-specialis",
+      "title": "Senior Travel & Event Operations Specialist",
+      "company": "ESL FACEIT Group",
+      "location": "London (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4488315225/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 13,
+      "status": "found",
+      "notes": "Track: Esports and gaming operations; Concern: Specialist title, likely below your level",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Esports event and travel operations, exactly your BLAST background."
+    },
+    {
+      "id": "2026-12-02-dc-thomson-head-of-operations-stylist-studios",
+      "title": "Head of Operations, Stylist Studios",
+      "company": "DC Thomson",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4496720245/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 14,
+      "status": "found",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Media/publishing studio, not live events",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Head of Operations for a content studio, using your studio builds and team leadership."
+    },
+    {
+      "id": "2026-12-02-jumpstart-operations-lead-at-edtech-startups",
+      "title": "Operations Lead at EdTech startups",
+      "company": "Jumpstart",
+      "location": "London Area (Hybrid)",
+      "pay": "£70K-£100K / year",
+      "url": "https://www.linkedin.com/jobs/view/4496314993/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 4,
+      "status": "found",
+      "notes": "Track: Head of Operations at scale-ups; Concern: EdTech sector; recruiter listing, employer not named",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Operations leadership at a funded start-up, at pay well above your ideal."
+    },
+    {
+      "id": "2026-12-02-formula-e-senior-accreditation-manager",
+      "title": "Senior Accreditation Manager",
+      "company": "Formula E",
+      "location": "London (Hybrid)",
+      "pay": "£50K-£55K / year",
+      "url": "https://www.linkedin.com/jobs/view/4492102134/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 5,
+      "status": "found",
+      "notes": "Track: Sports and venues operations; Concern: Pay at your minimum; race travel",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Accreditation for a race series fits your event logistics and credentialing work."
+    },
+    {
+      "id": "2026-12-02-formula-1-senior-paddock-operations-manager",
+      "title": "Senior Paddock Operations Manager",
+      "company": "Formula 1",
+      "location": "London Area",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4487737989/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 15,
+      "status": "found",
+      "notes": "Track: Sports and venues operations; Concern: Likely heavy race travel (deal-breaker if constant)",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Strong sector match, but F1 paddock roles usually mean race-weekend travel; check how much."
+    },
+    {
+      "id": "2026-12-02-allwyn-uk-game-operations-manager-iwg",
+      "title": "Game Operations Manager - IWG",
+      "company": "Allwyn UK",
+      "location": "Watford (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4492140457/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Esports and gaming operations; Concern: Lottery/gambling; Watford commute",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Runs lottery instant-win games, not live or esports games.",
+      "reason": "Hal: lottery games, Watford commute"
+    },
+    {
+      "id": "2026-12-02-sky-ops-change-programme-manager",
+      "title": "Ops Change Programme Manager",
+      "company": "Sky",
+      "location": "London Area",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4491746400/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Project and programme management; Concern: Broadcast is off your list",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Change programme in broadcast operations.",
+      "reason": "Hal: broadcast change programme (dropped)"
+    },
+    {
+      "id": "2026-12-02-formula-1-commercial-producer",
+      "title": "Commercial Producer",
+      "company": "Formula 1",
+      "location": "Biggin Hill",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4487525191/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Live events and event production; Concern: Production/creative, not operations",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Commercial content production.",
+      "reason": "Hal: content production, not ops"
+    },
+    {
+      "id": "2026-12-02-the-football-association-senior-creative-producer",
+      "title": "Senior Creative Producer",
+      "company": "The Football Association",
+      "location": "London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495834841/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Live events and event production; Concern: Creative, not operations",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Creative content production.",
+      "reason": "Hal: creative producer, not ops"
+    },
+    {
+      "id": "2026-12-02-ark-recruitment-senior-marketing-manager",
+      "title": "Senior Marketing Manager",
+      "company": "ARK Recruitment",
+      "location": "London Area (Hybrid)",
+      "pay": "£50K-£60K / year",
+      "url": "https://www.linkedin.com/jobs/view/4496751869/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Marketing, not operations",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Marketing role.",
+      "reason": "Hal: marketing role"
+    },
+    {
+      "id": "2026-12-02-nevis-operations-manager-product",
+      "title": "Operations Manager (Product)",
+      "company": "Nevis",
+      "location": "London (On-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4494886177/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Product and implementation in event, sport, gaming and workf; Concern: On-site; Manager level",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Product ops, sector unclear.",
+      "reason": "Hal: on-site product ops, Manager level"
+    },
+    {
+      "id": "2026-12-02-awe-production-operations-team-leader-toolin",
+      "title": "Production Operations Team Leader (Tooling)",
+      "company": "AWE",
+      "location": "Reading",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4496744733/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Wrong discipline",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Manufacturing tooling.",
+      "reason": "Hal: manufacturing tooling"
+    },
+    {
+      "id": "2026-12-02-elior-operations-manager",
+      "title": "Operations Manager",
+      "company": "Elior",
+      "location": "Surrey (On-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4494832885/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: On-site catering",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Contract catering site operations.",
+      "reason": "Hal: on-site catering ops"
+    },
+    {
+      "id": "2026-12-02-freenow-senior-operations-manager",
+      "title": "Senior Operations Manager",
+      "company": "Freenow",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4480260031/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Not your sectors",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Ride-hailing operations.",
+      "reason": "Hal: ride-hailing, not your sectors"
+    },
+    {
+      "id": "2026-12-02-luca-faloni-operations-manager",
+      "title": "Operations Manager",
+      "company": "Luca Faloni",
+      "location": "Greater London (On-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4494865124/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: On-site retail",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Fashion retail operations.",
+      "reason": "Hal: on-site retail ops"
+    },
+    {
+      "id": "2026-12-02-tiktok-product-strategy-and-operations-manager",
+      "title": "Product Strategy and Operations Manager, Scaled Growth, EMEA",
+      "company": "TikTok",
+      "location": "London (On-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4486902014/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Product and implementation in event, sport, gaming and workf; Concern: On-site; not your sectors",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Social media product strategy.",
+      "reason": "Hal: on-site, social media product"
+    },
+    {
+      "id": "2026-12-02-cleo-strategy-operations-manager",
+      "title": "Strategy & Operations Manager",
+      "company": "Cleo",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4492717962/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Fintech",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Fintech strategy and ops.",
+      "reason": "Hal: fintech"
+    },
+    {
+      "id": "2026-12-02-capital-on-tap-product-operations-manager",
+      "title": "Product Operations Manager",
+      "company": "Capital on Tap",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4490925456/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Product and implementation in event, sport, gaming and workf; Concern: Fintech",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Fintech product ops.",
+      "reason": "Hal: fintech"
+    },
+    {
+      "id": "2026-12-02-wise-senior-product-operations-manager",
+      "title": "Senior Product Operations Manager",
+      "company": "Wise",
+      "location": "London Area",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4470081969/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Product and implementation in event, sport, gaming and workf; Concern: Fintech",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Fintech product ops.",
+      "reason": "Hal: fintech"
+    },
+    {
+      "id": "2026-12-02-grafana-labs-product-marketing-operations-manager",
+      "title": "Product Marketing Operations Manager",
+      "company": "Grafana Labs",
+      "location": "London Area (Remote)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4487847138/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Product and implementation in event, sport, gaming and workf; Concern: Marketing ops (dropped)",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Marketing operations for software.",
+      "reason": "Hal: marketing ops (dropped)"
+    },
+    {
+      "id": "2026-12-02-mistral-solution-operations-manager-value-ops-ex",
+      "title": "Solution Operations Manager, Value & Ops Excellence",
+      "company": "Mistral",
+      "location": "London (On-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4464379906/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: AI operations, enablement and transformation; Concern: On-site; technical AI company",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Ops excellence at an AI lab.",
+      "reason": "Hal: on-site, technical AI lab"
+    },
+    {
+      "id": "2026-12-02-via-strategy-operations-manager-citymapper",
+      "title": "Strategy & Operations Manager, Citymapper",
+      "company": "Via",
+      "location": "London Area (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4466570886/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Not your sectors",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Transport app strategy and ops.",
+      "reason": "Hal: transport app, not your sectors"
+    },
+    {
+      "id": "2026-12-02-medius-benelux-product-operations-manager",
+      "title": "Product Operations Manager",
+      "company": "Medius Benelux",
+      "location": "Greater London (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495832184/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Product and implementation in event, sport, gaming and workf; Concern: Not your sectors",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Finance software product ops.",
+      "reason": "Hal: finance software"
+    },
+    {
+      "id": "2026-12-02-miq-global-studio-operations-manager",
+      "title": "Global Studio Operations Manager",
+      "company": "MiQ",
+      "location": "London Area (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4487901605/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Ad-tech, not your sectors",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Ad-tech studio operations.",
+      "reason": "Hal: ad-tech"
+    },
+    {
+      "id": "2026-12-02-sgn-operations-manager",
+      "title": "Operations Manager",
+      "company": "SGN",
+      "location": "Horley",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495995760/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Utility field ops",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Gas network field operations.",
+      "reason": "Hal: gas utility field ops"
+    },
+    {
+      "id": "2026-12-02-wayve-supply-chain-program-manager",
+      "title": "Supply Chain Program Manager",
+      "company": "Wayve",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4488836265/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Project and programme management; Concern: Wrong discipline",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Hardware supply chain.",
+      "reason": "Hal: hardware supply chain"
+    },
+    {
+      "id": "2026-12-02-vanderlande-uk-logistics-manager",
+      "title": "UK Logistics Manager",
+      "company": "Vanderlande",
+      "location": "London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4470164958/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Wrong discipline",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Warehouse logistics.",
+      "reason": "Hal: warehouse logistics"
+    },
+    {
+      "id": "2026-12-02-electronic-arts-ea-product-operations-manager-12-month-cont",
+      "title": "Product Operations Manager - 12 month contract",
+      "company": "Electronic Arts (EA)",
+      "location": "Stratford (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4490467422/",
+      "source": "LinkedIn alert",
+      "fit": 4,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Esports and gaming operations",
+      "found": "2026-12-02",
+      "updated": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Already applied.",
+      "reason": "Hal: already applied 18 Nov (duplicate listing)"
     }
   ],
   "actions": [
@@ -5147,6 +5981,13 @@
         "Mark rejected",
         "Leave it"
       ]
+    },
+    {
+      "id": "a23",
+      "text": "Esports Insider jobs and Guardian Jobs block automated reading every run (403 / refused), so they're never checked for you. Worth a quick look by hand now and then: esportsinsider.com/jobs and jobs.theguardian.com.",
+      "role": "",
+      "done": false,
+      "created": "2026-12-02"
     }
   ],
   "inbox": [

@@ -1,20 +1,26 @@
-# Today: Tuesday 1 December 2026
+# Today: Wednesday 2 December 2026
 
-## New leads (1)
-1. **Venue Operations Team Lead, Genius Sports**: London area, remote. Pay not stated. Sports and venues operations: runs the in-venue operations team at the sports data company. "Team Lead" may be below your level.
+## New leads (6), best first
+1. **Senior Travel & Event Operations Specialist, ESL FACEIT Group**: London, remote. Pay not shown. Esports and gaming operations: travel and event ops for EFG's esports events, your exact background. "Specialist" may be below your level.
+2. **Championship Manager, DP World Tour**: Wentworth, Surrey (close to Epsom). Pay not shown. Sports and venues: runs a tour championship event. Manager title; check the level.
+3. **Senior Paddock Operations Manager, Formula 1**: London. Pay not shown. Sports: paddock ops at race weekends. Likely lots of race travel, so check that before going further.
+4. **Senior Accreditation Manager, Formula E**: London, hybrid, £50–55k. Sports: accreditation for the race series. Pay is at your minimum.
+5. **Head of Operations, Stylist Studios (DC Thomson)**: London, hybrid. Pay not shown. Head of Operations for a media content studio; publishing rather than live events.
+6. **Operations Lead, EdTech start-ups (Jumpstart)**: London, hybrid, £70–100k. Operations lead at a funded start-up; a recruiter listing, so the employer isn't named.
 
-## Dismissed (16)
-All from LinkedIn alerts, all weak fits or not-wanted sectors:
-- Wrong sector or discipline: M Group (infrastructure), Amazon Capacity Planning (logistics), Amazon eShop Content Services, Reckitt Senior Logistics (on-site), Johnson Controls (on-site, Reading), Arcadis (construction planning), ICP (account management), Sedgwick (insurance claims), Augmentum Media (data), Samsara x2 (sales and field installs)
-- Not-wanted sectors: Equiti Group (trading), Recruitment Rebellion (financial planning), Revolut (fintech)
-- Other: Artis Delivery Manager (no sector named), Jobgether Product Ops (aggregator, employer unknown)
+## Dismissed (23)
+All from LinkedIn alerts:
+- Not your sectors or wrong kind of work: Allwyn (lottery games, Watford), Sky (broadcast change), F1 Commercial Producer, FA Senior Creative Producer, ARK (marketing), Nevis, AWE, Elior, Freenow, Luca Faloni, TikTok, Grafana (marketing ops), Mistral (on-site), Via/Citymapper, Medius, MiQ, SGN, Wayve, Vanderlande
+- Fintech: Cleo, Capital on Tap, Wise
+- EA Product Operations Manager: a repeat of the role you applied for on 18 Nov
 Restore any from Leads → Dismissed.
 
 ## How the search went
-Reached 5 of 11 sources: Scout read Hitmarker plus the Greenhouse and Ashby boards (no new matches), and 4 LinkedIn alert emails (24 roles seen, 17 new). Reed's search still fails from the cloud session (HTTP 401; your office on your PC reaches it). Event Industry Jobs and Work in Sports were blocked by the cloud session's network. Reed's alert emails held two London contract roles (Senior Conference, Event and Partnerships Manager, Gordon Yates; Senior Conference and Events Manager, Hire Ground), but their links go through a click-tracker the cloud can't open, so they weren't queued. Search reed.co.uk for them if they appeal. Not reached: Esports Insider, Guardian Jobs, Access Jobs and The Unit List. No Indeed alert emails arrived.
-Closed-postings check: Pontoon's Senior Project Manager (AI Adoption) advert has gone (404), flagged in Next actions; 12 LinkedIn adverts can't be checked automatically.
+Reached 5 of 11 sources: Scout read Hitmarker plus the Greenhouse and Ashby boards (no new matches), and 5 LinkedIn alert emails (29 roles, 6 kept). Reed's search can't run from the cloud (no key here; your office on your PC reaches it). Esports Insider and Guardian Jobs blocked automated reading again, so there's a note in Next actions to check them by hand. Reed's "4 new jobs: Event Manager and more" email wasn't read because its links can't be opened from the cloud; it's worth a glance in your inbox. No Indeed alert emails.
+Closed-postings check: nothing newly closed; 18 LinkedIn adverts can't be checked automatically.
 
 ## Waiting on you
-- **Reed Head of Events** (applied 20 Nov): a rejection email arrived this morning. A one-tap question in Next actions asks whether to mark it rejected.
-- 7 drafted roles to check, 1 shortlisted (The Esports Radar: agree a day rate), and 8 leads in To review.
-- Open questions in Next actions: the preference review (41 decisions since 11 Nov), removing Access Jobs and The Unit List, and Fever Regional Manager.
+- **Reed Head of Events**: the rejection email from 1 Dec. A one-tap question in Next actions asks whether to mark it rejected.
+- **Pontoon Senior Project Manager (AI Adoption)**: the advert has gone (404). It's in Next actions.
+- 15 leads in To review, 7 drafted roles to check, 1 shortlisted (The Esports Radar: agree a day rate).
+- Still open: the preference review (41 decisions since 11 Nov), removing Access Jobs and The Unit List, and Fever Regional Manager.
