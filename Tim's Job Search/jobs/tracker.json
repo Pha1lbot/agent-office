@@ -6497,6 +6497,14 @@
       "at": "2026-12-02T13:54",
       "done": true,
       "handled": "2026-12-02T14:07"
+    },
+    {
+      "id": "i51",
+      "role": "2026-12-02-dp-world-tour-championship-manager",
+      "task": "Revise documents: Update cover letter.  - I was keen to apply for the chance to bring that experience to the Tier 2/3 golf events calendar.  Change to change so it's just gold instead of saying Tier 2/3. -  Wrote the business case for a departmental OPEX budget. Just leave as \"wrote business cases\"",
+      "title": "Championship Manager @ DP World Tour",
+      "at": "2026-12-02T16:14",
+      "done": false
     }
   ]
 }
