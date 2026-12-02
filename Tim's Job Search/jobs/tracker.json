@@ -6570,7 +6570,8 @@
       "task": "Revise documents: Update the cover letter so everything i did @ blast sits within the Esports Opertions title. Can leave out Tournament Operations. Can update to say i was the main contact for anything tournemnt related from players, to contactors. Just mention the skills i used as proctuction manager",
       "title": "Championship Manager @ DP World Tour",
       "at": "2026-12-02T22:11",
-      "done": false
+      "done": true,
+      "handled": "2026-12-02T22:21"
     },
     {
       "id": "i57",
@@ -6578,7 +6579,8 @@
       "task": "Revise documents: Update the last section.  remove Golf is a sport. Just flesh out that golf is a passion of mine, although I hasvne't managed to play as much as i would have liked in recent years",
       "title": "Championship Manager @ DP World Tour",
       "at": "2026-12-02T22:12",
-      "done": false
+      "done": true,
+      "handled": "2026-12-02T22:21"
     },
     {
       "id": "i58",
@@ -6586,6 +6588,15 @@
       "task": "Revise documents: Upddate my cv from the new bank",
       "title": "Operations Lead at VC backed Sport & Fitness startups (£70-100k) @ Jumpstart",
       "at": "2026-12-02T22:14",
+      "done": true,
+      "handled": "2026-12-02T22:21"
+    },
+    {
+      "id": "i59",
+      "role": "2026-12-02-formula-e-senior-accreditation-manager",
+      "task": "Revise documents: Update cv from the new bank Update cover letter to remove business can my own opex and leave as business cases. Include that I developed a freelance booking and accreditation system which included a global event calendar.",
+      "title": "Senior Accreditation Manager @ Formula E",
+      "at": "2026-12-02T22:17",
       "done": false
     }
   ]

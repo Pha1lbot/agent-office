@@ -11,6 +11,20 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-02: Job search: office changes — DP World Tour revised again, Jumpstart CV refreshed (i56-i58)
+
+Office changes run (`/cos office changes`), Tim not present — three inbox items (i56-i58).
+
+**DP World Tour Championship Manager revisions (i56, i57):** two office requests, one Wren brief. Cover letter: merged all BLAST experience under the "Esports Operations" title (dropped the separate "Tournament Operations" framing), changed the stakeholder line to say Tim was the main contact for anything tournament-related, from players to contractors, and trimmed the Production Manager (ESL UK) mention down to the skills used rather than naming specific external events. Closing paragraph: removed "Golf is a sport and a passion of mine" and replaced with "Golf is a passion of mine, although I haven't managed to play as much as I would have liked in recent years." Rebuilt via `make_docs.py`; fact check passed clean. Role stays `drafted`.
+
+**Jumpstart Operations Lead at VC-backed Sport & Fitness startups CV refresh (i58):** Tim asked to update the CV from the (updated) CV bank. Wren compared `cv.json` against the current `shared/job-search/cv/cv-bank.md`; one bullet under the BLAST budget-ownership experience had drifted from the bank's wording and was replaced with the bank's current text ("Wrote business cases for departmental budgets and investment, setting out the need, the costs and the expected benefits"). Everything else already matched. Cover letter needed no change. Rebuilt via `make_docs.py`; fact check passed clean. Role stays `drafted`.
+
+**Why:** Tim's own requests from the role pages' "Ask Wren for changes" / "Tailor a CV" dialogs, queued in the inbox for the next automated run.
+
+**How to check it:** Open the DP World Tour and Jumpstart (VC-backed Sport & Fitness) roles' CVs and cover letters in the office.
+
+**Open items:** none; Tim to review both drafts next time he's in the office.
+
 ### 2026-12-02: Job search: office changes — DP World Tour revised again (i55)
 
 Office changes run (`/cos office changes`), Tim not present — one inbox item (i55).
