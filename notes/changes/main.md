@@ -11,6 +11,10 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-02: Job search: office changes, 3 verdicts given (drafts to follow)
+
+Tim shortlisted and moved to `drafted` 3 roles live in the office while this session was running (not from an inbox trigger — the inbox items i48-i50 appeared mid-session): Formula E Senior Accreditation Manager, DP World Tour Championship Manager, and Jumpstart's "Operations Lead at VC-backed Sport & Fitness startups". None had a `listing.md` yet (they came in as LinkedIn-alert leads, never fully read). Rita read all three adverts (all loaded via their LinkedIn redirect, none blocked) and gave all three fit 3 / verdict maybe: Formula E's pay is only at Tim's £50k floor plus heavy race-season travel; DP World Tour's role is fixed-term to Dec 2027 with unclear seniority; Jumpstart's listing doesn't name the real employer and wants strategy/consulting background not on Tim's CV. Wren was then briefed to draft CV and cover letter for all three (separate commit to follow once she's done).
+
 ### 2026-12-02: Job search: sorted Scout's finds, 0 new leads, 1 dismissed
 
 The office started Hal automatically ("sort Scout's finds") for 1 item Scout had queued locally (f123, NaturalMotion "Senior UA Manager - Unannounced Project", tagged strong fit / Project and programme management by Scout). The title is actually a User Acquisition (marketing) role, which Tim's preferences exclude, and the job was already tracked and skipped from a cloud session's 28 Nov daily search under a different found id — so it was dismissed as a duplicate rather than re-added, and `jobs/today.md`'s Dismissed count and list were updated by hand (23 → 24) rather than through `found take`, since that command refuses to re-add an already-tracked URL. No coverage line was needed: today's full daily search had already run (from a cloud session) and `jobs/today.md` was already today's.

@@ -4285,7 +4285,7 @@
       "pay": "£70K-£100K",
       "url": "https://www.linkedin.com/jobs/view/4495269696/",
       "source": "LinkedIn alert",
-      "fit": 3,
+      "fit": 4,
       "priority": 2,
       "status": "drafted",
       "notes": "Track: Head of Operations at scale-ups; Concern: Recruiter listing; the actual employer isn't named",
@@ -4308,8 +4308,8 @@
           "by": "tim"
         }
       ],
-      "verdict": "maybe",
-      "verdict_why": "Heads operations for a growing sport and fitness start-up, close to your sport and live-ops leadership."
+      "verdict": "apply",
+      "verdict_why": "Pay and London-hybrid location both exceed your targets, though it's a placement across VC-backed startups rather than one named employer"
     },
     {
       "id": "2026-11-28-formula-e-technology-operations-manager",
@@ -5003,7 +5003,7 @@
         }
       ],
       "verdict": "maybe",
-      "verdict_why": "Runs a tour championship event close to Epsom, matching your tournament and live-event operations."
+      "verdict_why": "Strong location and event-ops fit, but fixed-term to Dec 2027 and the title may sit below your Head-of level"
     },
     {
       "id": "2026-12-02-esl-faceit-group-senior-travel-event-operations-specialis",
@@ -5109,7 +5109,8 @@
         }
       ],
       "verdict": "maybe",
-      "verdict_why": "Accreditation for a race series fits your event logistics and credentialing work."
+      "verdict_why": "Right sector/commute, pay only at minimum, heavy race-season travel, accreditation is narrow vs your broader ops background",
+      "closing_date": "2026-12-11"
     },
     {
       "id": "2026-12-02-formula-1-senior-paddock-operations-manager",
