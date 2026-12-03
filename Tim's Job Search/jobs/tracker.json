@@ -6676,6 +6676,14 @@
       "at": "2026-12-03T05:17",
       "done": true,
       "handled": "2026-12-03T05:24"
+    },
+    {
+      "id": "i62",
+      "role": "2026-12-02-formula-e-senior-accreditation-manager",
+      "task": "Revise documents: Sorry meant change the cover letter to put eveything under head of. Revert cv back to old and update cover letter",
+      "title": "Senior Accreditation Manager @ Formula E",
+      "at": "2026-12-03T05:27",
+      "done": false
     }
   ]
 }
