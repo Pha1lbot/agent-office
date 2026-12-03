@@ -4992,10 +4992,10 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 11,
-      "status": "drafted",
+      "status": "approved",
       "notes": "Track: Sports and venues operations; Concern: Manager title; level to check",
       "found": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "history": [
         {
           "date": "2026-12-02",
@@ -5010,6 +5010,11 @@
         {
           "date": "2026-12-02",
           "status": "drafted",
+          "by": "tim"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "approved",
           "by": "tim"
         }
       ],
