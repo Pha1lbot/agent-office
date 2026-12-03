@@ -4298,7 +4298,7 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 2,
-      "status": "approved",
+      "status": "drafted",
       "notes": "Track: Head of Operations at scale-ups; Concern: Recruiter listing; the actual employer isn't named",
       "found": "2026-11-28",
       "updated": "2026-12-03",
@@ -4321,6 +4321,11 @@
         {
           "date": "2026-12-03",
           "status": "approved",
+          "by": "tim"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "drafted",
           "by": "tim"
         }
       ],
