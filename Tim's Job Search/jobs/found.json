@@ -2814,7 +2814,13 @@
       "concern": "",
       "track": "AI operations, enablement and transformation",
       "summary": "About The Role The Senior Consultant - Data & AI Consulting works with clients and account managers to win and deliver Data & AI consulting work, whilst contributing to the growth of FDM's Data & Analytics practice. The role requires an adaptable, commercially minded consulting p",
-      "found_at": "2026-12-03T05:11"
+      "found_at": "2026-12-03T05:11",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-03-fdm-group-senior-consultant-data-ai",
+        "reason": "Rita: fit 2, skip - technical data/AI delivery consulting, not enablement/adoption work Tim's CV supports; also on-site not hybrid",
+        "at": "2026-12-03T05:21"
+      }
     }
   ],
   "runs": [

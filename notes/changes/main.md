@@ -11,6 +11,23 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-03: Job search: office changes (i60, i61) and Scout's finds (1 sorted)
+
+Office changes run (`/cos office changes`), Tim not present — two inbox items plus one Scout find to sort.
+
+**What changed:**
+- i60, role `2026-12-02-formula-e-senior-accreditation-manager`: Tim asked to include all his BLAST jobs under the Head of Esports section. Wren merged the two BLAST entries in `cv.json` into one "Head of Esports Operations" job (Jan 2020 – Oct 2026), noting the earlier Tournament Operations Manager title/dates within it, and reordered/combined bullets. Rebuilt via `make_docs.py`, fact check clean. Role stays `drafted`. Added action a27 asking Tim to confirm the merge reads as intended.
+- i61, role `2026-11-28-jumpstart-operations-lead-at-vc-backed-sport-fitne`: Tim asked to add his lifelong love of sport to the cover letter (football academies at 7, county field hockey at 13). Wren added a sentence on this to `cover-letter.md` and corrected the sign-off to "Yours faithfully," to match "Dear Hiring Manager". Rebuilt via `make_docs.py`, fact check clean but the sport detail isn't in the CV bank. Role stays `drafted`. Added action a28 asking Tim to add it to an `extra-*.md` file.
+- Scout find f124 (Senior Consultant Data&AI @ FDM Group, Reed, tagged "strong" by Scout): Rita read the advert and wrote `jobs/roles/2026-12-03-fdm-group-senior-consultant-data-ai/listing.md`. Her read gave fit 2, verdict skip — technical data/AI delivery consulting, not the enablement/adoption work Tim's CV supports, and on-site not hybrid. Dismissed in the tracker with that reason.
+
+**Why:** Tim's own requests from the role pages' "Ask Wren for changes" dialogs, queued in the inbox; the Scout find was queued by the morning search for sorting.
+
+**Decisions:** Rita's full read of f124 overrode Scout's "strong" tag — a close read found it didn't match Tim's discipline, so it was dismissed rather than kept as a lead.
+
+**How to check it:** Review the two rebuilt PDFs for Formula E and Jumpstart; review `jobs/roles/2026-12-03-fdm-group-senior-consultant-data-ai/listing.md` for the dismissed find; `tracker.py action list` shows a27 and a28 waiting on Tim.
+
+**Open items:** a27 (confirm BLAST merge) and a28 (add sport background to CV bank) await Tim.
+
 ### 2026-12-03: Job search: office changes — Formula E accreditation CV/cover letter revised (i59)
 
 Office changes run (`/cos office changes`), Tim not present — one inbox item (i59), for role `2026-12-02-formula-e-senior-accreditation-manager` (Senior Accreditation Manager @ Formula E).

@@ -5861,6 +5861,36 @@
       "verdict": "skip",
       "verdict_why": "Already applied.",
       "reason": "Hal: already applied 18 Nov (duplicate listing)"
+    },
+    {
+      "id": "2026-12-03-fdm-group-senior-consultant-data-ai",
+      "title": "Senior Consultant Data&AI",
+      "company": "FDM Group",
+      "location": "London",
+      "pay": "£75,000 - £80,000",
+      "url": "https://www.reed.co.uk/jobs/senior-consultant-data-ai/57644492",
+      "source": "Reed",
+      "fit": 4,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: AI operations, enablement and transformation; Posted 2026-12-02",
+      "found": "2026-12-03",
+      "updated": "2026-12-03",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "AI operations, enablement and transformation: the title matches 'Senior AI Consultant' and the advert uses the track's words",
+      "reason": "Rita: fit 2, skip - technical data/AI delivery consulting, not enablement/adoption work Tim's CV supports; also on-site not hybrid"
     }
   ],
   "actions": [
@@ -6081,6 +6111,20 @@
         "Add it to my CV bank",
         "Leave it out for now"
       ]
+    },
+    {
+      "id": "a27",
+      "text": "Check the Formula E CV: your two BLAST jobs were merged into one 'Head of Esports Operations' section (earlier Tournament Operations Manager title/dates noted within it) - does that read the way you intended?",
+      "role": "2026-12-02-formula-e-senior-accreditation-manager",
+      "done": false,
+      "created": "2026-12-03"
+    },
+    {
+      "id": "a28",
+      "text": "Your sport background (football academies at 7, county field hockey at 13) was added to the Jumpstart cover letter from your request, but isn't in the CV bank yet - add it to an extra-*.md file so future fact-checks don't keep flagging it as new.",
+      "role": "2026-11-28-jumpstart-operations-lead-at-vc-backed-sport-fitne",
+      "done": false,
+      "created": "2026-12-03"
     }
   ],
   "inbox": [
@@ -6621,7 +6665,8 @@
       "task": "Revise documents: Include all jobs i did at blast under the head of esports section.",
       "title": "Senior Accreditation Manager @ Formula E",
       "at": "2026-12-03T05:16",
-      "done": false
+      "done": true,
+      "handled": "2026-12-03T05:24"
     },
     {
       "id": "i61",
@@ -6629,7 +6674,8 @@
       "task": "Revise documents: include in cover letter my lofe for sport. Been playing my whole life. Played for football acdmies at the age of 7. Played county field hockey at the age of 13 as examples",
       "title": "Operations Lead at VC backed Sport & Fitness startups (£70-100k) @ Jumpstart",
       "at": "2026-12-03T05:17",
-      "done": false
+      "done": true,
+      "handled": "2026-12-03T05:24"
     }
   ]
 }
