@@ -6614,6 +6614,14 @@
       "at": "2026-12-02T22:17",
       "done": true,
       "handled": "2026-12-03T05:12"
+    },
+    {
+      "id": "i60",
+      "role": "2026-12-02-formula-e-senior-accreditation-manager",
+      "task": "Revise documents: Include all jobs i did at blast under the head of esports section.",
+      "title": "Senior Accreditation Manager @ Formula E",
+      "at": "2026-12-03T05:16",
+      "done": false
     }
   ]
 }
