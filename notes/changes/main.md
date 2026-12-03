@@ -11,6 +11,23 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-03: Job search: office changes — further revisions to Formula E, Jumpstart and Formula 1 (i62, i63, i64)
+
+Office changes run (`/cos office changes`), Tim not present — three inbox items, follow-ups to the previous entry's i59–i61 revisions.
+
+**What changed:**
+- i62, role `2026-12-02-formula-e-senior-accreditation-manager`: Tim clarified that the earlier BLAST-job merge (i60) was a misunderstanding — he wanted the cover letter, not the CV, to read as one continuous "Head of" story. Wren reverted `cv.json` back to two separate BLAST entries (Head of Esports Operations; Tournament Operations Manager), matching the bank, and rewrote `cover-letter.md` so the FACEIT/ESIC stakeholder-management content sits in the same paragraph as the rest of the Head of Esports Operations achievements rather than in its own "As Tournament Operations Manager" paragraph. Rebuilt via `make_docs.py`, fact check clean. Action a27 (which asked Tim to confirm the merge) is answered and marked done.
+- i63, role `2026-11-28-jumpstart-operations-lead-at-vc-backed-sport-fitne`: Tim gave the specific county for the field-hockey detail added in i61. Added "Early sport background" to `shared/job-search/cv/extra-from-tim.md` (football academies at seven; represented Surrey at field hockey at thirteen) so it's grounded in the bank, then Wren updated `cover-letter.md` to name Surrey instead of "my county". Rebuilt via `make_docs.py`, fact check clean. Action a28 (which asked Tim to add this to the bank) is answered and marked done.
+- i64, role `2026-11-24-formula-1-event-operations-administrator`: Tim asked to refresh the CV from the bank and revise the cover letter: just say he wrote business cases (not itemised prize-money/OPEX detail), say he's comfortable with Microsoft and Google suites (not just Word/Excel), and add that he designed and developed his own freelancer booking/tracking/calendar tools. Wren found and fixed a stale `cv.json` bullet that had drifted from the bank (invented OPEX/equipment-renewal wording, restored to the bank's actual text) and rewrote the relevant `cover-letter.md` paragraph and the Microsoft/Google line. Rebuilt via `make_docs.py`, fact check clean, no page-fit warnings.
+
+**Why:** Tim's own follow-up requests from the role pages' "Ask Wren for changes" dialogs, queued in the inbox.
+
+**Decisions:** For i62, kept the CV itself split (matching the bank's actual job history) and made the simplification a cover-letter framing choice only, per Wren's note that the bank credits the FACEIT/ESIC bullet to the earlier Tournament Operations Manager role — the CV still shows it there correctly.
+
+**How to check it:** Review the three rebuilt PDFs. `tracker.py action list` no longer shows a27/a28.
+
+**Open items:** None.
+
 ### 2026-12-03: Job search: office changes (i60, i61) and Scout's finds (1 sorted)
 
 Office changes run (`/cos office changes`), Tim not present — two inbox items plus one Scout find to sort.

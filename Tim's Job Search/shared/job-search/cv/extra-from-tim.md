@@ -10,5 +10,8 @@ True facts Tim has added that aren't in the CV bank yet. Wren may use these like
 ## Certifications
 - Booked to sit the R&A Level 2 Rules of Golf course in January 2027, the next step up from his Level 1 Online Certificate (2026). (Tim, 2026-11-19, for the PGA National Tournaments Manager role.)
 
+## Early sport background
+- Played for football academies at seven, and represented Surrey at field hockey at thirteen. (Tim, 2026-12-03, for the Jumpstart Operations Lead role.)
+
 ## Projects outside work
 - Built "Agent Office", an AI job-search system, with Claude Code (Nov 2026): a free script and AI agents scan 5,600+ job adverts per run across 15 sources each weekday, filter them against his preferences and score fit against his CV. (Tim, 2026-11-15.)

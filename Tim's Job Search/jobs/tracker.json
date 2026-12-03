@@ -6116,15 +6116,17 @@
       "id": "a27",
       "text": "Check the Formula E CV: your two BLAST jobs were merged into one 'Head of Esports Operations' section (earlier Tournament Operations Manager title/dates noted within it) - does that read the way you intended?",
       "role": "2026-12-02-formula-e-senior-accreditation-manager",
-      "done": false,
-      "created": "2026-12-03"
+      "done": true,
+      "created": "2026-12-03",
+      "completed": "2026-12-03"
     },
     {
       "id": "a28",
       "text": "Your sport background (football academies at 7, county field hockey at 13) was added to the Jumpstart cover letter from your request, but isn't in the CV bank yet - add it to an extra-*.md file so future fact-checks don't keep flagging it as new.",
       "role": "2026-11-28-jumpstart-operations-lead-at-vc-backed-sport-fitne",
-      "done": false,
-      "created": "2026-12-03"
+      "done": true,
+      "created": "2026-12-03",
+      "completed": "2026-12-03"
     }
   ],
   "inbox": [
@@ -6683,7 +6685,8 @@
       "task": "Revise documents: Sorry meant change the cover letter to put eveything under head of. Revert cv back to old and update cover letter",
       "title": "Senior Accreditation Manager @ Formula E",
       "at": "2026-12-03T05:27",
-      "done": false
+      "done": true,
+      "handled": "2026-12-03T05:37"
     },
     {
       "id": "i63",
@@ -6691,7 +6694,8 @@
       "task": "Revise documents: Update to say I played for football academies at seven and represented Surrey at field hockey at thirteen",
       "title": "Operations Lead at VC backed Sport & Fitness startups (£70-100k) @ Jumpstart",
       "at": "2026-12-03T05:28",
-      "done": false
+      "done": true,
+      "handled": "2026-12-03T05:37"
     },
     {
       "id": "i64",
@@ -6699,7 +6703,8 @@
       "task": "Revise documents: Update cv with new from bank. Edit cover letter to just say i wrote business cases. Update cover letter to say i am comfortable with Microsoft and Google suites. Update cover letter to include desinging and developing my own tools for freelancer booking, tracking, calendar etc",
       "title": "Event Operations Administrator @ Formula 1",
       "at": "2026-12-03T05:30",
-      "done": false
+      "done": true,
+      "handled": "2026-12-03T05:37"
     }
   ]
 }

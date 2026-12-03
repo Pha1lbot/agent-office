@@ -14,15 +14,24 @@ Live events operations leader with 15 years' experience managing the people, bud
 
 ## Experience
 
-### Head of Esports Operations, BLAST · Earlier: Tournament Operations Manager, Jan 2020 – Jun 2023 (contractor to Mar 2021) (Jan 2020 – Oct 2026)
+### Head of Esports Operations, BLAST (Jun 2023 – Oct 2026)
 
 - Led a six-person department running tournament operations across every BLAST ecosystem, including CS2, Dota 2, Brawl Stars, Fortnite, Rocket League and Rainbow Six
-- Main point of contact for external stakeholders and governing bodies, including FACEIT, ESIC and BLAST Premier teams
-- Managed third-party organisers delivering BLAST qualifiers, and was account manager for vendors including Challengermode
 - Designed and built the department's own tools for tournament operations, event and equipment tracking, freelancer calendars, bookings and contracting, and event budgets and deadlines
-- Managed tournament equipment and staffing budgets, and booked freelancers for internal, external and online productions across CS:GO, Dota 2, Apex Legends, FIFA, Fortnite and Rainbow Six
-- Wrote business cases for departmental budgets and investment, setting out the need, the costs and the expected benefits
+- Managed third-party organisers delivering BLAST qualifiers, and was account manager for vendors including Challengermode
 - Rebuilt how the department works, with clearer ownership, accountability and proper documentation
+- Wrote business cases for departmental budgets and investment, setting out the need, the costs and the expected benefits
+- Costed and pitched new tournament work with the product and commercial teams
+- Set technical requirements for commercial partnerships
+
+### Tournament Operations Manager, BLAST · Contractor to Mar 2021, then permanent (Jan 2020 – Jun 2023)
+
+- Main tournament-level contact for FACEIT, ESIC and BLAST Premier teams
+- Booked and managed tournament operations freelancers for internal, external and online productions
+- Managed tournament equipment and staffing budgets across CS:GO, Dota 2, Apex Legends, FIFA, Fortnite and Rainbow Six
+- Approved equipment and staffing invoices, and decided when to hire, buy or repair tournament kit
+- Arranged venues and equipment for team bootcamps
+- Designated Safeguarding Lead and first aider at live events
 
 ### Broadcast Freelancer, Self-employed · Alongside Jam Television (Jan 2018 – Jan 2020)
 
