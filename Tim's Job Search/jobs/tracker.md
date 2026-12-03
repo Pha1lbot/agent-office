@@ -2,7 +2,7 @@
 
 Built from `tracker.json` by `shared/tools/tracker.py`. Do not edit by hand.
 
-found: 11 · shortlisted: 1 · drafted: 8 · approved: 1 · applied: 8 · rejected: 2 · skipped: 149
+found: 11 · shortlisted: 1 · drafted: 7 · approved: 2 · applied: 8 · rejected: 2 · skipped: 149
 
 ## Next actions
 
@@ -40,10 +40,10 @@ found: 11 · shortlisted: 1 · drafted: 8 · approved: 1 · applied: 8 · reject
 | drafted | 1 | [Senior Paddock and Logistics Manager](https://www.linkedin.com/jobs/view/4491094037/) | Formula E |  | London | 2 |  | 2026-11-24 |
 | drafted | 2 | [Events Operations Lead](https://www.linkedin.com/jobs/view/4487337038/) | McLaren Automotive Ltd |  | Woking | 3 |  | 2026-11-19 |
 | drafted | 2 | [AI & Digital Adoption Manager - London](https://www.reed.co.uk/jobs/ai-digital-adoption-manager-london/57597347) | Circle Recruitment | £65,000 - £74,500 | London | 3 |  | 2026-11-24 |
-| drafted | 2 | [Operations Lead at VC backed Sport & Fitness startups (£70-100k)](https://www.linkedin.com/jobs/view/4495269696/) | Jumpstart | £70K-£100K | London Area (Hybrid) | 3 |  | 2026-12-02 |
 | drafted | 3 | [Event Operations Administrator](https://www.linkedin.com/jobs/view/4493689363/?trackingId=wM2e5w0QQc%2Bad7fCW5wU6A%3D%3D) | Formula 1 |  |  | 1 |  | 2026-11-24 |
 | drafted | 3 | [Operations Lead at EdTech startups](https://www.linkedin.com/jobs/view/4496314993/) | Jumpstart | £70K-£100K / year | London Area (Hybrid) | 3 |  | 2026-12-02 |
 | drafted | 5 | [Senior Accreditation Manager](https://www.linkedin.com/jobs/view/4492102134/) | Formula E | £50K-£55K / year | London (Hybrid) | 3 |  | 2026-12-02 |
+| approved | 2 | [Operations Lead at VC backed Sport & Fitness startups (£70-100k)](https://www.linkedin.com/jobs/view/4495269696/) | Jumpstart | £70K-£100K | London Area (Hybrid) | 3 |  | 2026-12-03 |
 | approved | 11 | [Championship Manager](https://www.linkedin.com/jobs/view/4496633181/) | DP World Tour |  | Wentworth, Surrey | 3 |  | 2026-12-03 |
 | applied | 1 | [Head of Events](https://www.reed.co.uk/jobs/head-of-events/57519147) | Reed | £550 - £650 | EC2V7HH | 4 | Follow up if no reply by 28 Nov | 2026-11-21 |
 | applied | 2 | [Product Operations Manager](https://hitmarker.net/jobs/electronic-arts-product-operations-manager-12-month-contract-5645960) | Electronic Arts |  | London | 5 | Follow up if no reply by 26 Nov | 2026-11-19 |

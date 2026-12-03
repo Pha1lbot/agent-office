@@ -4298,10 +4298,10 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 2,
-      "status": "drafted",
+      "status": "approved",
       "notes": "Track: Head of Operations at scale-ups; Concern: Recruiter listing; the actual employer isn't named",
       "found": "2026-11-28",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "history": [
         {
           "date": "2026-11-28",
@@ -4316,6 +4316,11 @@
         {
           "date": "2026-12-02",
           "status": "drafted",
+          "by": "tim"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "approved",
           "by": "tim"
         }
       ],
@@ -6602,7 +6607,8 @@
       "task": "Revise documents: Update cv from the new bank Update cover letter to remove business can my own opex and leave as business cases. Include that I developed a freelance booking and accreditation system which included a global event calendar.",
       "title": "Senior Accreditation Manager @ Formula E",
       "at": "2026-12-02T22:17",
-      "done": false
+      "done": true,
+      "handled": "2026-12-03T05:12"
     }
   ]
 }

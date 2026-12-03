@@ -11,6 +11,20 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-03: Job search: office changes — Formula E accreditation CV/cover letter revised (i59)
+
+Office changes run (`/cos office changes`), Tim not present — one inbox item (i59), for role `2026-12-02-formula-e-senior-accreditation-manager` (Senior Accreditation Manager @ Formula E).
+
+**What changed:** Tim asked to update the CV from the new CV bank, and to fix the cover letter's "wrote the business case for its OPEX budget" line (asked to remove "business can my own opex" and leave it as "business cases"), plus add that he developed a freelance booking and accreditation system including a global event calendar. Wren updated `cv.json` to match the current `cv-bank.md` wording (swapped the old OPEX-budget bullet for the bank's broader "Wrote business cases for departmental budgets and investment..." bullet, added the bank's tools-building bullet, dropped the prize-money bullet to stay within 7) and updated `cover-letter.md` with the corrected business-cases wording plus a new sentence on the freelance booking/accreditation system and global event calendar. Rebuilt via `make_docs.py`; fact check passed clean, no page-length warnings. Role stays `drafted`.
+
+**Why:** Tim's own request from the role page's "Ask Wren for changes" dialog, queued in the inbox for the next automated run.
+
+**Decisions:** Wren noted in the role's `notes.md` that "accreditation system" and "global event calendar" aren't yet worded that way in `cv-bank.md` or `extra-from-tim.md` (closest match is "freelancer calendars, bookings and contracting") — flagged for Tim to confirm/add to an `extra-*.md` file if accurate, rather than inventing new experience.
+
+**How to check it:** Open the Formula E Senior Accreditation Manager role's CV and cover letter in the office.
+
+**Open items:** Tim to confirm the accreditation-system/global-event-calendar wording is properly backed in the CV bank; review the draft next time he's in the office. This commit also carries along same-day tracker/scout state updates (a daily-search run and Tim's own approval of the Jumpstart VC-backed role) that were already sitting in the working tree when this session started.
+
 ### 2026-12-02: Job search: office changes — DP World Tour revised again, Jumpstart CV refreshed (i56-i58)
 
 Office changes run (`/cos office changes`), Tim not present — three inbox items (i56-i58).

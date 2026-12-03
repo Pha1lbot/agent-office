@@ -2798,275 +2798,26 @@
         "reason": "Hal: already tracked and skipped from the 28 Nov run; it's a User Acquisition/marketing role, not project management, despite the track tag",
         "at": "2026-12-02T14:00"
       }
+    },
+    {
+      "id": "f124",
+      "title": "Senior Consultant Data&AI",
+      "company": "FDM Group",
+      "location": "London",
+      "pay": "£75,000 - £80,000",
+      "link": "https://www.reed.co.uk/jobs/senior-consultant-data-ai/57644492",
+      "posted": "2026-12-02",
+      "source": "Reed",
+      "via": "feed",
+      "fit": "strong",
+      "why": "AI operations, enablement and transformation: the title matches 'Senior AI Consultant' and the advert uses the track's words",
+      "concern": "",
+      "track": "AI operations, enablement and transformation",
+      "summary": "About The Role The Senior Consultant - Data & AI Consulting works with clients and account managers to win and deliver Data & AI consulting work, whilst contributing to the growth of FDM's Data & Analytics practice. The role requires an adaptable, commercially minded consulting p",
+      "found_at": "2026-12-03T05:11"
     }
   ],
   "runs": [
-    {
-      "at": "2026-11-20T10:53",
-      "via": "web",
-      "found": 0,
-      "note": "Fetch tool refuses the domain; read it by hand",
-      "source": "Guardian Jobs"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 16 looked possible from their titles, 16 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-11-21T14:37",
-      "via": "feed",
-      "found": 3,
-      "note": "812 results read",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-11-21T14:38",
-      "via": "email",
-      "found": 6,
-      "note": "",
-      "source": "LinkedIn Jobs"
-    },
-    {
-      "at": "2026-11-21T14:38",
-      "via": "email",
-      "found": 0,
-      "note": "No Indeed alert emails",
-      "source": "Indeed UK"
-    },
-    {
-      "at": "2026-11-21T14:38",
-      "via": "email",
-      "found": 0,
-      "note": "Only the temporary-jobs digest; not read",
-      "source": "Reed alerts"
-    },
-    {
-      "at": "2026-11-21T14:39",
-      "via": "web",
-      "found": 0,
-      "note": "Domain now a GoDaddy for-sale page; board gone",
-      "source": "Access Jobs"
-    },
-    {
-      "at": "2026-11-21T14:39",
-      "via": "web",
-      "found": 0,
-      "note": "Site now a Padlet of TV/film freelancer resources, no job adverts",
-      "source": "The Unit List"
-    },
-    {
-      "at": "2026-11-23T11:04",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 10 looked possible from their titles, 10 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-11-23T11:04",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-11-23T11:04",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-11-23T11:04",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-11-23T11:04",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-11-23T11:05",
-      "via": "feed",
-      "found": 0,
-      "note": "812 results read",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 11 looked possible from their titles, 11 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-11-24T10:41",
-      "via": "feed",
-      "found": 0,
-      "note": "816 results read",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 71 looked possible from their titles, 71 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-11-26T09:11",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-11-26T09:12",
-      "via": "feed",
-      "found": 2,
-      "note": "805 results read",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-11-28T09:05",
-      "via": "email",
-      "found": 6,
-      "note": "5 alert emails read, 38 roles seen, 6 queued",
-      "source": "LinkedIn Jobs"
-    },
-    {
-      "at": "2026-11-28T09:05",
-      "via": "email",
-      "found": 0,
-      "note": "No Indeed alert emails since 21 Nov",
-      "source": "Indeed UK"
-    },
-    {
-      "at": "2026-12-01T07:35",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 23 looked possible from their titles, 23 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-12-01T07:36",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-12-01T07:36",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-12-01T07:36",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-12-01T07:36",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-12-01T07:36",
-      "via": "feed",
-      "found": 0,
-      "note": "add REED_API_KEY to shared/job-search/.env",
-      "source": "Reed"
-    },
     {
       "at": "2026-12-01T07:36",
       "via": "feed",
@@ -3234,63 +2985,105 @@
       "found": 0,
       "note": "814 results read",
       "source": "Reed"
+    },
+    {
+      "at": "2026-12-03T05:11",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 9 looked possible from their titles, 9 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-03T05:11",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-03T05:11",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-03T05:11",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-03T05:11",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-03T05:11",
+      "via": "feed",
+      "found": 1,
+      "note": "807 results read",
+      "source": "Reed"
     }
   ],
   "last_email_scan": "2026-12-02T13:33:00Z",
   "sources": {
     "Hitmarker": {
       "total": 4,
-      "last_checked": "2026-12-02T13:45",
+      "last_checked": "2026-12-03T05:11",
       "result": "ok",
-      "found": 1,
-      "note": "5000 jobs listed, 68 looked possible from their titles, 68 read",
-      "last_ok": "2026-12-02T13:45",
+      "found": 0,
+      "note": "5000 jobs listed, 9 looked possible from their titles, 9 read",
+      "last_ok": "2026-12-03T05:11",
       "failures": 0
     },
     "Company hiring pages: Greenhouse": {
       "total": 0,
-      "last_checked": "2026-12-02T13:45",
+      "last_checked": "2026-12-03T05:11",
       "result": "ok",
       "found": 0,
       "note": "7 of 7 boards read",
-      "last_ok": "2026-12-02T13:45",
+      "last_ok": "2026-12-03T05:11",
       "failures": 0
     },
     "Company hiring pages: Lever": {
       "total": 0,
-      "last_checked": "2026-12-02T13:45",
+      "last_checked": "2026-12-03T05:11",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-02T13:45",
+      "last_ok": "2026-12-03T05:11",
       "failures": 0
     },
     "Company hiring pages: Ashby": {
       "total": 0,
-      "last_checked": "2026-12-02T13:45",
+      "last_checked": "2026-12-03T05:11",
       "result": "ok",
       "found": 0,
       "note": "3 of 3 boards read",
-      "last_ok": "2026-12-02T13:45",
+      "last_ok": "2026-12-03T05:11",
       "failures": 0
     },
     "Company hiring pages: SmartRecruiters": {
       "total": 0,
-      "last_checked": "2026-12-02T13:45",
+      "last_checked": "2026-12-03T05:11",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-02T13:45",
+      "last_ok": "2026-12-03T05:11",
       "failures": 0
     },
     "Reed": {
-      "total": 16,
-      "last_checked": "2026-12-02T13:46",
+      "total": 17,
+      "last_checked": "2026-12-03T05:11",
       "result": "ok",
-      "found": 0,
-      "note": "814 results read",
+      "found": 1,
+      "note": "807 results read",
       "failures": 0,
-      "last_ok": "2026-12-02T13:46"
+      "last_ok": "2026-12-03T05:11"
     },
     "Event Industry Jobs": {
       "total": 0,
