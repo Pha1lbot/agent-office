@@ -4298,10 +4298,10 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 2,
-      "status": "drafted",
+      "status": "applied",
       "notes": "Track: Head of Operations at scale-ups; Concern: Recruiter listing; the actual employer isn't named",
       "found": "2026-11-28",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "history": [
         {
           "date": "2026-11-28",
@@ -4327,10 +4327,16 @@
           "date": "2026-12-03",
           "status": "drafted",
           "by": "tim"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "applied",
+          "by": "tim"
         }
       ],
       "verdict": "maybe",
-      "verdict_why": "Good pay and sector, but the real employer is unnamed and strategy/consulting background isn't on your CV"
+      "verdict_why": "Good pay and sector, but the real employer is unnamed and strategy/consulting background isn't on your CV",
+      "next": "Follow up if no reply by 11 Dec"
     },
     {
       "id": "2026-11-28-formula-e-technology-operations-manager",
