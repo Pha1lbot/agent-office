@@ -11,6 +11,7 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+- 2026-12-04: Job search: daily search, 3 new leads, 12 dismissed (cloud run; Event Industry Jobs and Work in Sports blocked by network, Reed needs key).
 ### 2026-12-03: Job search: office changes — further revisions to Formula E, Jumpstart and Formula 1 (i62, i63, i64)
 
 Office changes run (`/cos office changes`), Tim not present — three inbox items, follow-ups to the previous entry's i59–i61 revisions.

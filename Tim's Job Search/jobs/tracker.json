@@ -3581,7 +3581,7 @@
       "url": "https://www.linkedin.com/jobs/view/4486847589/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 3,
+      "priority": 5,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: on-site; Manager level",
       "found": "2026-11-19",
@@ -4273,7 +4273,7 @@
       "url": "https://www.reed.co.uk/jobs/technical-program-manager-ai-product-operations/57613379",
       "source": "Reed",
       "fit": 3,
-      "priority": 4,
+      "priority": 6,
       "status": "found",
       "notes": "Track: AI operations, enablement and transformation; Concern: recruiter's advert (employer may not be named); Posted 2026-11-25",
       "found": "2026-11-26",
@@ -4341,7 +4341,7 @@
       "url": "https://www.linkedin.com/jobs/view/4495816641/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 5,
+      "priority": 7,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: Likely heavy travel; pay not shown",
       "found": "2026-11-28",
@@ -4365,7 +4365,7 @@
       "url": "https://www.linkedin.com/jobs/view/4495528710/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 6,
+      "priority": 8,
       "status": "found",
       "notes": "Track: Live events and event production; Concern: May be junior to your level; pay not shown",
       "found": "2026-11-28",
@@ -4389,7 +4389,7 @@
       "url": "https://www.linkedin.com/jobs/view/4495212269/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 7,
+      "priority": 9,
       "status": "found",
       "notes": "Track: Esports and gaming operations; Concern: On-site; 'enterprise operations' may mean IT",
       "found": "2026-11-28",
@@ -4413,7 +4413,7 @@
       "url": "https://www.linkedin.com/jobs/view/4492661757/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 2,
+      "priority": 3,
       "status": "found",
       "notes": "Track: Head of Operations at scale-ups; Concern: Sector not stated (likely security or facilities)",
       "found": "2026-11-28",
@@ -4497,7 +4497,7 @@
       "url": "https://www.linkedin.com/jobs/view/4494373389/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 8,
+      "priority": 10,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: Team Lead title may be below your level",
       "found": "2026-12-01",
@@ -5046,7 +5046,7 @@
       "url": "https://www.linkedin.com/jobs/view/4488315225/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 9,
+      "priority": 11,
       "status": "found",
       "notes": "Track: Esports and gaming operations; Concern: Specialist title, likely below your level",
       "found": "2026-12-02",
@@ -5070,7 +5070,7 @@
       "url": "https://www.linkedin.com/jobs/view/4496720245/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 10,
+      "priority": 12,
       "status": "found",
       "notes": "Track: Head of Operations at scale-ups; Concern: Media/publishing studio, not live events",
       "found": "2026-12-02",
@@ -5163,7 +5163,7 @@
       "url": "https://www.linkedin.com/jobs/view/4487737989/",
       "source": "LinkedIn alert",
       "fit": 3,
-      "priority": 11,
+      "priority": 13,
       "status": "found",
       "notes": "Track: Sports and venues operations; Concern: Likely heavy race travel (deal-breaker if constant)",
       "found": "2026-12-02",
@@ -5897,6 +5897,438 @@
       "verdict": "skip",
       "verdict_why": "AI operations, enablement and transformation: the title matches 'Senior AI Consultant' and the advert uses the track's words",
       "reason": "Rita: fit 2, skip - technical data/AI delivery consulting, not enablement/adoption work Tim's CV supports; also on-site not hybrid"
+    },
+    {
+      "id": "2026-12-04-london-marathon-events-senior-event-production-manager",
+      "title": "Senior Event Production Manager",
+      "company": "London Marathon Events",
+      "location": "Greater London (hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4494611776/",
+      "source": "LinkedIn alert",
+      "fit": 4,
+      "priority": 2,
+      "status": "found",
+      "notes": "Track: Live events and event production; Concern: Pay not shown",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "apply",
+      "verdict_why": "Senior production of mass-participation sports events in London, hybrid: live events at the level you want."
+    },
+    {
+      "id": "2026-12-04-core3-b-corp-manager-strategy-operations",
+      "title": "Manager, Strategy Operations",
+      "company": "Core3 (B Corp)",
+      "location": "London Area (hybrid)",
+      "pay": "£90k–£100k",
+      "url": "https://www.linkedin.com/jobs/view/4498136774/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 4,
+      "status": "found",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Employer's sector unclear; strategy rather than live ops",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Strategy and operations role, hybrid in London, well above your pay target."
+    },
+    {
+      "id": "2026-12-04-arsenal-football-club-senior-stewarding-manager",
+      "title": "Senior Stewarding Manager",
+      "company": "Arsenal Football Club",
+      "location": "London (on-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495116985/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 14,
+      "status": "found",
+      "notes": "Track: Sports and venues operations; Concern: On-site, with matchday evenings and weekends; pay not shown",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Matchday stewarding and crowd operations at the Emirates: senior sports venue ops in London."
+    },
+    {
+      "id": "2026-12-04-nep-uk-production-manager",
+      "title": "Production Manager",
+      "company": "NEP UK",
+      "location": "London (on-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495720476/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Live events and event production; Concern: Broadcast production, which you don't want",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Broadcast production company.",
+      "reason": "Broadcast production"
+    },
+    {
+      "id": "2026-12-04-ivee-operations-manager",
+      "title": "Operations Manager",
+      "company": "ivee",
+      "location": "Greater London (hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495477815/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Health services, not your sectors; Manager level",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "General operations manager.",
+      "reason": "Health services, Manager level"
+    },
+    {
+      "id": "2026-12-04-blast-operations-manager",
+      "title": "Operations Manager",
+      "company": "BLAST",
+      "location": "London (hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4498148903/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Esports and gaming operations; Concern: BLAST is a deal-breaker",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Esports operations.",
+      "reason": "BLAST (deal-breaker)"
+    },
+    {
+      "id": "2026-12-04-destination-sport-product-and-operations-manager-events",
+      "title": "Product and Operations Manager – Events",
+      "company": "Destination Sport",
+      "location": "Manchester",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4495709393/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Sports and venues operations; Concern: Based in Manchester",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Sports events product and ops.",
+      "reason": "Based in Manchester"
+    },
+    {
+      "id": "2026-12-04-epic-games-senior-language-programmer",
+      "title": "Senior Language Programmer",
+      "company": "Epic Games",
+      "location": "Greater London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4486380876/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Esports and gaming operations; Concern: Not your kind of work",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Engineering.",
+      "reason": "Engineering role"
+    },
+    {
+      "id": "2026-12-04-game-companies-counsel-regulatory",
+      "title": "Counsel (Regulatory)",
+      "company": "Game Companies",
+      "location": "London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4488259914/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Esports and gaming operations; Concern: Not your kind of work",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Legal.",
+      "reason": "Legal role"
+    },
+    {
+      "id": "2026-12-04-epic-games-senior-programmer-graphics-tools",
+      "title": "Senior Programmer, Graphics Tools",
+      "company": "Epic Games",
+      "location": "Greater London",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4474646712/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Esports and gaming operations; Concern: Not your kind of work",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Engineering.",
+      "reason": "Engineering role"
+    },
+    {
+      "id": "2026-12-04-nottingham-trent-university-sports-competitions-manager",
+      "title": "Sports Competitions Manager",
+      "company": "Nottingham Trent University",
+      "location": "Nottingham",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4496930873/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Sports and venues operations; Concern: Based in Nottingham",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "University sports competitions.",
+      "reason": "Based in Nottingham"
+    },
+    {
+      "id": "2026-12-04-united-media-event-operations-manager",
+      "title": "Event Operations Manager",
+      "company": "United Media",
+      "location": "London (on-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4497615703/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Live events and event production; Concern: Manager level outside esports, on-site; likely under £50k",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Event operations.",
+      "reason": "Manager level outside esports, on-site, likely under £50k"
+    },
+    {
+      "id": "2026-12-04-presidents-summit-event-operations-manager",
+      "title": "Event Operations Manager",
+      "company": "Presidents Summit",
+      "location": "London (on-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4497689213/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Live events and event production; Concern: Manager level outside esports, on-site; likely under £50k",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Event operations.",
+      "reason": "Manager level outside esports, on-site, likely under £50k"
+    },
+    {
+      "id": "2026-12-04-mace-planning-manager-heathrow",
+      "title": "Planning Manager – Heathrow",
+      "company": "Mace",
+      "location": "London (on-site)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4497805551/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Project and programme management; Concern: Not your sectors",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Construction planning.",
+      "reason": "Construction planning"
+    },
+    {
+      "id": "2026-12-04-teya-op-a-manager",
+      "title": "OP&A Manager",
+      "company": "Teya",
+      "location": "London Area",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4496925907/",
+      "source": "LinkedIn alert",
+      "fit": 2,
+      "priority": null,
+      "status": "skipped",
+      "notes": "Track: Head of Operations at scale-ups; Concern: Fintech, finance role",
+      "found": "2026-12-04",
+      "updated": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "status": "found",
+          "by": "hal"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "skipped",
+          "by": "hal"
+        }
+      ],
+      "verdict": "skip",
+      "verdict_why": "Finance planning.",
+      "reason": "Fintech finance role"
     }
   ],
   "actions": [
