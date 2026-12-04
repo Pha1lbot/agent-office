@@ -7150,7 +7150,8 @@
       "task": "Revise documents: Update cover letter so the Title is just Operations Lead and not Operations Lead at VC backed Sport & Fitness startups (£70-100k), Jumpstart",
       "title": "Operations Lead at VC backed Sport & Fitness startups (£70-100k) @ Jumpstart",
       "at": "2026-12-04T14:51",
-      "done": false
+      "done": true,
+      "handled": "2026-12-04T17:21"
     }
   ]
 }

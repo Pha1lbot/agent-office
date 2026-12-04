@@ -11,6 +11,21 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+### 2026-12-04: Jumpstart cover letter titled "Operations Lead"; stuck office request cleared
+
+**What changed:**
+- `Tim's Job Search/shared/tools/make_docs.py`: a new `letter_subject()`. The cover letter's title line is still "Title, Company", unless the role's `cv.json` sets `letter_subject`. `test_cv_template.py` has a test for it.
+- `jobs/roles/2026-11-28-jumpstart-operations-lead-at-vc-backed-sport-fitne/`: `cv.json` sets `letter_subject` to "Operations Lead"; `cover-letter.md` no longer says "60+ flagship events a year" (the CV bank's figure is 60+ events in total, not per year); Word files and PDFs rebuilt.
+- Tracker: inbox item i65 marked done.
+
+**Why:** Tim's office request from 14:51 showed "Hal is on it" but Hal never started (no run log since 3 December). The office had been restarted at 17:16, and on start-up it counts waiting inbox items without scheduling a run. Tim asked about it, so the change was made in this session.
+
+**Decisions:** A per-role override was chosen over renaming the role, because the standard line would still add ", Jumpstart". The role's title in the tracker, and so the PDF file names, are unchanged. The wrong yearly figure was fixed in this letter only.
+
+**How to check it:** `python shared/tools/test_cv_template.py` (16 pass). The Jumpstart cover letter PDF is headed "Operations Lead".
+
+**Open items:** `server.ts` calls `cos.inboxChanged(initialInbox, false)` at start-up, so requests left from before a restart wait until "Run now" or another change (both offices). The "a year" figure also appears in the Arlington and Fever cover letters. Hal's office doesn't have `letter_subject`.
+
 - 2026-12-04: Job search: daily search, 3 new leads, 12 dismissed (cloud run; Event Industry Jobs and Work in Sports blocked by network, Reed needs key).
 ### 2026-12-03: Job search: office changes — further revisions to Formula E, Jumpstart and Formula 1 (i62, i63, i64)
 

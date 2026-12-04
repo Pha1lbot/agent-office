@@ -107,6 +107,14 @@ class OverflowTests(unittest.TestCase):
 
 
 class NameTests(unittest.TestCase):
+    def test_letter_subject_can_be_set_for_one_role(self):
+        cv_json = Path(tempfile.mkdtemp()) / "cv.json"
+        self.assertEqual(make_docs.letter_subject(cv_json, "Operations Lead", "Acme"), "Operations Lead, Acme")
+        cv_json.write_text("{}", encoding="utf-8")
+        self.assertEqual(make_docs.letter_subject(cv_json, "Producer", ""), "Producer")
+        cv_json.write_text(json.dumps({"letter_subject": "Operations Lead"}), encoding="utf-8")
+        self.assertEqual(make_docs.letter_subject(cv_json, "Long advert title (£70k)", "Acme"), "Operations Lead")
+
     def test_file_names(self):
         self.assertEqual(make_docs.pdf_name("Senior Manager, Admin & Operations – Football Schools", "cv"),
                          "Tim_Everard_Senior_Manager_Admin_and_Operations_Football_Schools_cv.pdf")

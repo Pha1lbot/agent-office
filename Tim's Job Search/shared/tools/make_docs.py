@@ -168,6 +168,17 @@ def clear_old_pdfs(folder, doc, keep):
             old.unlink()
 
 
+def letter_subject(cv_json, title, company):
+    """The cover letter's title line: "Title, Company", unless cv.json sets "letter_subject"."""
+    own = ""
+    if cv_json.exists():
+        try:
+            own = str(json.loads(cv_json.read_text(encoding="utf-8")).get("letter_subject") or "").strip()
+        except (ValueError, AttributeError):
+            pass  # a broken cv.json is reported when the CV is built
+    return own or (f"{title}, {company}" if company else title)
+
+
 def template_pdf(role_id, doc):
     """Make one PDF in Tim's template. Returns the path, or None if it can't be made from the template."""
     folder = role_dir(role_id)
@@ -181,7 +192,7 @@ def template_pdf(role_id, doc):
         cv_template.build_cv(source, out)
     else:
         cv_json = folder / "cv.json"
-        subject = f"{title}, {company}" if company else title
+        subject = letter_subject(cv_json, title, company)
         cv_template.build_letter(source, out, subject, content=cv_json if cv_json.exists() else None)
     return out
 
