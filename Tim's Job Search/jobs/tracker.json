@@ -5002,10 +5002,10 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 11,
-      "status": "approved",
+      "status": "applied",
       "notes": "Track: Sports and venues operations; Concern: Manager title; level to check",
       "found": "2026-12-02",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "history": [
         {
           "date": "2026-12-02",
@@ -5026,10 +5026,16 @@
           "date": "2026-12-03",
           "status": "approved",
           "by": "tim"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "applied",
+          "by": "tim"
         }
       ],
       "verdict": "maybe",
-      "verdict_why": "Strong location and event-ops fit, but fixed-term to Dec 2027 and the title may sit below your Head-of level"
+      "verdict_why": "Strong location and event-ops fit, but fixed-term to Dec 2027 and the title may sit below your Head-of level",
+      "next": "Follow up if no reply by 11 Dec"
     },
     {
       "id": "2026-12-02-esl-faceit-group-senior-travel-event-operations-specialis",

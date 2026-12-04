@@ -2,7 +2,7 @@
 
 Built from `tracker.json` by `shared/tools/tracker.py`. Do not edit by hand.
 
-found: 11 · shortlisted: 1 · drafted: 8 · approved: 1 · applied: 8 · rejected: 2 · skipped: 150
+found: 11 · shortlisted: 1 · drafted: 8 · applied: 9 · rejected: 2 · skipped: 150
 
 ## Next actions
 
@@ -44,10 +44,10 @@ found: 11 · shortlisted: 1 · drafted: 8 · approved: 1 · applied: 8 · reject
 | drafted | 3 | [Event Operations Administrator](https://www.linkedin.com/jobs/view/4493689363/?trackingId=wM2e5w0QQc%2Bad7fCW5wU6A%3D%3D) | Formula 1 |  |  | 1 |  | 2026-11-24 |
 | drafted | 3 | [Operations Lead at EdTech startups](https://www.linkedin.com/jobs/view/4496314993/) | Jumpstart | £70K-£100K / year | London Area (Hybrid) | 3 |  | 2026-12-02 |
 | drafted | 5 | [Senior Accreditation Manager](https://www.linkedin.com/jobs/view/4492102134/) | Formula E | £50K-£55K / year | London (Hybrid) | 3 |  | 2026-12-02 |
-| approved | 11 | [Championship Manager](https://www.linkedin.com/jobs/view/4496633181/) | DP World Tour |  | Wentworth, Surrey | 3 |  | 2026-12-03 |
 | applied | 1 | [Head of Events](https://www.reed.co.uk/jobs/head-of-events/57519147) | Reed | £550 - £650 | EC2V7HH | 4 | Follow up if no reply by 28 Nov | 2026-11-21 |
 | applied | 2 | [Product Operations Manager](https://hitmarker.net/jobs/electronic-arts-product-operations-manager-12-month-contract-5645960) | Electronic Arts |  | London | 5 | Follow up if no reply by 26 Nov | 2026-11-19 |
 | applied | 2 | [Event Project Director](https://www.reed.co.uk/jobs/event-project-director/57586682) | Live Recruitment | £55,000 - £60,000 | GU227LA | 3 | Follow up if no reply by 1 Dec | 2026-11-24 |
+| applied | 11 | [Championship Manager](https://www.linkedin.com/jobs/view/4496633181/) | DP World Tour |  | Wentworth, Surrey | 3 | Follow up if no reply by 11 Dec | 2026-12-04 |
 | applied | 23 | [National Tournaments Manager](https://www.linkedin.com/jobs/view/4488144154/) | The Professional Golfers' Association (The PGA) |  | Hybrid | 2 | Follow up if no reply by 26 Nov | 2026-11-19 |
 | applied |  | Associate Manager, Marketing Operations (EMEA) | Razer | €65k–€92k | Amsterdam or Hamburg |  | Follow up if no reply by 12 Nov | 2026-11-11 |
 | applied |  | [Senior Operations Resource Planning Manager](https://careers.ba.com/job/heathrow/senior-operations-resource-planning-manager/22348/100605084528) | British Airways | Similar BA planning role listed at £50k–£70k, unconfirmed | Waterside (BA Head Office), Heathrow | 2 | Follow up if no reply by 18 Nov | 2026-11-11 |
