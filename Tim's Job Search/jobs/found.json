@@ -2821,86 +2821,354 @@
         "reason": "Rita: fit 2, skip - technical data/AI delivery consulting, not enablement/adoption work Tim's CV supports; also on-site not hybrid",
         "at": "2026-12-03T05:21"
       }
+    },
+    {
+      "id": "f125",
+      "title": "Senior Event Production Manager",
+      "company": "London Marathon Events",
+      "location": "Greater London (hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494611776/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "strong",
+      "why": "Senior production of mass-participation sports events in London, hybrid: live events at the level you want.",
+      "concern": "Pay not shown",
+      "track": "Live events and event production",
+      "summary": "Event production for London Marathon Events' races.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-04-london-marathon-events-senior-event-production-manager",
+        "reason": "",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f126",
+      "title": "Production Manager",
+      "company": "NEP UK",
+      "location": "London (on-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495720476/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Broadcast production company.",
+      "concern": "Broadcast production, which you don't want",
+      "track": "Live events and event production",
+      "summary": "Broadcast production manager.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-nep-uk-production-manager",
+        "reason": "Broadcast production",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f127",
+      "title": "Operations Manager",
+      "company": "ivee",
+      "location": "Greater London (hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495477815/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "General operations manager.",
+      "concern": "Health services, not your sectors; Manager level",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations at a home health start-up.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-ivee-operations-manager",
+        "reason": "Health services, Manager level",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f128",
+      "title": "Manager, Strategy Operations",
+      "company": "Core3 (B Corp)",
+      "location": "London Area (hybrid)",
+      "pay": "£90k–£100k",
+      "link": "https://www.linkedin.com/jobs/view/4498136774/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Strategy and operations role, hybrid in London, well above your pay target.",
+      "concern": "Employer's sector unclear; strategy rather than live ops",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Strategy operations manager at a B Corp.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-04-core3-b-corp-manager-strategy-operations",
+        "reason": "",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f129",
+      "title": "Operations Manager",
+      "company": "BLAST",
+      "location": "London (hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4498148903/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Esports operations.",
+      "concern": "BLAST is a deal-breaker",
+      "track": "Esports and gaming operations",
+      "summary": "Operations manager at BLAST.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-blast-operations-manager",
+        "reason": "BLAST (deal-breaker)",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f130",
+      "title": "Product and Operations Manager – Events",
+      "company": "Destination Sport",
+      "location": "Manchester",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495709393/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Sports events product and ops.",
+      "concern": "Based in Manchester",
+      "track": "Sports and venues operations",
+      "summary": "Product and operations for sports travel events.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-destination-sport-product-and-operations-manager-events",
+        "reason": "Based in Manchester",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f131",
+      "title": "Senior Language Programmer",
+      "company": "Epic Games",
+      "location": "Greater London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4486380876/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Engineering.",
+      "concern": "Not your kind of work",
+      "track": "Esports and gaming operations",
+      "summary": "Programming role.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-epic-games-senior-language-programmer",
+        "reason": "Engineering role",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f132",
+      "title": "Counsel (Regulatory)",
+      "company": "Game Companies",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4488259914/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Legal.",
+      "concern": "Not your kind of work",
+      "track": "Esports and gaming operations",
+      "summary": "Regulatory counsel.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-game-companies-counsel-regulatory",
+        "reason": "Legal role",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f133",
+      "title": "Senior Programmer, Graphics Tools",
+      "company": "Epic Games",
+      "location": "Greater London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4474646712/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Engineering.",
+      "concern": "Not your kind of work",
+      "track": "Esports and gaming operations",
+      "summary": "Programming role.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-epic-games-senior-programmer-graphics-tools",
+        "reason": "Engineering role",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f134",
+      "title": "Sports Competitions Manager",
+      "company": "Nottingham Trent University",
+      "location": "Nottingham",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4496930873/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "University sports competitions.",
+      "concern": "Based in Nottingham",
+      "track": "Sports and venues operations",
+      "summary": "Runs university sports competitions.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-nottingham-trent-university-sports-competitions-manager",
+        "reason": "Based in Nottingham",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f135",
+      "title": "Senior Stewarding Manager",
+      "company": "Arsenal Football Club",
+      "location": "London (on-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495116985/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Matchday stewarding and crowd operations at the Emirates: senior sports venue ops in London.",
+      "concern": "On-site, with matchday evenings and weekends; pay not shown",
+      "track": "Sports and venues operations",
+      "summary": "Leads stewarding at Arsenal's stadium.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-04-arsenal-football-club-senior-stewarding-manager",
+        "reason": "",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f136",
+      "title": "Event Operations Manager",
+      "company": "United Media",
+      "location": "London (on-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4497615703/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Event operations.",
+      "concern": "Manager level outside esports, on-site; likely under £50k",
+      "track": "Live events and event production",
+      "summary": "Event ops for a media events company.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-united-media-event-operations-manager",
+        "reason": "Manager level outside esports, on-site, likely under £50k",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f137",
+      "title": "Event Operations Manager",
+      "company": "Presidents Summit",
+      "location": "London (on-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4497689213/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Event operations.",
+      "concern": "Manager level outside esports, on-site; likely under £50k",
+      "track": "Live events and event production",
+      "summary": "Event ops for a summit organiser.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-presidents-summit-event-operations-manager",
+        "reason": "Manager level outside esports, on-site, likely under £50k",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f138",
+      "title": "Planning Manager – Heathrow",
+      "company": "Mace",
+      "location": "London (on-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4497805551/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Construction planning.",
+      "concern": "Not your sectors",
+      "track": "Project and programme management",
+      "summary": "Construction programme planning.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-mace-planning-manager-heathrow",
+        "reason": "Construction planning",
+        "at": "2026-12-04T10:14"
+      }
+    },
+    {
+      "id": "f139",
+      "title": "OP&A Manager",
+      "company": "Teya",
+      "location": "London Area",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4496925907/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Finance planning.",
+      "concern": "Fintech, finance role",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operational planning and analysis.",
+      "found_at": "2026-12-04T10:13",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-04-teya-op-a-manager",
+        "reason": "Fintech finance role",
+        "at": "2026-12-04T10:14"
+      }
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-01T07:36",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 0 looked possible from their titles, 0 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-12-01T07:36",
-      "via": "feed",
-      "found": 0,
-      "note": "HTTP 401",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-12-01T07:38",
-      "via": "web",
-      "found": 0,
-      "note": "Host not reachable from the cloud session's network",
-      "source": "Event Industry Jobs"
-    },
-    {
-      "at": "2026-12-01T07:38",
-      "via": "web",
-      "found": 0,
-      "note": "Host not reachable from the cloud session's network",
-      "source": "Work in Sports"
-    },
-    {
-      "at": "2026-12-01T07:38",
-      "via": "email",
-      "found": 1,
-      "note": "4 alert emails read, 24 roles seen, 17 queued, 1 kept",
-      "source": "LinkedIn Jobs"
-    },
-    {
-      "at": "2026-12-01T07:38",
-      "via": "email",
-      "found": 0,
-      "note": "No Indeed alert emails since 28 Nov",
-      "source": "Indeed UK"
-    },
-    {
-      "at": "2026-12-01T07:38",
-      "via": "email",
-      "found": 0,
-      "note": "2 recommended contract roles; links are click-trackers blocked in the cloud, not queued",
-      "source": "Reed alerts"
-    },
-    {
-      "at": "2026-12-02T13:32",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 27 looked possible from their titles, 27 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-12-02T13:32",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-12-02T13:32",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-12-02T13:32",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
     {
       "at": "2026-12-02T13:32",
       "via": "feed",
@@ -3033,98 +3301,175 @@
       "found": 1,
       "note": "807 results read",
       "source": "Reed"
+    },
+    {
+      "at": "2026-12-04T10:12",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 37 looked possible from their titles, 37 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-04T10:12",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-04T10:12",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-04T10:12",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-04T10:12",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-04T10:12",
+      "via": "feed",
+      "found": 0,
+      "note": "add REED_API_KEY to shared/job-search/.env",
+      "source": "Reed"
+    },
+    {
+      "at": "2026-12-04T10:13",
+      "via": "web",
+      "found": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "source": "Event Industry Jobs"
+    },
+    {
+      "at": "2026-12-04T10:13",
+      "via": "web",
+      "found": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "source": "Work in Sports"
+    },
+    {
+      "at": "2026-12-04T10:13",
+      "via": "email",
+      "found": 19,
+      "note": "",
+      "source": "LinkedIn Jobs"
+    },
+    {
+      "at": "2026-12-04T10:13",
+      "via": "email",
+      "found": 0,
+      "note": "",
+      "source": "Indeed UK"
+    },
+    {
+      "at": "2026-12-04T10:13",
+      "via": "email",
+      "found": 0,
+      "note": "",
+      "source": "Reed"
     }
   ],
-  "last_email_scan": "2026-12-02T13:33:00Z",
+  "last_email_scan": "2026-12-04T10:11:00Z",
   "sources": {
     "Hitmarker": {
       "total": 4,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:12",
       "result": "ok",
       "found": 0,
-      "note": "5000 jobs listed, 9 looked possible from their titles, 9 read",
-      "last_ok": "2026-12-03T05:11",
+      "note": "5000 jobs listed, 37 looked possible from their titles, 37 read",
+      "last_ok": "2026-12-04T10:12",
       "failures": 0
     },
     "Company hiring pages: Greenhouse": {
       "total": 0,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:12",
       "result": "ok",
       "found": 0,
       "note": "7 of 7 boards read",
-      "last_ok": "2026-12-03T05:11",
+      "last_ok": "2026-12-04T10:12",
       "failures": 0
     },
     "Company hiring pages: Lever": {
       "total": 0,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:12",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-03T05:11",
+      "last_ok": "2026-12-04T10:12",
       "failures": 0
     },
     "Company hiring pages: Ashby": {
       "total": 0,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:12",
       "result": "ok",
       "found": 0,
       "note": "3 of 3 boards read",
-      "last_ok": "2026-12-03T05:11",
+      "last_ok": "2026-12-04T10:12",
       "failures": 0
     },
     "Company hiring pages: SmartRecruiters": {
       "total": 0,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:12",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-03T05:11",
+      "last_ok": "2026-12-04T10:12",
       "failures": 0
     },
     "Reed": {
       "total": 17,
-      "last_checked": "2026-12-03T05:11",
-      "result": "ok",
-      "found": 1,
-      "note": "807 results read",
+      "last_checked": "2026-12-04T10:13",
+      "result": "empty",
+      "found": 0,
+      "note": "",
       "failures": 0,
-      "last_ok": "2026-12-03T05:11"
+      "last_ok": "2026-12-04T10:13"
     },
     "Event Industry Jobs": {
       "total": 0,
-      "last_checked": "2026-12-01T07:38",
+      "last_checked": "2026-12-04T10:13",
       "result": "blocked",
       "found": 0,
       "note": "Host not reachable from the cloud session's network",
-      "failures": 1,
+      "failures": 2,
       "last_ok": "2026-11-19T07:34"
     },
     "Work in Sports": {
       "total": 0,
-      "last_checked": "2026-12-01T07:38",
+      "last_checked": "2026-12-04T10:13",
       "result": "blocked",
       "found": 0,
       "note": "Host not reachable from the cloud session's network",
-      "failures": 4
+      "failures": 5
     },
     "LinkedIn Jobs": {
-      "total": 35,
-      "last_checked": "2026-12-02T13:33",
+      "total": 54,
+      "last_checked": "2026-12-04T10:13",
       "result": "ok",
-      "found": 6,
-      "note": "5 alert emails read, 29 roles seen and queued, 6 kept",
+      "found": 19,
+      "note": "",
       "failures": 0,
-      "last_ok": "2026-12-02T13:33"
+      "last_ok": "2026-12-04T10:13"
     },
     "Indeed UK": {
       "total": 0,
-      "last_checked": "2026-12-02T13:33",
+      "last_checked": "2026-12-04T10:13",
       "result": "empty",
       "found": 0,
-      "note": "No Indeed alert emails since 1 Dec",
+      "note": "",
       "failures": 0,
-      "last_ok": "2026-12-02T13:33"
+      "last_ok": "2026-12-04T10:13"
     },
     "Esports Insider jobs": {
       "total": 0,

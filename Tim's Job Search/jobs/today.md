@@ -1,27 +1,34 @@
-# Today: Wednesday 2 December 2026
+# Today: Friday 4 December 2026
 
-## New leads (6), best first
-1. **Senior Travel & Event Operations Specialist, ESL FACEIT Group**: London, remote. Pay not shown. Esports and gaming operations: travel and event ops for EFG's esports events, your exact background. "Specialist" may be below your level.
-2. **Championship Manager, DP World Tour**: Wentworth, Surrey (close to Epsom). Pay not shown. Sports and venues: runs a tour championship event. Manager title; check the level.
-3. **Senior Paddock Operations Manager, Formula 1**: London. Pay not shown. Sports: paddock ops at race weekends. Likely lots of race travel, so check that before going further.
-4. **Senior Accreditation Manager, Formula E**: London, hybrid, £50–55k. Sports: accreditation for the race series. Pay is at your minimum.
-5. **Head of Operations, Stylist Studios (DC Thomson)**: London, hybrid. Pay not shown. Head of Operations for a media content studio; publishing rather than live events.
-6. **Operations Lead, EdTech start-ups (Jumpstart)**: London, hybrid, £70–100k. Operations lead at a funded start-up; a recruiter listing, so the employer isn't named.
+Covers 2 December onwards; no scan ran on 3 December.
 
-## Dismissed (24)
-All from LinkedIn alerts unless noted:
-- Not your sectors or wrong kind of work: Allwyn (lottery games, Watford), Sky (broadcast change), F1 Commercial Producer, FA Senior Creative Producer, ARK (marketing), Nevis, AWE, Elior, Freenow, Luca Faloni, TikTok, Grafana (marketing ops), Mistral (on-site), Via/Citymapper, Medius, MiQ, SGN, Wayve, Vanderlande
-- Fintech: Cleo, Capital on Tap, Wise
-- EA Product Operations Manager: a repeat of the role you applied for on 18 Nov
-- NaturalMotion Senior UA Manager (Hitmarker): a repeat of the role already tracked and skipped from the 28 Nov run; it's User Acquisition/marketing, not project management
+## New leads (3), best first
+1. **Senior Event Production Manager, London Marathon Events**: Greater London, hybrid. Pay not shown. Live events: senior production of mass-participation races. Strong match for your background, at the level you want.
+2. **Senior Stewarding Manager, Arsenal Football Club**: London, on-site. Pay not shown. Sports and venues: leads matchday stewarding and crowd operations. On-site, with matchday evenings and weekends.
+3. **Manager, Strategy Operations, Core3 (B Corp)**: London, hybrid, £90–100k. Strategy and operations role, well above your pay target. It's not clear what sector the employer is in, and the work is strategy rather than live operations.
+
+## Dismissed (12)
+All from LinkedIn alerts:
+- Deal-breaker: BLAST Operations Manager
+- Too far away: Destination Sport (Manchester), Nottingham Trent University Sports Competitions Manager (Nottingham)
+- Wrong kind of work: NEP UK (broadcast production), Epic Games (2 programming roles), Game Companies (legal), Mace (construction planning), Teya (fintech finance)
+- Level or pay: ivee Operations Manager, United Media and Presidents Summit Event Operations Managers (Manager level, on-site, likely under £50k)
+
+Not added again, because they're already in your tracker: Epic Games Director, Production (Fortnite), which you skipped on 6 Nov; Fever Regional Manager; M Group; and the second NTU listing.
 Restore any from Leads → Dismissed.
 
 ## How the search went
-Reached 5 of 11 sources: Scout read Hitmarker plus the Greenhouse and Ashby boards (no new matches), and 5 LinkedIn alert emails (29 roles, 6 kept). Reed's search can't run from the cloud (no key here; your office on your PC reaches it). Esports Insider and Guardian Jobs blocked automated reading again, so there's a note in Next actions to check them by hand. Reed's "4 new jobs: Event Manager and more" email wasn't read because its links can't be opened from the cloud; it's worth a glance in your inbox. No Indeed alert emails.
-Closed-postings check: nothing newly closed; 18 LinkedIn adverts can't be checked automatically.
+Reached 2 of 11 sources: Scout read Hitmarker and the Greenhouse and Ashby boards (no new matches), and 5 LinkedIn alert emails (19 roles, 3 kept).
+- Rita couldn't reach Event Industry Jobs or Work in Sports: the cloud session's network blocks both.
+- Reed's search can't run from the cloud. Your office on your PC can reach it.
+- There were no Indeed or Reed alert emails.
+
+Closed-postings check: nothing newly closed. The 20 LinkedIn adverts can't be checked automatically. No leads have been waiting over three weeks.
 
 ## Waiting on you
-- **Reed Head of Events**: the rejection email from 1 Dec. A one-tap question in Next actions asks whether to mark it rejected.
-- **Pontoon Senior Project Manager (AI Adoption)**: the advert has gone (404). It's in Next actions.
-- 15 leads in To review, 7 drafted roles to check, 1 shortlisted (The Esports Radar: agree a day rate).
+- **New: DP World Tour CV.** An earlier draft claimed you're booked onto the R&A Rules of Golf course, and that isn't in your CV bank. It has been taken out of the draft. Next actions asks whether to add it to your CV bank.
+- **Reed Head of Events**: mark it rejected? (one tap in Next actions)
+- **Pontoon Senior Project Manager (AI Adoption)**: the advert has gone (404). It appears twice in Next actions.
+- Esports Insider and Guardian Jobs are worth checking by hand.
+- 14 leads in To review, 8 drafted roles to check, 1 approved (DP World Tour Championship Manager), 1 shortlisted (The Esports Radar: agree a day rate).
 - Still open: the preference review (41 decisions since 11 Nov), removing Access Jobs and The Unit List, and Fever Regional Manager.

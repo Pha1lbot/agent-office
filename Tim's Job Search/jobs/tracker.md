@@ -2,7 +2,7 @@
 
 Built from `tracker.json` by `shared/tools/tracker.py`. Do not edit by hand.
 
-found: 11 · shortlisted: 1 · drafted: 8 · approved: 1 · applied: 8 · rejected: 2 · skipped: 150
+found: 14 · shortlisted: 1 · drafted: 8 · approved: 1 · applied: 8 · rejected: 2 · skipped: 162
 
 ## Next actions
 
@@ -25,16 +25,19 @@ found: 11 · shortlisted: 1 · drafted: 8 · approved: 1 · applied: 8 · reject
 | Status | Priority | Role | Company | Pay | Location | Fit | Next step | Updated |
 |---|---|---|---|---|---|---|---|---|
 | found | 1 | [AI Product Manager – Agentic Systems (LLM)](https://www.reed.co.uk/jobs/ai-product-manager--agentic-systems-llm/57613344) | INTEC SELECT LIMITED | £550 - £565 | SW100AB | 4 |  | 2026-11-26 |
-| found | 2 | [Operations Manager](https://www.linkedin.com/jobs/view/4492661757/) | Invictus Group | £70K-£90K | South Croydon | 3 |  | 2026-11-28 |
-| found | 3 | [Production Operations Manager](https://www.linkedin.com/jobs/view/4486847589/) | Royal Albert Hall |  | London (on-site) | 3 |  | 2026-11-19 |
-| found | 4 | [Technical Program Manager - AI & Product Operations](https://www.reed.co.uk/jobs/technical-program-manager-ai-product-operations/57613379) | Harvey Nash |  | London | 3 |  | 2026-11-26 |
-| found | 5 | [Technology Operations Manager](https://www.linkedin.com/jobs/view/4495816641/) | Formula E |  | London | 3 |  | 2026-11-28 |
-| found | 6 | [Manager, Bookings & Scheduling - Content Operations](https://www.linkedin.com/jobs/view/4495528710/) | The Walt Disney Company |  | London | 3 |  | 2026-11-28 |
-| found | 7 | [Senior Manager, Enterprise Operations](https://www.linkedin.com/jobs/view/4495212269/) | LEGO Digital Play |  | London (On-site) | 3 |  | 2026-11-28 |
-| found | 8 | [Venue Operations Team Lead](https://www.linkedin.com/jobs/view/4494373389/) | Genius Sports |  | London Area (Remote) | 3 |  | 2026-12-01 |
-| found | 9 | [Senior Travel & Event Operations Specialist](https://www.linkedin.com/jobs/view/4488315225/) | ESL FACEIT Group |  | London (Remote) | 3 |  | 2026-12-02 |
-| found | 10 | [Head of Operations, Stylist Studios](https://www.linkedin.com/jobs/view/4496720245/) | DC Thomson |  | London (Hybrid) | 3 |  | 2026-12-02 |
-| found | 11 | [Senior Paddock Operations Manager](https://www.linkedin.com/jobs/view/4487737989/) | Formula 1 |  | London Area | 3 |  | 2026-12-02 |
+| found | 2 | [Senior Event Production Manager](https://www.linkedin.com/jobs/view/4494611776/) | London Marathon Events |  | Greater London (hybrid) | 4 |  | 2026-12-04 |
+| found | 3 | [Operations Manager](https://www.linkedin.com/jobs/view/4492661757/) | Invictus Group | £70K-£90K | South Croydon | 3 |  | 2026-11-28 |
+| found | 4 | [Manager, Strategy Operations](https://www.linkedin.com/jobs/view/4498136774/) | Core3 (B Corp) | £90k–£100k | London Area (hybrid) | 3 |  | 2026-12-04 |
+| found | 5 | [Production Operations Manager](https://www.linkedin.com/jobs/view/4486847589/) | Royal Albert Hall |  | London (on-site) | 3 |  | 2026-11-19 |
+| found | 6 | [Technical Program Manager - AI & Product Operations](https://www.reed.co.uk/jobs/technical-program-manager-ai-product-operations/57613379) | Harvey Nash |  | London | 3 |  | 2026-11-26 |
+| found | 7 | [Technology Operations Manager](https://www.linkedin.com/jobs/view/4495816641/) | Formula E |  | London | 3 |  | 2026-11-28 |
+| found | 8 | [Manager, Bookings & Scheduling - Content Operations](https://www.linkedin.com/jobs/view/4495528710/) | The Walt Disney Company |  | London | 3 |  | 2026-11-28 |
+| found | 9 | [Senior Manager, Enterprise Operations](https://www.linkedin.com/jobs/view/4495212269/) | LEGO Digital Play |  | London (On-site) | 3 |  | 2026-11-28 |
+| found | 10 | [Venue Operations Team Lead](https://www.linkedin.com/jobs/view/4494373389/) | Genius Sports |  | London Area (Remote) | 3 |  | 2026-12-01 |
+| found | 11 | [Senior Travel & Event Operations Specialist](https://www.linkedin.com/jobs/view/4488315225/) | ESL FACEIT Group |  | London (Remote) | 3 |  | 2026-12-02 |
+| found | 12 | [Head of Operations, Stylist Studios](https://www.linkedin.com/jobs/view/4496720245/) | DC Thomson |  | London (Hybrid) | 3 |  | 2026-12-02 |
+| found | 13 | [Senior Paddock Operations Manager](https://www.linkedin.com/jobs/view/4487737989/) | Formula 1 |  | London Area | 3 |  | 2026-12-02 |
+| found | 14 | [Senior Stewarding Manager](https://www.linkedin.com/jobs/view/4495116985/) | Arsenal Football Club |  | London (on-site) | 3 |  | 2026-12-04 |
 | shortlisted |  | Events Executive (freelance) | The Insights Group · The Esports Radar | Day rate to agree | Remote, UK + international travel |  | Agree day rate and days per month | 2026-11-02 |
 | drafted | 1 | [Event Production Manager](https://www.linkedin.com/jobs/view/4485388728/) | Formula 1 | Not listed | London | 3 |  | 2026-11-20 |
 | drafted | 1 | [Senior Paddock and Logistics Manager](https://www.linkedin.com/jobs/view/4491094037/) | Formula E |  | London | 2 |  | 2026-11-24 |
@@ -205,3 +208,15 @@ found: 11 · shortlisted: 1 · drafted: 8 · approved: 1 · applied: 8 · reject
 | skipped |  | [UK Logistics Manager](https://www.linkedin.com/jobs/view/4470164958/) | Vanderlande |  | London | 2 |  | 2026-12-02 |
 | skipped |  | [Product Operations Manager - 12 month contract](https://www.linkedin.com/jobs/view/4490467422/) | Electronic Arts (EA) |  | Stratford (Hybrid) | 4 |  | 2026-12-02 |
 | skipped |  | [Senior Consultant Data&AI](https://www.reed.co.uk/jobs/senior-consultant-data-ai/57644492) | FDM Group | £75,000 - £80,000 | London | 4 |  | 2026-12-03 |
+| skipped |  | [Production Manager](https://www.linkedin.com/jobs/view/4495720476/) | NEP UK |  | London (on-site) | 2 |  | 2026-12-04 |
+| skipped |  | [Operations Manager](https://www.linkedin.com/jobs/view/4495477815/) | ivee |  | Greater London (hybrid) | 2 |  | 2026-12-04 |
+| skipped |  | [Operations Manager](https://www.linkedin.com/jobs/view/4498148903/) | BLAST |  | London (hybrid) | 2 |  | 2026-12-04 |
+| skipped |  | [Product and Operations Manager – Events](https://www.linkedin.com/jobs/view/4495709393/) | Destination Sport |  | Manchester | 2 |  | 2026-12-04 |
+| skipped |  | [Senior Language Programmer](https://www.linkedin.com/jobs/view/4486380876/) | Epic Games |  | Greater London | 2 |  | 2026-12-04 |
+| skipped |  | [Counsel (Regulatory)](https://www.linkedin.com/jobs/view/4488259914/) | Game Companies |  | London | 2 |  | 2026-12-04 |
+| skipped |  | [Senior Programmer, Graphics Tools](https://www.linkedin.com/jobs/view/4474646712/) | Epic Games |  | Greater London | 2 |  | 2026-12-04 |
+| skipped |  | [Sports Competitions Manager](https://www.linkedin.com/jobs/view/4496930873/) | Nottingham Trent University |  | Nottingham | 2 |  | 2026-12-04 |
+| skipped |  | [Event Operations Manager](https://www.linkedin.com/jobs/view/4497615703/) | United Media |  | London (on-site) | 2 |  | 2026-12-04 |
+| skipped |  | [Event Operations Manager](https://www.linkedin.com/jobs/view/4497689213/) | Presidents Summit |  | London (on-site) | 2 |  | 2026-12-04 |
+| skipped |  | [Planning Manager – Heathrow](https://www.linkedin.com/jobs/view/4497805551/) | Mace |  | London (on-site) | 2 |  | 2026-12-04 |
+| skipped |  | [OP&A Manager](https://www.linkedin.com/jobs/view/4496925907/) | Teya |  | London Area | 2 |  | 2026-12-04 |
