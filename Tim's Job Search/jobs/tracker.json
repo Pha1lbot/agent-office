@@ -5141,10 +5141,10 @@
       "source": "LinkedIn alert",
       "fit": 3,
       "priority": 5,
-      "status": "drafted",
+      "status": "applied",
       "notes": "Track: Sports and venues operations; Concern: Pay at your minimum; race travel",
       "found": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "history": [
         {
           "date": "2026-12-02",
@@ -5160,11 +5160,17 @@
           "date": "2026-12-02",
           "status": "drafted",
           "by": "tim"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "applied",
+          "by": "tim"
         }
       ],
       "verdict": "maybe",
       "verdict_why": "Right sector/commute, pay only at minimum, heavy race-season travel, accreditation is narrow vs your broader ops background",
-      "closing_date": "2026-12-11"
+      "closing_date": "2026-12-11",
+      "next": "Follow up if no reply by 11 Dec"
     },
     {
       "id": "2026-12-02-formula-1-senior-paddock-operations-manager",
