@@ -2825,48 +2825,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-01T07:36",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 0 looked possible from their titles, 0 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-12-01T07:36",
-      "via": "feed",
-      "found": 0,
-      "note": "HTTP 401",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-12-01T07:38",
-      "via": "web",
-      "found": 0,
-      "note": "Host not reachable from the cloud session's network",
-      "source": "Event Industry Jobs"
-    },
-    {
-      "at": "2026-12-01T07:38",
-      "via": "web",
-      "found": 0,
-      "note": "Host not reachable from the cloud session's network",
-      "source": "Work in Sports"
-    },
-    {
-      "at": "2026-12-01T07:38",
-      "via": "email",
-      "found": 1,
-      "note": "4 alert emails read, 24 roles seen, 17 queued, 1 kept",
-      "source": "LinkedIn Jobs"
-    },
-    {
-      "at": "2026-12-01T07:38",
-      "via": "email",
-      "found": 0,
-      "note": "No Indeed alert emails since 28 Nov",
-      "source": "Indeed UK"
-    },
-    {
       "at": "2026-12-01T07:38",
       "via": "email",
       "found": 0,
@@ -3033,62 +2991,104 @@
       "found": 1,
       "note": "807 results read",
       "source": "Reed"
+    },
+    {
+      "at": "2026-12-04T10:13",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 37 looked possible from their titles, 37 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-04T10:13",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-04T10:13",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-04T10:14",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-04T10:14",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-04T10:14",
+      "via": "feed",
+      "found": 0,
+      "note": "add REED_API_KEY to shared/job-search/.env",
+      "source": "Reed"
     }
   ],
   "last_email_scan": "2026-12-02T13:33:00Z",
   "sources": {
     "Hitmarker": {
       "total": 4,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:13",
       "result": "ok",
       "found": 0,
-      "note": "5000 jobs listed, 9 looked possible from their titles, 9 read",
-      "last_ok": "2026-12-03T05:11",
+      "note": "5000 jobs listed, 37 looked possible from their titles, 37 read",
+      "last_ok": "2026-12-04T10:13",
       "failures": 0
     },
     "Company hiring pages: Greenhouse": {
       "total": 0,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:13",
       "result": "ok",
       "found": 0,
       "note": "7 of 7 boards read",
-      "last_ok": "2026-12-03T05:11",
+      "last_ok": "2026-12-04T10:13",
       "failures": 0
     },
     "Company hiring pages: Lever": {
       "total": 0,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:13",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-03T05:11",
+      "last_ok": "2026-12-04T10:13",
       "failures": 0
     },
     "Company hiring pages: Ashby": {
       "total": 0,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:14",
       "result": "ok",
       "found": 0,
       "note": "3 of 3 boards read",
-      "last_ok": "2026-12-03T05:11",
+      "last_ok": "2026-12-04T10:14",
       "failures": 0
     },
     "Company hiring pages: SmartRecruiters": {
       "total": 0,
-      "last_checked": "2026-12-03T05:11",
+      "last_checked": "2026-12-04T10:14",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-03T05:11",
+      "last_ok": "2026-12-04T10:14",
       "failures": 0
     },
     "Reed": {
       "total": 17,
-      "last_checked": "2026-12-03T05:11",
-      "result": "ok",
-      "found": 1,
-      "note": "807 results read",
-      "failures": 0,
+      "last_checked": "2026-12-04T10:14",
+      "result": "needs-key",
+      "found": 0,
+      "note": "add REED_API_KEY to shared/job-search/.env",
+      "failures": 1,
       "last_ok": "2026-12-03T05:11"
     },
     "Event Industry Jobs": {
