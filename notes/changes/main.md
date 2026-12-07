@@ -11,6 +11,7 @@ The main branch of Tim's agent office. Small changes are committed straight here
 
 Newest entries first. Never delete or rewrite old entries.
 
+- 2026-12-07: Job search: daily search, 11 new leads, 21 dismissed (cloud run; Esports Insider and Guardian Jobs blocked, Reed needs key).
 ### 2026-12-04: Jumpstart cover letter titled "Operations Lead"; stuck office request cleared
 
 **What changed:**
