@@ -1,41 +1,41 @@
-# Today: Monday 7 December 2026
+# Today: Tuesday 8 December 2026
 
-Covers 4 December onwards (the weekend's alerts).
+Covers new adverts from 7 December onwards. Cloud run: reached 3 of 11 sources.
 
-## New leads (11), best first
-1. **Head of Event Operations, United Media**: London, on-site. Pay not shown. Live events: head of event ops at a conference and events company. It's on-site.
-2. **Senior Program Manager – Conferences Technology, Gartner**: Egham, Surrey, hybrid. Pay not shown. Runs the technology programmes behind Gartner's conferences. Close to home; more tech delivery than on-site ops.
-3. **Senior Production Manager – B2B Events Agency, CastleBell**: London. Pay not shown. Event production for an agency's corporate events. A recruiter listing.
-4. **Senior Event Project Manager (Production), Forta Productions**: Beckenham, on-site. Pay not shown. Project manages event production.
-5. **Senior Operations Manager, profitable hospitality start-up (Jumpstart)**: London, hybrid, £65–75k. Same recruiter as your two Jumpstart applications; the employer isn't named.
-6. **Partner Operations Manager, Lovable**: London, on-site, $142–192k. Partner ops at a fast-growing AI company. Very well paid; not events.
-7. **Head of Operations, C&M Travel Recruitment**: remote, UK. Pay not shown. A recruiter listing for a travel business.
-8. **Site Operations Manager, Arcade**: London, £65k. It's not clear what the employer does.
-9–11. **Head of Event Operations at Presidents Summit, CFO Insights and Private Equity Insights**: London, on-site. These look like the same events group as United Media's listing, so applying once may cover them all.
+## New leads (6), best first
 
-## Dismissed (21)
-All from LinkedIn alerts:
-- Wrong kind of work: NEP (broadcast production), Arc'teryx (marketing ops), Deel (payroll), Revolut (fintech), LVF Creative Studio, Lutron showroom, Nexus Media (support to a CEO)
-- Not your sectors: KBR and Hypersonica (defence), Balfour Beatty (construction), Capita, SAS airport ops, Zeelo, Inspired Education, Paragon Skills, Sixty Eight People (hospitality), Smyth & Co
-- Level: C&M Operations Team Lead
-- Too far away: Silverstone Carfest Event Content & Entertainment Manager (2 listings)
-- United Media "Head of Event": probably a second listing of their Head of Event Operations
+1. **Event Operations Manager, Arsenal FC.** London, on-site. Pay not given. Sports venue events and matchday operations. Concern: Manager level, and matchday evenings and weekends.
+2. **Operations Delivery Manager, Studios, IMG.** Uxbridge. Pay not given. Sports media operations. Concern: may lean towards broadcast production.
+3. **Inventory & Asset Manager, Formula 1.** Biggin Hill. Pay not given. Logistics and kit for the sport. Concern: possible race travel; check how much.
+4. **Operations Lead, VC-backed Deep Tech & Robotics start-up (Jumpstart).** London, hybrid, £70–100k. Strong pay and scale-up ops. Concern: not your sectors.
+5. **Apple TV Operations Lead – Physical Production, Apple.** London. Pay not given. Concern: film and TV production rather than live events.
+6. **Business Operations Manager, Airalo.** Remote UK. Pay not given. Travel tech scale-up. Concern: Manager level.
 
-Not added again, because they're already in your tracker: BLAST, ElevenLabs, Disrupt Talent, Pride in London, TikTok, ASOS, Sedgwick and a Revolut role.
+## Dismissed (4)
+
+- Repost of a role you've applied to: Jumpstart Operations Lead at a Sport & Fitness start-up.
+- Pay likely under £50k: All Survivors Project (small charity).
+- Not wanted: Monzo (fintech).
+- Location and sector: UK Tote Group (Wigan; betting).
+
+Not added again: ElevenLabs Company Operations Lead and Disrupt Talent (both already skipped).
+
 Restore any from Leads → Dismissed.
 
 ## How the search went
-Reached 3 of 11 sources: Scout read Hitmarker and the Greenhouse and Ashby boards (no new matches), and 6 LinkedIn alert emails (40 roles, 11 kept).
-- Rita couldn't open Esports Insider (403) or Guardian Jobs (refused) again; it's worth checking those by hand.
-- Reed's search needs your PC (no key in the cloud), and Reed's recommendation emails can't be opened from here.
-- There were no Indeed emails.
-- More LinkedIn emails remain in your inbox than one run reads, so the next run picks up the rest.
 
-Closed-postings check: 3 adverts checked, nothing closed. The 25 LinkedIn adverts can't be checked automatically. No leads have been waiting over three weeks.
+- Scout read Hitmarker and the Greenhouse and Ashby boards: 0 new.
+- 2 LinkedIn alert emails: 12 roles seen, 10 queued.
+- Rita couldn't reach Event Industry Jobs or Work in Sports (the cloud network blocks both).
+- Reed needs the key on your PC; Reed emails were only temporary-jobs digests. No Indeed emails.
+- Closed check: 0 closed. 31 LinkedIn adverts can't be checked automatically. No leads older than 21 days.
 
 ## Waiting on you
-- **DP World Tour CV:** should the R&A Rules of Golf course go in your CV bank? (Next actions)
-- **Reed Head of Events:** mark it rejected? (one tap)
-- **Pontoon Senior Project Manager (AI Adoption):** the advert has gone. It appears twice in Next actions.
-- 23 leads in To review, 5 drafted roles to check, 1 shortlisted (The Esports Radar: agree a day rate), 12 applied.
-- Still open: the preference review (41 decisions since 11 Nov), removing Access Jobs and The Unit List, and Fever Regional Manager.
+
+- a26: should the R&A golf course go in the CV bank, for the DP World Tour CV?
+- a22: mark Reed Head of Events as rejected?
+- a21/a24: the Pontoon advert has gone (the note appears twice).
+- a23: check Esports Insider and Guardian Jobs by hand.
+- a13: preference review (41 decisions since 11 Nov).
+- a17: remove Access Jobs and The Unit List?
+- a18: Fever Regional Manager, still a draft or drop it?

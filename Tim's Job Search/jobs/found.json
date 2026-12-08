@@ -3902,86 +3902,239 @@
         "reason": "Hal: Second Carfest listing; based at Silverstone",
         "at": "2026-12-07T10:18"
       }
+    },
+    {
+      "id": "f172",
+      "title": "Operations Lead at Sport & Fitness startup",
+      "company": "Jumpstart",
+      "location": "London Area (hybrid)",
+      "pay": "£70K–£100K",
+      "link": "https://www.linkedin.com/jobs/view/4499241473/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Operations lead at a sport and fitness start-up.",
+      "concern": "Looks like a repost of the Jumpstart Sport & Fitness role you've already applied to",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations lead at a funded sport and fitness start-up.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-08-jumpstart-operations-lead-at-sport-fitness-startup",
+        "reason": "Hal: Repost of the Jumpstart Sport & Fitness role you've applied to",
+        "at": "2026-12-08T14:50"
+      }
+    },
+    {
+      "id": "f173",
+      "title": "Operations Delivery Manager, Studios",
+      "company": "IMG",
+      "location": "Uxbridge",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4499290051/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Operations delivery for IMG's studios: a big sports media and events business.",
+      "concern": "Studio operations may lean towards broadcast; Manager title",
+      "track": "Sports and venues operations",
+      "summary": "Runs delivery operations for IMG's studios.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-08-img-operations-delivery-manager-studios",
+        "reason": "",
+        "at": "2026-12-08T14:50"
+      }
+    },
+    {
+      "id": "f174",
+      "title": "Operations Lead at VC backed Deep Tech & Robotics startup (£70-100k)",
+      "company": "Jumpstart",
+      "location": "London Area (hybrid)",
+      "pay": "£70K–£100K",
+      "link": "https://www.linkedin.com/jobs/view/4499230888/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Operations lead at a funded start-up, hybrid in London, £70–100k.",
+      "concern": "Deep tech and robotics, not your sectors; employer not named",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations lead at a deep tech start-up.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-08-jumpstart-operations-lead-at-vc-backed-deep-tech-r",
+        "reason": "",
+        "at": "2026-12-08T14:50"
+      }
+    },
+    {
+      "id": "f175",
+      "title": "Inventory & Asset Manager",
+      "company": "Formula 1",
+      "location": "Biggin Hill",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4499253388/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Looks after F1's event kit and assets from its Biggin Hill base.",
+      "concern": "Logistics and inventory more than event ops; may involve race travel",
+      "track": "Sports and venues operations",
+      "summary": "Manages F1's event inventory and assets.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-08-formula-1-inventory-asset-manager",
+        "reason": "",
+        "at": "2026-12-08T14:50"
+      }
+    },
+    {
+      "id": "f176",
+      "title": "Operations Lead",
+      "company": "All Survivors Project",
+      "location": "London Area (hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4499298559/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Operations lead at a charity.",
+      "concern": "Small charity: pay likely under your minimum",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Operations lead at a human rights charity.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-08-all-survivors-project-operations-lead",
+        "reason": "Hal: Small charity, pay likely under minimum",
+        "at": "2026-12-08T14:50"
+      }
+    },
+    {
+      "id": "f177",
+      "title": "Product Operations Manager",
+      "company": "Monzo",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4489749111/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Fintech product ops.",
+      "concern": "Fintech",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Product operations at a bank.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-08-monzo-product-operations-manager",
+        "reason": "Hal: Fintech",
+        "at": "2026-12-08T14:50"
+      }
+    },
+    {
+      "id": "f178",
+      "title": "Business Operations Manager",
+      "company": "Airalo",
+      "location": "United Kingdom (remote)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4497568321/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Business operations at a fast-growing travel-tech company, remote.",
+      "concern": "Not your sectors; Manager level",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Business operations for an eSIM travel company.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-08-airalo-business-operations-manager",
+        "reason": "",
+        "at": "2026-12-08T14:50"
+      }
+    },
+    {
+      "id": "f179",
+      "title": "Event Operations Manager",
+      "company": "Arsenal Football Club",
+      "location": "London (on-site)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4495136208/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Event operations at the Emirates: sports venue events in London.",
+      "concern": "Manager level, on-site, with matchday and evening work",
+      "track": "Sports and venues operations",
+      "summary": "Runs non-matchday and matchday events at Arsenal's stadium.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-08-arsenal-football-club-event-operations-manager",
+        "reason": "",
+        "at": "2026-12-08T14:50"
+      }
+    },
+    {
+      "id": "f180",
+      "title": "Service Operations Manager B2B",
+      "company": "UK Tote Group",
+      "location": "Wigan (hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4492803195/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "weak",
+      "why": "Betting service operations.",
+      "concern": "Based in Wigan; betting",
+      "track": "Head of Operations at scale-ups",
+      "summary": "Service operations for a betting company.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "dismissed",
+        "role": "2026-12-08-uk-tote-group-service-operations-manager-b2b",
+        "reason": "Hal: Based in Wigan; betting",
+        "at": "2026-12-08T14:50"
+      }
+    },
+    {
+      "id": "f181",
+      "title": "Apple TV Operations Lead – Physical Production",
+      "company": "Apple",
+      "location": "London",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4488393099/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Operations lead for Apple TV's physical production in London.",
+      "concern": "Film and TV production rather than live events",
+      "track": "Live events and event production",
+      "summary": "Production operations for Apple TV shows.",
+      "found_at": "2026-12-08T14:49",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-08-apple-apple-tv-operations-lead-physical-produc",
+        "reason": "",
+        "at": "2026-12-08T14:50"
+      }
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-03T05:11",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-12-03T05:11",
-      "via": "feed",
-      "found": 1,
-      "note": "807 results read",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-12-04T10:12",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 37 looked possible from their titles, 37 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-12-04T10:12",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-12-04T10:12",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-12-04T10:12",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-12-04T10:12",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-12-04T10:12",
-      "via": "feed",
-      "found": 0,
-      "note": "add REED_API_KEY to shared/job-search/.env",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-12-04T10:13",
-      "via": "web",
-      "found": 0,
-      "note": "Host not reachable from the cloud session's network",
-      "source": "Event Industry Jobs"
-    },
-    {
-      "at": "2026-12-04T10:13",
-      "via": "web",
-      "found": 0,
-      "note": "Host not reachable from the cloud session's network",
-      "source": "Work in Sports"
-    },
-    {
-      "at": "2026-12-04T10:13",
-      "via": "email",
-      "found": 19,
-      "note": "",
-      "source": "LinkedIn Jobs"
-    },
     {
       "at": "2026-12-04T10:13",
       "via": "email",
@@ -4114,98 +4267,175 @@
       "found": 0,
       "note": "Recommended-jobs email not read; its links are click-trackers blocked in the cloud",
       "source": "Reed alerts"
+    },
+    {
+      "at": "2026-12-08T14:49",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 15 looked possible from their titles, 15 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-08T14:49",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-08T14:49",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-08T14:49",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-08T14:49",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-08T14:49",
+      "via": "feed",
+      "found": 0,
+      "note": "add REED_API_KEY to shared/job-search/.env",
+      "source": "Reed"
+    },
+    {
+      "at": "2026-12-08T14:50",
+      "via": "web",
+      "found": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "source": "Event Industry Jobs"
+    },
+    {
+      "at": "2026-12-08T14:50",
+      "via": "web",
+      "found": 0,
+      "note": "Host not reachable from the cloud session's network",
+      "source": "Work in Sports"
+    },
+    {
+      "at": "2026-12-08T14:50",
+      "via": "email",
+      "found": 10,
+      "note": "2 alert emails read, 12 roles seen",
+      "source": "LinkedIn Jobs"
+    },
+    {
+      "at": "2026-12-08T14:50",
+      "via": "email",
+      "found": 0,
+      "note": "",
+      "source": "Indeed UK"
+    },
+    {
+      "at": "2026-12-08T14:50",
+      "via": "email",
+      "found": 0,
+      "note": "Only temporary-jobs digests; not relevant",
+      "source": "Reed alerts"
     }
   ],
-  "last_email_scan": "2026-12-07T10:16:00Z",
+  "last_email_scan": "2026-12-08T14:49:00Z",
   "sources": {
     "Hitmarker": {
       "total": 4,
-      "last_checked": "2026-12-07T10:16",
+      "last_checked": "2026-12-08T14:49",
       "result": "ok",
       "found": 0,
-      "note": "5000 jobs listed, 24 looked possible from their titles, 24 read",
-      "last_ok": "2026-12-07T10:16",
+      "note": "5000 jobs listed, 15 looked possible from their titles, 15 read",
+      "last_ok": "2026-12-08T14:49",
       "failures": 0
     },
     "Company hiring pages: Greenhouse": {
       "total": 0,
-      "last_checked": "2026-12-07T10:16",
+      "last_checked": "2026-12-08T14:49",
       "result": "ok",
       "found": 0,
       "note": "7 of 7 boards read",
-      "last_ok": "2026-12-07T10:16",
+      "last_ok": "2026-12-08T14:49",
       "failures": 0
     },
     "Company hiring pages: Lever": {
       "total": 0,
-      "last_checked": "2026-12-07T10:16",
+      "last_checked": "2026-12-08T14:49",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-07T10:16",
+      "last_ok": "2026-12-08T14:49",
       "failures": 0
     },
     "Company hiring pages: Ashby": {
       "total": 0,
-      "last_checked": "2026-12-07T10:16",
+      "last_checked": "2026-12-08T14:49",
       "result": "ok",
       "found": 0,
       "note": "3 of 3 boards read",
-      "last_ok": "2026-12-07T10:16",
+      "last_ok": "2026-12-08T14:49",
       "failures": 0
     },
     "Company hiring pages: SmartRecruiters": {
       "total": 0,
-      "last_checked": "2026-12-07T10:16",
+      "last_checked": "2026-12-08T14:49",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-07T10:16",
+      "last_ok": "2026-12-08T14:49",
       "failures": 0
     },
     "Reed": {
       "total": 17,
-      "last_checked": "2026-12-07T10:16",
+      "last_checked": "2026-12-08T14:49",
       "result": "needs-key",
       "found": 0,
       "note": "add REED_API_KEY to shared/job-search/.env",
-      "failures": 2,
+      "failures": 3,
       "last_ok": "2026-12-03T05:11"
     },
     "Event Industry Jobs": {
       "total": 0,
-      "last_checked": "2026-12-04T10:13",
+      "last_checked": "2026-12-08T14:50",
       "result": "blocked",
       "found": 0,
       "note": "Host not reachable from the cloud session's network",
-      "failures": 2,
+      "failures": 3,
       "last_ok": "2026-11-19T07:34"
     },
     "Work in Sports": {
       "total": 0,
-      "last_checked": "2026-12-04T10:13",
+      "last_checked": "2026-12-08T14:50",
       "result": "blocked",
       "found": 0,
       "note": "Host not reachable from the cloud session's network",
-      "failures": 5
+      "failures": 6
     },
     "LinkedIn Jobs": {
-      "total": 86,
-      "last_checked": "2026-12-07T10:18",
+      "total": 96,
+      "last_checked": "2026-12-08T14:50",
       "result": "ok",
-      "found": 32,
-      "note": "6 alert emails read, 40 roles seen",
+      "found": 10,
+      "note": "2 alert emails read, 12 roles seen",
       "failures": 0,
-      "last_ok": "2026-12-07T10:18"
+      "last_ok": "2026-12-08T14:50"
     },
     "Indeed UK": {
       "total": 0,
-      "last_checked": "2026-12-07T10:18",
+      "last_checked": "2026-12-08T14:50",
       "result": "empty",
       "found": 0,
       "note": "",
       "failures": 0,
-      "last_ok": "2026-12-07T10:18"
+      "last_ok": "2026-12-08T14:50"
     },
     "Esports Insider jobs": {
       "total": 0,
@@ -4241,11 +4471,11 @@
     },
     "Reed alerts": {
       "total": 0,
-      "last_checked": "2026-12-07T10:18",
+      "last_checked": "2026-12-08T14:50",
       "result": "empty",
       "found": 0,
-      "note": "Recommended-jobs email not read; its links are click-trackers blocked in the cloud",
-      "last_ok": "2026-12-07T10:18",
+      "note": "Only temporary-jobs digests; not relevant",
+      "last_ok": "2026-12-08T14:50",
       "failures": 0
     }
   }
