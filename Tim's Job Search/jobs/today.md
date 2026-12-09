@@ -1,41 +1,32 @@
-# Today: Tuesday 8 December 2026
+# Today: Wednesday 9 December 2026
 
-Covers new adverts from 7 December onwards. Cloud run: reached 3 of 11 sources.
+Covers new adverts from 8 December onwards. Cloud run: reached 3 of 11 sources, plus the HOLY link you sent.
 
-## New leads (6), best first
+## New leads (2), best first
 
-1. **Event Operations Manager, Arsenal FC.** London, on-site. Pay not given. Sports venue events and matchday operations. Concern: Manager level, and matchday evenings and weekends.
-2. **Operations Delivery Manager, Studios, IMG.** Uxbridge. Pay not given. Sports media operations. Concern: may lean towards broadcast production.
-3. **Inventory & Asset Manager, Formula 1.** Biggin Hill. Pay not given. Logistics and kit for the sport. Concern: possible race travel; check how much.
-4. **Operations Lead, VC-backed Deep Tech & Robotics start-up (Jumpstart).** London, hybrid, £70–100k. Strong pay and scale-up ops. Concern: not your sectors.
-5. **Apple TV Operations Lead – Physical Production, Apple.** London. Pay not given. Concern: film and TV production rather than live events.
-6. **Business Operations Manager, Airalo.** Remote UK. Pay not given. Travel tech scale-up. Concern: Manager level.
+1. **Events & Activations Manager - UK (m/f/d), HOLY.** UK. Pay not given. You sent this one. HOLY is a fast-growing functional drinks brand. Concern: the advert couldn't be read from the cloud (LinkedIn and HOLY's own careers site are both blocked), so check level, pay and event travel. Activations roles at drinks brands are usually marketing-led.
+2. **Event Operations Manager - LegalTechTalk, Hyve Group.** London, hybrid. Pay not given. Event operations at a major organiser. Concern: Manager level, and a legal-tech show.
 
-## Dismissed (4)
+## Dismissed (0)
 
-- Repost of a role you've applied to: Jumpstart Operations Lead at a Sport & Fitness start-up.
-- Pay likely under £50k: All Survivors Project (small charity).
-- Not wanted: Monzo (fintech).
-- Location and sector: UK Tote Group (Wigan; betting).
-
-Not added again: ElevenLabs Company Operations Lead and Disrupt Talent (both already skipped).
+Not added again (already in your leads or skipped): Arsenal Event Operations Manager, United Media (two roles), CFO Insights, Private Equity Insights, Pride in London, Disrupt Talent, London Marathon Events, Corinthian Sports and Presidents Summit.
 
 Restore any from Leads → Dismissed.
 
 ## How the search went
 
 - Scout read Hitmarker and the Greenhouse and Ashby boards: 0 new.
-- 2 LinkedIn alert emails: 12 roles seen, 10 queued.
-- Rita couldn't reach Event Industry Jobs or Work in Sports (the cloud network blocks both).
+- 1 LinkedIn alert email: 11 roles seen, 1 new.
+- Rita couldn't reach Esports Insider (403) or Guardian Jobs (the fetch tool refuses it).
 - Reed needs the key on your PC; Reed emails were only temporary-jobs digests. No Indeed emails.
-- Closed check: 0 closed. 31 LinkedIn adverts can't be checked automatically. No leads older than 21 days.
+- Closed check: 0 closed. 33 LinkedIn adverts can't be checked automatically. No leads older than 21 days.
 
 ## Waiting on you
 
 - a26: should the R&A golf course go in the CV bank, for the DP World Tour CV?
-- a22: mark Reed Head of Events as rejected?
+- a22: mark Reed Head of Events as rejected? (The rejection email came on 1 Dec.)
 - a21/a24: the Pontoon advert has gone (the note appears twice).
 - a23: check Esports Insider and Guardian Jobs by hand.
-- a13: preference review (41 decisions since 11 Nov).
+- a13: preference review.
 - a17: remove Access Jobs and The Unit List?
 - a18: Fever Regional Manager, still a draft or drop it?

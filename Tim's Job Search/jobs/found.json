@@ -4132,86 +4132,55 @@
         "reason": "",
         "at": "2026-12-08T14:50"
       }
+    },
+    {
+      "id": "f182",
+      "title": "Events & Activations Manager - UK (m/f/d)",
+      "company": "HOLY",
+      "location": "UK",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4496486401/",
+      "posted": "",
+      "source": "Sent by Tim",
+      "via": "web",
+      "fit": "possible",
+      "why": "Events and brand activations for a fast-growing drinks brand",
+      "concern": "Advert couldn't be read from the cloud; likely marketing-led activations, Manager level, travel to events and pay unknown",
+      "track": "Live events and event production",
+      "summary": "Events & Activations Manager for HOLY's UK market (Tim sent the link)",
+      "found_at": "2026-12-09T13:38",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-09-holy-events-activations-manager-uk-m-f-d",
+        "reason": "",
+        "at": "2026-12-09T13:38"
+      }
+    },
+    {
+      "id": "f183",
+      "title": "Event Operations Manager - LegalTechTalk",
+      "company": "Hyve Group",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "link": "https://www.linkedin.com/jobs/view/4494878872/",
+      "posted": "",
+      "source": "LinkedIn alert",
+      "via": "email",
+      "fit": "possible",
+      "why": "Event operations at a major organiser, hybrid",
+      "concern": "Manager level; legal-tech show",
+      "track": "Live events and event production",
+      "summary": "Event operations at a major organiser, hybrid",
+      "found_at": "2026-12-09T13:38",
+      "triage": {
+        "action": "added",
+        "role": "2026-12-09-hyve-group-event-operations-manager-legaltechtalk",
+        "reason": "",
+        "at": "2026-12-09T13:38"
+      }
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-04T10:13",
-      "via": "email",
-      "found": 0,
-      "note": "",
-      "source": "Indeed UK"
-    },
-    {
-      "at": "2026-12-04T10:13",
-      "via": "email",
-      "found": 0,
-      "note": "",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-12-04T10:13",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 37 looked possible from their titles, 37 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-12-04T10:13",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-12-04T10:13",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
-    {
-      "at": "2026-12-04T10:14",
-      "via": "feed",
-      "found": 0,
-      "note": "3 of 3 boards read",
-      "source": "Company hiring pages: Ashby"
-    },
-    {
-      "at": "2026-12-04T10:14",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: SmartRecruiters"
-    },
-    {
-      "at": "2026-12-04T10:14",
-      "via": "feed",
-      "found": 0,
-      "note": "add REED_API_KEY to shared/job-search/.env",
-      "source": "Reed"
-    },
-    {
-      "at": "2026-12-07T10:16",
-      "via": "feed",
-      "found": 0,
-      "note": "5000 jobs listed, 24 looked possible from their titles, 24 read",
-      "source": "Hitmarker"
-    },
-    {
-      "at": "2026-12-07T10:16",
-      "via": "feed",
-      "found": 0,
-      "note": "7 of 7 boards read",
-      "source": "Company hiring pages: Greenhouse"
-    },
-    {
-      "at": "2026-12-07T10:16",
-      "via": "feed",
-      "found": 0,
-      "note": "no company boards set yet (run `scout.py discover`)",
-      "source": "Company hiring pages: Lever"
-    },
     {
       "at": "2026-12-07T10:16",
       "via": "feed",
@@ -4344,62 +4313,139 @@
       "found": 0,
       "note": "Only temporary-jobs digests; not relevant",
       "source": "Reed alerts"
+    },
+    {
+      "at": "2026-12-09T13:37",
+      "via": "feed",
+      "found": 0,
+      "note": "5000 jobs listed, 23 looked possible from their titles, 23 read",
+      "source": "Hitmarker"
+    },
+    {
+      "at": "2026-12-09T13:37",
+      "via": "feed",
+      "found": 0,
+      "note": "7 of 7 boards read",
+      "source": "Company hiring pages: Greenhouse"
+    },
+    {
+      "at": "2026-12-09T13:37",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: Lever"
+    },
+    {
+      "at": "2026-12-09T13:37",
+      "via": "feed",
+      "found": 0,
+      "note": "3 of 3 boards read",
+      "source": "Company hiring pages: Ashby"
+    },
+    {
+      "at": "2026-12-09T13:37",
+      "via": "feed",
+      "found": 0,
+      "note": "no company boards set yet (run `scout.py discover`)",
+      "source": "Company hiring pages: SmartRecruiters"
+    },
+    {
+      "at": "2026-12-09T13:37",
+      "via": "feed",
+      "found": 0,
+      "note": "add REED_API_KEY to shared/job-search/.env",
+      "source": "Reed"
+    },
+    {
+      "at": "2026-12-09T13:38",
+      "via": "web",
+      "found": 0,
+      "note": "403 to automated readers",
+      "source": "Esports Insider jobs"
+    },
+    {
+      "at": "2026-12-09T13:38",
+      "via": "web",
+      "found": 0,
+      "note": "Fetch tool refuses the domain",
+      "source": "Guardian Jobs"
+    },
+    {
+      "at": "2026-12-09T13:38",
+      "via": "email",
+      "found": 1,
+      "note": "1 alert email read, 11 roles seen, 10 already known",
+      "source": "LinkedIn Jobs"
+    },
+    {
+      "at": "2026-12-09T13:38",
+      "via": "email",
+      "found": 0,
+      "note": "",
+      "source": "Indeed UK"
+    },
+    {
+      "at": "2026-12-09T13:38",
+      "via": "email",
+      "found": 0,
+      "note": "Only temporary-jobs digests; not relevant",
+      "source": "Reed alerts"
     }
   ],
-  "last_email_scan": "2026-12-08T14:49:00Z",
+  "last_email_scan": "2026-12-09T13:00:00Z",
   "sources": {
     "Hitmarker": {
       "total": 4,
-      "last_checked": "2026-12-08T14:49",
+      "last_checked": "2026-12-09T13:37",
       "result": "ok",
       "found": 0,
-      "note": "5000 jobs listed, 15 looked possible from their titles, 15 read",
-      "last_ok": "2026-12-08T14:49",
+      "note": "5000 jobs listed, 23 looked possible from their titles, 23 read",
+      "last_ok": "2026-12-09T13:37",
       "failures": 0
     },
     "Company hiring pages: Greenhouse": {
       "total": 0,
-      "last_checked": "2026-12-08T14:49",
+      "last_checked": "2026-12-09T13:37",
       "result": "ok",
       "found": 0,
       "note": "7 of 7 boards read",
-      "last_ok": "2026-12-08T14:49",
+      "last_ok": "2026-12-09T13:37",
       "failures": 0
     },
     "Company hiring pages: Lever": {
       "total": 0,
-      "last_checked": "2026-12-08T14:49",
+      "last_checked": "2026-12-09T13:37",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-08T14:49",
+      "last_ok": "2026-12-09T13:37",
       "failures": 0
     },
     "Company hiring pages: Ashby": {
       "total": 0,
-      "last_checked": "2026-12-08T14:49",
+      "last_checked": "2026-12-09T13:37",
       "result": "ok",
       "found": 0,
       "note": "3 of 3 boards read",
-      "last_ok": "2026-12-08T14:49",
+      "last_ok": "2026-12-09T13:37",
       "failures": 0
     },
     "Company hiring pages: SmartRecruiters": {
       "total": 0,
-      "last_checked": "2026-12-08T14:49",
+      "last_checked": "2026-12-09T13:37",
       "result": "empty",
       "found": 0,
       "note": "no company boards set yet (run `scout.py discover`)",
-      "last_ok": "2026-12-08T14:49",
+      "last_ok": "2026-12-09T13:37",
       "failures": 0
     },
     "Reed": {
       "total": 17,
-      "last_checked": "2026-12-08T14:49",
+      "last_checked": "2026-12-09T13:37",
       "result": "needs-key",
       "found": 0,
       "note": "add REED_API_KEY to shared/job-search/.env",
-      "failures": 3,
+      "failures": 4,
       "last_ok": "2026-12-03T05:11"
     },
     "Event Industry Jobs": {
@@ -4420,38 +4466,38 @@
       "failures": 6
     },
     "LinkedIn Jobs": {
-      "total": 96,
-      "last_checked": "2026-12-08T14:50",
+      "total": 97,
+      "last_checked": "2026-12-09T13:38",
       "result": "ok",
-      "found": 10,
-      "note": "2 alert emails read, 12 roles seen",
+      "found": 1,
+      "note": "1 alert email read, 11 roles seen, 10 already known",
       "failures": 0,
-      "last_ok": "2026-12-08T14:50"
+      "last_ok": "2026-12-09T13:38"
     },
     "Indeed UK": {
       "total": 0,
-      "last_checked": "2026-12-08T14:50",
+      "last_checked": "2026-12-09T13:38",
       "result": "empty",
       "found": 0,
       "note": "",
       "failures": 0,
-      "last_ok": "2026-12-08T14:50"
+      "last_ok": "2026-12-09T13:38"
     },
     "Esports Insider jobs": {
       "total": 0,
-      "last_checked": "2026-12-07T10:18",
+      "last_checked": "2026-12-09T13:38",
       "result": "blocked",
       "found": 0,
       "note": "403 to automated readers",
-      "failures": 4
+      "failures": 5
     },
     "Guardian Jobs": {
       "total": 0,
-      "last_checked": "2026-12-07T10:18",
+      "last_checked": "2026-12-09T13:38",
       "result": "blocked",
       "found": 0,
       "note": "Fetch tool refuses the domain",
-      "failures": 4
+      "failures": 5
     },
     "The Unit List": {
       "total": 0,
@@ -4471,11 +4517,11 @@
     },
     "Reed alerts": {
       "total": 0,
-      "last_checked": "2026-12-08T14:50",
+      "last_checked": "2026-12-09T13:38",
       "result": "empty",
       "found": 0,
       "note": "Only temporary-jobs digests; not relevant",
-      "last_ok": "2026-12-08T14:50",
+      "last_ok": "2026-12-09T13:38",
       "failures": 0
     }
   }

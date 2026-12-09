@@ -2,7 +2,7 @@
 
 Built from `tracker.json` by `shared/tools/tracker.py`. Do not edit by hand.
 
-found: 29 · shortlisted: 1 · drafted: 5 · applied: 12 · rejected: 2 · skipped: 189
+found: 31 · shortlisted: 1 · drafted: 5 · applied: 12 · rejected: 2 · skipped: 189
 
 ## Next actions
 
@@ -53,6 +53,8 @@ found: 29 · shortlisted: 1 · drafted: 5 · applied: 12 · rejected: 2 · skipp
 | found | 27 | [Business Operations Manager](https://www.linkedin.com/jobs/view/4497568321/) | Airalo |  | United Kingdom (remote) | 3 |  | 2026-12-08 |
 | found | 28 | [Event Operations Manager](https://www.linkedin.com/jobs/view/4495136208/) | Arsenal Football Club |  | London (on-site) | 3 |  | 2026-12-08 |
 | found | 29 | [Apple TV Operations Lead – Physical Production](https://www.linkedin.com/jobs/view/4488393099/) | Apple |  | London | 3 |  | 2026-12-08 |
+| found | 30 | [Events & Activations Manager - UK (m/f/d)](https://www.linkedin.com/jobs/view/4496486401/) | HOLY |  | UK | 3 |  | 2026-12-09 |
+| found | 31 | [Event Operations Manager - LegalTechTalk](https://www.linkedin.com/jobs/view/4494878872/) | Hyve Group |  | London (Hybrid) | 3 |  | 2026-12-09 |
 | shortlisted |  | Events Executive (freelance) | The Insights Group · The Esports Radar | Day rate to agree | Remote, UK + international travel |  | Agree day rate and days per month | 2026-11-02 |
 | drafted | 1 | [Event Production Manager](https://www.linkedin.com/jobs/view/4485388728/) | Formula 1 | Not listed | London | 3 |  | 2026-11-20 |
 | drafted | 1 | [Senior Paddock and Logistics Manager](https://www.linkedin.com/jobs/view/4491094037/) | Formula E |  | London | 2 |  | 2026-11-24 |

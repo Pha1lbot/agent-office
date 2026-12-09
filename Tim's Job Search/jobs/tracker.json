@@ -7517,6 +7517,54 @@
       "verdict": "skip",
       "verdict_why": "Betting service operations.",
       "reason": "Hal: Based in Wigan; betting"
+    },
+    {
+      "id": "2026-12-09-holy-events-activations-manager-uk-m-f-d",
+      "title": "Events & Activations Manager - UK (m/f/d)",
+      "company": "HOLY",
+      "location": "UK",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4496486401/",
+      "source": "Sent by Tim",
+      "fit": 3,
+      "priority": 30,
+      "status": "found",
+      "notes": "Track: Live events and event production; Concern: Advert couldn't be read from the cloud; likely marketing-led activations, Manager level, travel to events and pay unknown",
+      "found": "2026-12-09",
+      "updated": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Events and brand activations for a fast-growing drinks brand"
+    },
+    {
+      "id": "2026-12-09-hyve-group-event-operations-manager-legaltechtalk",
+      "title": "Event Operations Manager - LegalTechTalk",
+      "company": "Hyve Group",
+      "location": "London (Hybrid)",
+      "pay": "",
+      "url": "https://www.linkedin.com/jobs/view/4494878872/",
+      "source": "LinkedIn alert",
+      "fit": 3,
+      "priority": 31,
+      "status": "found",
+      "notes": "Track: Live events and event production; Concern: Manager level; legal-tech show",
+      "found": "2026-12-09",
+      "updated": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "status": "found",
+          "by": "hal"
+        }
+      ],
+      "verdict": "maybe",
+      "verdict_why": "Event operations at a major organiser, hybrid"
     }
   ],
   "actions": [
